@@ -1,0 +1,188 @@
+\chapter{Conceptualization}
+\label{chap:CONCEPT}
+The conceptualization for a potential solution in the openBOS context
+will be formulated a set of questions which need to be answered
+and that should be asked of someone proposing a concept for such a NL2SQL system.
+
+
+\section{What could this system do? What kind of questions could it answer?}
+In theory everything which can be expressed through SQL queries for data contained
+in the database. \\
+This includes, but is not limited to:
+\newline
+\newline
+Traversing the building ontology and answering questions about it.
+\begin{itemize}
+    \item \texttt{"How many offices are in Building X / Zone Y / Site Z?"}
+    \item \texttt{"How many assets are located in the Office of Serge?"}
+    \item \texttt{"What are the zones associated with Asset W?"}
+\end{itemize}
+Searching for current data.
+\begin{itemize}
+    \item \texttt{"What is the current temperature in Office A?"}
+    \item \texttt{"What is the current status of the asset B?"}
+\end{itemize}
+Aggregating current data in a Zone.
+\begin{itemize}
+    \item \texttt{"What is the average temperature in Zone X?"}
+    \item \texttt{"How many window blinds are currently open in Level 1?"}
+\end{itemize}
+Aggregating historical data.
+\begin{itemize}
+    \item \texttt{"What was the average temperature in Zone X last week?"}
+    \item \texttt{"Which assets are consuming the most energy during off-hours?"}
+\end{itemize}
+Querying alarm data.
+\begin{itemize}
+    \item \texttt{"Which HVAC system has the most high priority alarms based on its components?"}
+    \item \texttt{"What are the most common alarms in Office L1\_1?"}
+\end{itemize}
+
+
+\section{What can't it do? What are the limitations?}
+The system will not be able to handle every possible query, especially those that require:
+\begin{itemize}
+    \item Complex logic or reasoning beyond SQL queries.
+    \item Queries that involve data not present in the database or not included in the prompt explicitly.
+    \item Queries that require real-time data processing or external data sources.
+    \item Data analysis beyond the capabilities of SQL (e.g. on raw data from the database).
+    \item Numerical/mathematical exact interpretations.
+\end{itemize}
+
+\newpage
+
+\section{What are potential complications to be aware of? (And what are not?)}
+The openBOS database schema is comparably simple compared to a niche schema like Eliona, as in 
+it is very normalized and strictly relational (for the most part). \\
+This is good for the sake of NL2SQL but could introduce another complexity:
+A larger portion of the schema might need to be involved for satisfying a
+query in Natural Language. \\
+For example: Answering a rather simple question like \texttt{"What is the average temperature in Level 1 of site ABB Ability BuildingPro?"}
+will already require lots of joins (i.e. traversing \texttt{ZoneInstance} children of the site to find \texttt{Level 1}) and thus a lot of join conditions which the model has
+to get right exactly. \\
+Embedding the whole database schema into the prompt is likely not the best solution,
+as it will use up a lot of tokens, therefore decreasing generation speed and 
+model performance as the accuracy of transformer based language models deteriorates
+with larger amounts of context.
+On the other hand fetching schema parts using techniques like RAG (Retrieval Augmented Generation)
+are often not accurate enough, as SQL generation would require the exactly relevant
+parts of the schema and not just semantically similar parts.
+% [TODO]: SOURCES
+
+- ACL?
+not sure if DB is single tenant / user 
+but generated queries for the natural language request of an user
+should only be able to access the data that user is allowed to see
+% TODO include bobby tables meme here
+- Query Sanitization
+
+
+\section{What are possible models / approaches with specific models?}
+
+\subsection{Proprietary Third Party LLM API Provider}
+% !proprietary third party LLM API Provider
+
+% - capable generalizers
+% - possibilities for fine-tuning / customization
+% (more expensive inference next to the costs for training)
+% (likely require a larger dataset)
+% - possible privacy concerns + external API calls 
+% might not be the best solution on the edge
+% - very dependant on external vendor
+% next to the API availability and stability one would also dependant on their models
+% -> weight might be adjusted / changed
+% -> this can directly impact performance on downstream tasks
+% -> during high traffic times API requests might be routed
+% to models served in a lower precision (quantized)
+% which could potentially lead to uncontrollable fluctuations in performance
+\begin{itemize}
+    \item Capable generalizers.
+    \item Possibilities for fine-tuning / customization (more expensive inference next to the costs for training).
+    Likely requires a much larger dataset.
+    \item External API calls might not be the best solution on the edge.
+    \item Very dependent on external vendor.
+\end{itemize}
+Next to the availability and stability of their API, one would also be dependent
+on their models. The weights of these might be adjusted or changed,
+which can directly impact performance on downstream tasks.
+During high traffic times, API requests might be routed to models served in a lower precision (quantized),
+which could potentially lead to uncontrollable fluctuations in performance additionally.
+
+\subsection{Larger Open-Weight Model}
+% !larger open-weight model which can generalize well
+
+% - more flexibility in terms of deployment
+% - can be fine-tuned easily
+% - should be able to generalize well enough for a single task
+\begin{itemize}
+    \item Can usually generalize well enough for a single task.
+    \item More flexibility in terms of deployment.
+    \item Can be fine-tuned easily.
+\end{itemize}
+
+
+\subsection{Finetuned Smaller Model}
+% !finetuned smaller model
+
+% - can be trained on a smaller dataset
+% - are very capable of learning a focused, domain specific task very well
+% (outperforming larger models)
+% - much cheaper and faster inference
+% - can be run on edge devices (single user inference only if not equipped with GPU power somehow)
+
+\begin{itemize}
+    \item Can be trained on a smaller dataset.
+    \item Are very capable of learning a focused, domain-specific task very well (outperforming larger models).
+    \item Much cheaper and faster inference.
+    \item Can be run on edge devices (single user inference only, if not equipped with GPU power somehow).
+\end{itemize}
+
+\subsubsection{Finetuning Techniques}
+
+\begin{itemize}
+    \item Supervised Fine-Tuning (SFT) on Natural Language Request, SQL Answer pairs. 
+    \textbf{[Dataset curation can be quite time consuming]}
+    \item Reinforcement Learning (RL) \\
+    Training can be quite time consuming and the training configuration 
+    can be hard to get right to achieve good results.
+    \begin{itemize}
+        \item For Reasoning (with a think-trace like e.g. DeepSeek).
+        Longer generation times but more accurate results.
+        \item As an Agent (i.e. with enhanced tool / function calling capabilities).
+        Could plug into the database and ontology, working autonomously. \\
+        For example:
+        \begin{itemize}
+            \item Deciding on appropriate tables / part of the schema to query.
+            \item Searching for exact filter values in table contents / data instances (i.e. specific zones, functional blocks, datapoints, etc.).
+        \end{itemize}
+    \end{itemize}
+\end{itemize}
+
+% [Dataset curation can be quite time consuming]
+% - SFT on NL2SQL pairs
+
+% [takes a while to get right / good enough results]
+% RL
+% -> for Reasoning (think trace like e.g. DeepSeek)
+% longer generation times but more accurate results
+% -> as an Agent
+% i.e. with tool / function calling capabilities
+% to plug into the database and ontology
+% can work autonomously
+% - decide on appropriate tables / part of the schema to query
+% - search for exact filter values in table contents / data instances
+% (i.e. specific zones, functional blocks, datapoints, etc.)
+
+
+
+
+\section{What Consolidations / Simplifications could be done and might even 
+need to be done?}
+
+\begin{itemize}
+    \item Downstream Views to make multitude of joins more transparent.
+    \item Placing a NL query automatically in the ontology
+    and finding matching data instances from the database contents
+    to get the right context for generating an accurate SQL query.
+\end{itemize}
+

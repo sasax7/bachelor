@@ -1,0 +1,191 @@
+
+\chapter{Appendix}
+\label{chap:APPENDIX}
+
+\section{Dataset Curator}
+\label{chap:APPENDIX_DATASET_CURATOR}
+
+\subsection{Dataset Curation Prompts}
+\label{sec:APPENDIX_DATASET_CURATOR_PROMPTS}
+
+
+\begin{codeblock}[SQL]{label={lst: ALPACA_ADJUSTED_PROMPT},title={Instruction Generation Prompt based on Alpaca Instruct}}
+    You are tasked with generating a diverse set of instructions for a Natural Language Interface to communicate with the Database of the Smart Building Platform Eliona.
+
+    Here are the requirements:
+    1. Try not to repeat the verb for each instruction to maximize diversity.
+    2. The language used for the instruction also should be diverse. For example, you should combine questions with imperative instructions. But remember that you only want to talk to the data not change it (as that is not possible)!
+    3. The type of instructions should be diverse. The list should include diverse types of questions towards a smart building platform like getting specific information of an asset, identifying key performance indicators, aggregating specific historical data, etc.
+    4. A GPT language model should be able to complete the instruction. For example, do not ask the assistant to create any visual or audio output. For another example, do not ask the assistant to wake you up at 5pm or set a reminder because it cannot perform any action.
+    5. The instructions should be in English.
+    6. The instructions should be 1 to 2 sentences long. The sentences should always be about talking to the data of a smart building platform.
+    
+    Examples:
+    {examples}
+    
+    List of 20 tasks:
+\end{codeblock}
+    
+\begin{codeblock}[SQL]{label={lst: EVOL_ADJUSTED_PROMPT_BASE},title={Evol-Instruct inspired Instruction Generation Prompt for adding constraints, deepening or concretizing instructions and more reasoning by requiring multi-step queries through i.e. CTEs (Common Table Expressions)}}
+    /* Base Instruction */
+    I want you to act as a Prompt Rewriter.
+    Your objective is to rewrite a given prompt into a more complex version by adding one more constraint or requirement, making it a bit harder for AI systems to handle.
+    The rewritten prompt must be reasonable and understandable to humans and it should be possible to answer the request with a sql select query (DO NOT GENERATE SQL).
+    Please do not omit any non-text parts such as tables or code in #Given Prompt#.
+    Also, do not omit any inputs in #Given Prompt#.
+    You should try your best to not make the #Rewritten Prompt# verbose; #Rewritten Prompt# can only add 10 to 20 words to the #Given Prompt#.
+    '#Given Prompt#', '#Rewritten Prompt#', 'given prompt' and 'rewritten prompt' are not allowed to appear in #Rewritten Prompt#.
+    You SHOULD complicate the given prompt using the following method: 
+
+    /* One of the following is appended to the base prompt */
+
+    -- Add a constraint
+    Please add one more constraints/requirements into #Given Prompt#
+    #Given Prompt#: {instruction}
+    #Rewritten Prompt#:
+
+    -- Deepen the instruction
+    #Given Prompt# contains an instruction about certain areas, the depth and breadth of the instruction can be increased.
+    #Given Prompt#: {instruction}
+    #Rewritten Prompt#:
+
+    -- Concretize the instruction
+    Please replace general concepts with more specific concepts.
+    #Given Prompt#: {instruction}
+    #Rewritten Prompt#:
+
+    -- Reasoning
+    If #Given Prompt# can be solved with just a few simple SQL techniques, you can rewrite it to explicitly request multiple-step queries.
+    #Given Prompt#: {instruction}
+    #Rewritten Prompt#:
+
+\end{codeblock}
+
+
+\begin{codeblock}[SQL]{label={lst: EVOL_ADJUSTED_PROMPT_BREADTH},title={Evol-Instruct inspired Instruction Generation Prompt for increasing breadth of instructions}}
+    I want you to act as a Prompt Creator.
+    Your goal is to draw inspiration from the #Given Prompt# to create a brand new prompt.
+    This new prompt should belong to the same domain as the #Given Prompt# but be even more rare or unique.
+    The LENGTH and complexity of the #Created Prompt# should be similar to that of the #Given Prompt#.
+    The #Created Prompt# must be reasonable and understandable to humans.
+    '#Given Prompt#', '#Created Prompt#', 'given prompt', 'created prompt' are not allowed to appear in #Created Prompt#
+
+    #Given Prompt#: {instruction}
+    #Rewritten Prompt#:
+\end{codeblock}
+
+
+% \section{Finetuning Configurations}
+% \label{chap:APPENDIX_FINETUNING_CONFIGURATIONS}
+% % Dataset Curator
+% % Finetuning Hyperparamters
+% % Maybe Dataset Excerpts (i.e. NL questions)
+
+% % Add prompts used here (i.e. with schema + description)
+
+% add db schema prompt with natural language comments
+
+% \section{Reinforcement Learning}
+% \label{chap:APPENDIX_REINFORCEMENT_LEARNING}
+
+
+
+% KG clustering, concept induction and community detection?
+
+
+\section{Mathematical NL2SQL Metric Definitions}
+\label{chap:APPENDIX_METRIC_DEFINITIONS}
+
+$N=\text{Total Number of Queries}$
+
+\subsection{Exact Match Accuracy}
+\label{sec:APPENDIX_METRIC_DEFINITIONS_EXACT_MATCH_ACCURACY}
+
+The first occurence of the \textit{Exact Match Accuracy} as a simple \textit{String-Match} (SM)
+where the predicted \acs{SQL} query $\hat{Y}_n$ is compared to the ground-truth \acs{SQL} query $Y_n$, can be computed 
+by the following formula:
+
+\begin{equation}
+    SM = \frac{\left(\sum_{n=1}^{N} (Y_n = \hat{Y}_n)\right)}{N}
+\end{equation}
+\cite{seq2sqlwikisql}
+\newline
+\newline
+The later version of it, accounting for i.e. ordering, based on the \textit{Component Matching Accuracy},
+computes whether all \acs{SQL} components of the predicted query match the ground-truth query. 
+
+\begin{equation}
+    EM = \frac{\sum_{i=n}^{N} 1(\bigwedge_{C_k \in \mathbb{C}} Y_n^{C_k} = \hat{Y}_n^{C_k})}{N}
+\end{equation}
+
+Where $\mathbb{C}$ is the set of all \acs{SQL} components, $Y_n^{C_k}$ is the k-th component of the ground-truth query $Y_n$ and $\hat{Y}_n^{C_k}$ is the k-th component of the predicted query $\hat{Y}_n$.
+\cite{SPIDER}
+\subsection{Execution Accuracy}
+\label{sec:APPENDIX_METRIC_DEFINITIONS_EXECUTION_ACCURACY}
+
+% \begin{equation}
+%     \hat{V}_{H} \text{ and the result set } \hat{V}_{H} \text{ executed by the predicted SQS } \hat{V}_{H} 
+%     \text{ The Execution Accuracy \textit{EX} can be computed by:}
+% \end{equation}
+
+Given the result set of the n-th ground-truth query $V_n$ and the predicted result set of 
+the n-th predicted query $\hat{V}_n$, the Execution Accuracy \textit{EX} can be computed by:  
+
+\begin{equation}
+    EX = \frac{\sum_{n=1}^{N} \mathbb{I}(V_n, \hat{V}_n)}{N}
+\end{equation}
+
+$\text{where } \mathbb{I}(\cdot) \text{ is an indicator function, which can be represented as:}$
+
+\begin{equation}
+    \mathbb{I}(V, \hat{V}) =
+    \begin{cases}
+        1, & V = \hat{V} \\
+        0, & V \neq \hat{V}
+    \end{cases}
+\end{equation}
+\cite{BIRD}
+
+
+\subsection{Component Matching}
+\label{sec:APPENDIX_METRIC_DEFINITIONS_COMPONENT_MATCHING}
+
+This formula represents the \textit{Component Matching} (CM) accuracy, which is a more fine-grained version of the \textit{Exact Match
+Accuracy} as it considers the individual components of the \acs{SQL} query.
+For a specific \acs{SQL} query component $C$, the \textit{Component Matching} accuracy can be computed by:
+
+\begin{equation}
+    CM^C = \frac{\sum_{n=1}^{N} 1(Y_n^C = \hat{Y}_n^C)}{N}
+\end{equation}
+
+Where $Y_n^C$ is the n-th ground-truth \acs{SQL} query component and $\hat{Y}_n^C$ is the n-th predicted \acs{SQL} query component.
+\cite{SPIDER}
+
+
+\subsection{Valid Efficiency Score}
+\label{sec:APPENDIX_METRIC_DEFINITIONS_VALID_EFFICIENCY_SCORE}
+
+\begin{equation}
+\text{VES} = \frac{\sum_{n=1}^{N} \mathbb{I}\left(V_n, \hat{V}_n\right) \cdot \mathbf{R}\left(Y_n, \hat{Y}_n\right)}{N}, \quad \mathbf{R}\left(Y_n, \hat{Y}_n\right) = \sqrt{\frac{\mathbf{E}\left(Y_n\right)}{\mathbf{E}\left(\hat{Y}_n\right)}}
+\end{equation}
+
+
+\begin{itemize}
+    \item \textbf{Indicator Function} $\mathbb{I}(V_n, \hat{V}_n)$: 
+        Measures the \textit{Execution Accuracy} for a predicted query, ground truth query pair as defined in \ref{sec:APPENDIX_METRIC_DEFINITIONS_EXECUTION_ACCURACY}. It checks if the predicted \acs{SQL} query result set $V_n$ matches the ground-truth \acs{SQL} query result set $\hat{V}_n$. It returns 1 if they match and 0 otherwise.
+
+    \item \textbf{Relative Execution Efficiency} $\mathbf{R}(Y_n, \hat{Y}_n)$: Measures how efficient the predicted \acs{SQL} query is compared to the ground-truth \acs{SQL} query. It is calculated as the square root of the ratio of the absolute execution efficiencies of the ground-truth \acs{SQL} query $\mathbf{E}(Y_n)$ to the predicted \acs{SQL} query $\mathbf{E}(\hat{Y}_n)$.
+
+    \item \textbf{Absolute Execution Efficiency} $\mathbf{E}(\cdot)$: Quantifies the efficiency of an \acs{SQL} query in terms of execution time, throughput, memory cost, or other metrics. In this context, it primarily focuses on the execution time.
+
+    \item \textbf{Overall VES Calculation}: The VES is the average of the product of the indicator function and the relative execution efficiency over $N$ \acs{SQL} queries. It considers both the correctness (\textit{Execution Accuracy}) and efficiency of the \acs{SQL} queries.
+\end{itemize}
+\cite{BIRD}
+
+\section{Benchmark Contamination}
+
+\begin{figure}[H]
+    \centering
+	\includegraphics[width=\textwidth]{images/benchmark-maxxing.png}
+	\label{fig:benchmark_maxxing}
+\end{figure}

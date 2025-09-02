@@ -1,0 +1,7 @@
+SELECT z1."Name", z1."Id" FROM "ZoneInstance" z1 INNER JOIN "ZoneInstanceZoneInstance" z ON z."ToObjectId" = z1."Id" WHERE  z."FromObjectId" = '3538d524-ffb9-4445-a2ee-6440d01e0553';
+
+
+SELECT z1."Name", z1."Id" FROM "ZoneInstance" z1 INNER JOIN "ZoneInstanceZoneInstance" z ON z."ToObjectId" = z1."Id" WHERE  z."FromObjectId" = 'ad1e734e-d2cd-4125-9e83-ab86e4d55b7c';
+
+
+SELECT z1."Name", z1."Id", t."Name" FROM "ZoneInstance" z1 INNER JOIN "ZoneInstanceZoneInstance" z ON z."ToObjectId" = z1."Id" INNER JOIN "ZoneTemplate" t ON z1."TemplateId" = t."Id"  WHERE  z."FromObjectId" = 'ad1e734e-d2cd-4125-9e83-ab86e4d55b7c';

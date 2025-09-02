@@ -1,0 +1,47 @@
+\begin{titlepage}
+\newgeometry{hscale=0.81,vscale=0.8}
+
+\AddToShipoutPicture*{\BackgroundImgTitelPage}
+
+\vspace*{12\bigskipamount}
+
+
+%% Print the title in htwg-teal.
+{\makeatletter
+\fboxsep=0pt
+\colorbox{htwg-white}{\begin{minipage}[t]{145mm}
+    \begin{flushleft}
+        %\vspace{12pt plus 4pt minus 4pt}
+        \bigskip
+        %% Print Report Title
+        \color{eliona-black}\Huge\textbf{\@title}% htwg-teal
+        \\
+        \bigskip
+        \color{eliona-black}\large\textbf{\@subtitle}% htwg-teal
+    \end{flushleft}
+\end{minipage}}
+\makeatother}
+
+\bigskip
+
+from
+%door
+
+\smallskip
+
+%% Print the name of the author.
+{\makeatletter
+\bfseries\@author
+\makeatother}
+
+\vfill
+
+
+
+\bigskip
+\bigskip
+
+%% reset page margins
+\newgeometry{hscale=0.7,vscale=0.8}
+\end{titlepage}
+
