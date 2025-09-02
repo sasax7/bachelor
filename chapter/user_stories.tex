@@ -1,0 +1,37 @@
+\chapter{User Stories and Requirements}% Plan of  Attack
+\label{sec:userstories}
+This section summarizes stakeholder demands as expressed in user stories from workshops and interviews. The points below state \emph{what} users need, at a broad level, without prescribing \emph{how} these needs should be implemented.
+
+\subsection{Monitoring \& Overview}
+\begin{itemize}
+    \item Meaningful insights into overall building performance with anomalies reported.
+    \item An overview/dashboard where anomalies are highlighted and can be filtered, enabling issues to be spotted within seconds.
+    \item Examples of patterns to surface: chillers running with no chilled-water (CHW) demand from AHUs, AC running while floors are unoccupied, AC running at weekends or on public holidays, heating--cooling conflicts on a floor.
+    \item Role-based, customizable overviews (e.g., CIO/CISO/Head of Digital\&IT; Facility/Building Operations Manager) to quickly identify abnormalities that need attention.
+\end{itemize}
+
+\subsection{Baseline \& Drift}
+\begin{itemize}
+    \item Detection of sudden or unusual behaviour against relevant baselines (e.g., calendar, occupancy, weather), such as a heating spike on a Sunday.
+    \item Ability to set targets based on drivers (weather, occupancy, season) and receive alerts when performance drifts from the modeled baseline.
+\end{itemize}
+
+\subsection{Alerts \& Operations}
+\begin{itemize}
+    \item Alerts when anomalies are detected, with ranking or prioritization by estimated financial impact to focus on the largest savings first.
+    \item Alert severity, deduplication, and delivery to e-mail/mobile/CMMS within defined SLAs to keep noise low and response fast.
+    \item Instant alerts for safety- and compliance-relevant indications (e.g., refrigerant behaviour suggesting a leak) to minimize emissions and losses.
+\end{itemize}
+
+\subsection{Drilldowns \& Investigation}
+\begin{itemize}
+    \item Investigation views that correlate data across BACnet/Modbus/IoT to support remote confirmation of likely causes.
+    \item Driver-based context during investigation (weather, occupancy, season) and visibility of deviations from expected behaviour.
+    \item Classification of likely root causes for detected anomalies (e.g., valve leakage, damper failure, sensor fault).
+    \item Recommendations and references when known patterns occur for specific brands/models.
+\end{itemize}
+
+\subsection{Documentation \& Evidence}
+\begin{itemize}
+    \item Options to annotate anomalies with actions and photos so that outcomes and savings are evidenced for finance and reporting.
+\end{itemize}

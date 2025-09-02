@@ -1,17 +1,17 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'main.blg'
-[346] biber-MSWIN64:342> INFO - === 
-[517] Biber.pm:421> INFO - Reading 'main.bcf'
-[625] Biber.pm:999> INFO - Using all citekeys in bib section 0
-[640] Biber.pm:4487> INFO - Processing section 0
-[682] Biber.pm:4678> INFO - Looking for bibtex file 'bib/references.bib' for section 0
-[807] bibtex.pm:1713> INFO - LaTeX decoding ...
-[940] bibtex.pm:1519> INFO - Found BibTeX data source 'bib/references.bib'
-[1803] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1803] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1804] Biber.pm:4307> INFO - Sorting list 'ynt/global//global/global/global' of type 'entry' with template 'ynt' and locale 'en-US'
-[1804] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
-[1972] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[2062] bbl.pm:779> INFO - Output to main.bbl
-[2063] Biber.pm:132> WARN - BibTeX subsystem: warning: comma(s) at end of name (removing)
-[2063] Biber.pm:134> INFO - WARNINGS: 1
+[111] biber-MSWIN64:342> INFO - === 
+[151] Biber.pm:421> INFO - Reading 'main.bcf'
+[257] Biber.pm:999> INFO - Using all citekeys in bib section 0
+[271] Biber.pm:4487> INFO - Processing section 0
+[282] Biber.pm:4678> INFO - Looking for bibtex file 'bib/references.bib' for section 0
+[365] bibtex.pm:1713> INFO - LaTeX decoding ...
+[489] bibtex.pm:1519> INFO - Found BibTeX data source 'bib/references.bib'
+[1190] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1190] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1190] Biber.pm:4307> INFO - Sorting list 'ynt/global//global/global/global' of type 'entry' with template 'ynt' and locale 'en-US'
+[1190] Biber.pm:4313> INFO - No sort tailoring available for locale 'en-US'
+[1275] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[1371] bbl.pm:779> INFO - Output to main.bbl
+[1371] Biber.pm:132> WARN - BibTeX subsystem: warning: comma(s) at end of name (removing)
+[1371] Biber.pm:134> INFO - WARNINGS: 1

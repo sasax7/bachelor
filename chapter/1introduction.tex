@@ -1,77 +1,44 @@
 \chapter{Introduction}
 \label{chap:INTRO}
-% Despite being? but it is used later again
-Believe it or not, SQL was intended to be an easy and approachable language,
-not only for programmers but also for non-technical people, to cater towards
-the needs of business users.\footnote{
-    See for example the vision of the original SQL (or SEQUEL as it was known as then) paper by Chamberlin and Boyce.
-    \url{https://dl.acm.org/doi/10.1145/800296.811515}} \\
-However this original intention never really bore fruit and SQL has become something
-that, at least in my experience, even college students in computer science struggle
-with, usually ending up being borderline afraid of writing raw SQL queries. \\
-Natural Language to SQL is all fine and dandy when it comes to users 
-having prior experience in it and being able to adjust raw generated queries
-to their needs and the exact structure of the database.
-However, it is not really a solution for non-technical users, who have no idea
-about the structure of the database, its tables and relations and would likely
-not know where to start when being confronted with a query that is not 
-executable on the database due to small inaccuracies or ambiguities, 
-let's say a small syntax error or a filter value which does not match any of the records exactly. \\
-To enable communication between a casual user and his data more work is necessary and
-simply tuning a model (either through in-context learning or actual training) 
-to translate natural language to SQL queries might often not be enough 
-to achieve a seamless interaction experience.
-\newline
-\newline
-When the database is more of a Data Warehouse, like it is the case with eliona\footnote{\url{https://eliona.io}}, 
-the situation is even more dire, as the whole system and thus especially the database
-needs to be as flexible as possible to allow for a wide range of use cases.
-While there is an Eliona Ontology, which defines concepts and their relations in
-the context of the platform, it is lenient enough to allow customers 
-free reign over the structuring of their projects (within limits) and therefore the freedom
-to create them in a way that is most suitable for them.
-This is great for flexibility and customizability, but it also means that somehow
-all these different ways of structuring assets, their hierarchy and their data
-need to be taken into account when translating natural language requests to SQL queries.
-\newline
-- asset hierarchy is custom 
-- several temperature assets 
-give me the average temperature on the first floor
--> need to find that first floor 
-and then all temperature assets on that floor
-and query the data of those assets 
-- how to identify the first floor?
-via its asset name it could be named first floor,
-but also only Floor 1 or its simply named one or 1 and the asset type is Floor
-- how to identify the temperature assets?
-they might not have an asset type which is directly linkable with the concept of temperature
-or there might be different types of sensors which measure the temperature
-each with its own set of attributes
-\newline
-\newline
-In contrast openBOS is has a well-defined, much more rigid ontology 
-and structure which is harder to break out of, if possible at all.
-This makes it easier to map natural language queries to accurate SQL queries, as the structure
-might differ from project to project the concepts will be used in the same way
-with less opportunities for misinterpretation and ambiguity or gaps in definitions (discontinuity).
-\newline
-\newline
-As so very often in life, there are a multitude of options to solve a problem 
-but as usual it is about finding the right approach.
-Generally it is prudent to focus on read only queries (Select Statements), 
-starting with a small scope for a first Proof of Concept and then iterate on it,
-slowly expanding the scope and complexity of the questions that can be answered. \\
-A lot might also depend on where the model is supposed to run, e.g. using 
-an external API provider like OpenAI, running a model locally / on-premise or even 
-on edge directly. \\
-For NL2SQL in the context of Ontologies I see two main approaches:
-\begin{enumerate}
-    \item Using the Ontology to contextualize the SQL generation dynamically
-    \item Query "Instance" of the Ontology directly (i.e. as a virtual Knowledge Graph on top of the SQL database) 
-    -> more semantically meaningful queries which are likely easier to understand for the user and easier to generate for the LLM.
-\end{enumerate}
-Being pragmatic, the document will focus on the first approach 
-as it would be the most straightforward to realize.
-The most important piece in this NL2SQL puzzle would then be 
-to find a suitable way to pick the accurate parts the schema 
-for a specific Natural Language query.
+
+The efficient and reliable operation of modern buildings is increasingly dependent on
+data-driven monitoring and analysis. In particular, the automated detection of anomalies
+in energy consumption and technical systems has become an essential component of
+smart building management. Anomalies may indicate inefficiencies, malfunctions, or
+emerging faults, and their early detection can therefore improve energy efficiency,
+reduce costs, and enhance occupant comfort.
+
+Traditionally, anomaly detection in building operations relies on rule-based methods
+such as fixed thresholds or time-based rules. These approaches are simple to implement
+and easy to interpret, making them attractive for facility managers and technicians.
+However, they also face significant limitations. Dynamic load profiles, seasonal
+variations, and complex system interdependencies often cannot be adequately captured
+with static rules. As a result, important anomalies may remain undetected, while
+irrelevant deviations can trigger unnecessary alarms.
+
+In contrast, machine learning (ML) methods provide a data-driven way to model
+complex consumption patterns and identify deviations from expected behavior. They are
+capable of uncovering hidden structures in data and detecting context-dependent
+anomalies that rule-based systems overlook. Nevertheless, pure ML approaches
+introduce challenges of their own: they typically require large amounts of high-quality
+data, can be difficult to interpret, and may generate results that are not easily trusted by
+non-expert users.
+
+Against this background, a hybrid approach combining rule-based techniques with
+machine learning is particularly promising. Rules can ensure the reliable detection of
+well-known deviations and provide interpretability, while ML methods extend the
+detection capabilities to unknown or more complex anomalies. By combining both
+approaches, it is possible to exploit their respective strengths and mitigate their
+individual weaknesses.
+
+The aim of this thesis is therefore to design and evaluate a hybrid anomaly detection
+system for building energy data. The system should (i) reliably detect known
+deviations through rule violations, (ii) identify previously unknown anomalies using ML
+methods, and (iii) demonstrate the conditions under which ML provides measurable
+added value beyond purely rule-based detection. The guiding research question is:
+
+\begin{quote}
+\textit{How can energy anomalies in buildings be detected reliably, and how can a hybrid
+system of rules and machine learning be structured to overcome the limitations of
+traditional approaches?}
+\end{quote}

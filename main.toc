@@ -1,20 +1,25 @@
 \babel@toc {english}{}\relax 
 \contentsline {chapter}{List of Abbreviations}{iii}{chapter*.3}%
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
-\contentsline {chapter}{\numberline {2}Conceptualization}{3}{chapter.2}%
-\contentsline {section}{\numberline {2.1}What could this system do? What kind of questions could it answer?}{3}{section.2.1}%
-\contentsline {section}{\numberline {2.2}What can't it do? What are the limitations?}{4}{section.2.2}%
-\contentsline {section}{\numberline {2.3}What are potential complications to be aware of? (And what are not?)}{5}{section.2.3}%
-\contentsline {section}{\numberline {2.4}What are possible models / approaches with specific models?}{5}{section.2.4}%
-\contentsline {subsection}{\numberline {2.4.1}Proprietary Third Party LLM API Provider}{5}{subsection.2.4.1}%
-\contentsline {subsection}{\numberline {2.4.2}Larger Open-Weight Model}{6}{subsection.2.4.2}%
-\contentsline {subsection}{\numberline {2.4.3}Finetuned Smaller Model}{6}{subsection.2.4.3}%
-\contentsline {subsubsection}{Finetuning Techniques}{6}{subsection.2.4.3}%
-\contentsline {section}{\numberline {2.5}What Consolidations / Simplifications could be done and might even need to be done?}{7}{section.2.5}%
-\contentsline {chapter}{\numberline {3}Attack Plan}{8}{chapter.3}%
-\contentsline {section}{\numberline {3.1}1. Contextualization}{8}{section.3.1}%
-\contentsline {section}{\numberline {3.2}2. Experimentation with different models}{8}{section.3.2}%
-\contentsline {section}{\numberline {3.3}3. Dynamic Contextualization}{9}{section.3.3}%
-\contentsline {chapter}{Bibliography}{9}{section.3.3}%
-\contentsline {chapter}{Bibliography}{10}{chapter*.4}%
+\contentsline {chapter}{\numberline {2}Foundations of Anomaly Detection}{3}{chapter.2}%
+\contentsline {subsection}{\numberline {2.0.1}Types of Anomalies}{3}{subsection.2.0.1}%
+\contentsline {subsection}{\numberline {2.0.2}Anomaly Score}{4}{subsection.2.0.2}%
+\contentsline {subsection}{\numberline {2.0.3}Learning Paradigms}{4}{subsection.2.0.3}%
+\contentsline {subsection}{\numberline {2.0.4}Detection Methods}{4}{subsection.2.0.4}%
+\contentsline {section}{\numberline {2.1}Particularities of Anomaly Detection in Building Energy Time Series}{5}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Learning Paradigms in Building Energy}{5}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Known vs. Unknown Anomalies}{5}{subsection.2.1.2}%
+\contentsline {subsection}{\numberline {2.1.3}Seasonality and Context}{5}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Normal vs. Anomalous Spikes}{6}{subsection.2.1.4}%
+\contentsline {subsection}{\numberline {2.1.5}Data Quality and Sensor Issues}{6}{subsection.2.1.5}%
+\contentsline {subsection}{\numberline {2.1.6}Multi-level and Aggregated Anomalies}{6}{subsection.2.1.6}%
+\contentsline {subsection}{\numberline {2.1.7}Interpretability and Trust}{6}{subsection.2.1.7}%
+\contentsline {chapter}{\numberline {3}User Stories and Requirements}{7}{chapter.3}%
+\contentsline {subsection}{\numberline {3.0.1}Monitoring \& Overview}{7}{subsection.3.0.1}%
+\contentsline {subsection}{\numberline {3.0.2}Baseline \& Drift}{7}{subsection.3.0.2}%
+\contentsline {subsection}{\numberline {3.0.3}Alerts \& Operations}{8}{subsection.3.0.3}%
+\contentsline {subsection}{\numberline {3.0.4}Drilldowns \& Investigation}{8}{subsection.3.0.4}%
+\contentsline {subsection}{\numberline {3.0.5}Documentation \& Evidence}{8}{subsection.3.0.5}%
+\contentsline {chapter}{Bibliography}{8}{subsection.3.0.5}%
+\contentsline {chapter}{Bibliography}{9}{chapter*.4}%
 \contentsfinish 
