@@ -1,10 +1,10 @@
 \relax 
-\providecommand \babel@aux [2]{\global \let \babel@toc \@gobbletwo }
+\providecommand\babel@aux[2]{}
 \@nameuse{bbl@beforestart}
 \providecommand\hyper@newdestlabel[2]{}
 \providecommand\HyField@AuxAddToFields[1]{}
 \providecommand\HyField@AuxAddToCoFields[2]{}
-\abx@aux@refcontext{ynt/global//global/global/global}
+\abx@aux@refcontext{ynt/global//global/global}
 \AC@reset@newl@bel
 \pgfsyspdfmark {pgfid1}{4736286}{50644704}
 \providecommand \oddpage@label [2]{}
@@ -20,37 +20,47 @@
 \newacroplural{RDBMS}[\AC@hyperlink{RDBMS}{RDBMS}]{Relational Database Management Systems}
 \newacro{JSON}[\AC@hyperlink{JSON}{JSON}]{JavaScript Object Notation}
 \newacro{UI}[\AC@hyperlink{UI}{UI}]{User Interface}
+\newacro{HVAC}[\AC@hyperlink{HVAC}{HVAC}]{Heating, Ventilation, and Air Conditioning}
+\newacro{BL}[\AC@hyperlink{BL}{BL}]{Base Load, the minimum level of demand on an electrical grid or system over time}
+\newacro{PL}[\AC@hyperlink{PL}{PL}]{Plug Load, the energy consumed by devices plugged into standard electrical outlets}
+\newacro{SP}[\AC@hyperlink{SP}{SP}]{Setpoint, the target value a controller maintains for a process variable (e.g., temperature)}
 \@writefile{toc}{\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
 \newlabel{chap:INTRO}{{1}{1}{Introduction}{chapter.1}{}}
-\abx@aux@cite{0}{schmidl2022anomaly}
-\abx@aux@segm{0}{0}{schmidl2022anomaly}
-\abx@aux@cite{0}{boniol2023edbt}
-\abx@aux@segm{0}{0}{boniol2023edbt}
-\abx@aux@cite{0}{schmidl2022anomaly}
-\abx@aux@segm{0}{0}{schmidl2022anomaly}
-\@writefile{toc}{\contentsline {chapter}{\numberline {2}Foundations of Anomaly Detection}{3}{chapter.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {2}Fundamentals and Related Work}{3}{chapter.2}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\newlabel{sec:anomaly-detection}{{2}{3}{Foundations of Anomaly Detection}{chapter.2}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.0.1}Types of Anomalies}{3}{subsection.2.0.1}\protected@file@percent }
-\abx@aux@cite{0}{boniol2023edbt}
-\abx@aux@segm{0}{0}{boniol2023edbt}
-\abx@aux@cite{0}{schmidl2022anomaly}
-\abx@aux@segm{0}{0}{schmidl2022anomaly}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.0.2}Anomaly Score}{4}{subsection.2.0.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.0.3}Learning Paradigms}{4}{subsection.2.0.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.0.4}Detection Methods}{4}{subsection.2.0.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {section}{\numberline {2.1}Particularities of Anomaly Detection in Building Energy Time Series}{5}{section.2.1}\protected@file@percent }
-\newlabel{sec:building-anomalies}{{2.1}{5}{Particularities of Anomaly Detection in Building Energy Time Series}{section.2.1}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}Learning Paradigms in Building Energy}{5}{subsection.2.1.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Known vs. Unknown Anomalies}{5}{subsection.2.1.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.3}Seasonality and Context}{5}{subsection.2.1.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.4}Normal vs. Anomalous Spikes}{6}{subsection.2.1.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.5}Data Quality and Sensor Issues}{6}{subsection.2.1.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.6}Multi-level and Aggregated Anomalies}{6}{subsection.2.1.6}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.7}Interpretability and Trust}{6}{subsection.2.1.7}\protected@file@percent }
+\newlabel{chap:fundamentals}{{2}{3}{Fundamentals and Related Work}{chapter.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.1}Technical Foundations of Building Energy Data}{3}{section.2.1}\protected@file@percent }
+\newlabel{sec:building-energy-data}{{2.1}{3}{Technical Foundations of Building Energy Data}{section.2.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}The Causal Chain of Energy Consumption}{3}{subsection.2.1.1}\protected@file@percent }
+\newlabel{subsec:causal-chain-energy-consumption}{{2.1.1}{3}{The Causal Chain of Energy Consumption}{subsection.2.1.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Primary HVAC Loads and Environmental Drivers}{3}{subsection.2.1.2}\protected@file@percent }
+\newlabel{subsec:hvac-environmental-drivers}{{2.1.2}{3}{Primary HVAC Loads and Environmental Drivers}{subsection.2.1.2}{}}
+\AC@undonewlabel{acro:HVAC}
+\newlabel{acro:HVAC}{{2.1.2}{3}{Primary HVAC Loads and Environmental Drivers}{section*.4}{}}
+\acronymused{HVAC}
+\AC@undonewlabel{acro:SP}
+\newlabel{acro:SP}{{2.1.2}{4}{Primary HVAC Loads and Environmental Drivers}{section*.5}{}}
+\acronymused{SP}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.3}Internal Loads and Occupancy Dynamics}{4}{subsection.2.1.3}\protected@file@percent }
+\newlabel{subsec:internal-loads-occupancy}{{2.1.3}{4}{Internal Loads and Occupancy Dynamics}{subsection.2.1.3}{}}
+\AC@undonewlabel{acro:PL}
+\newlabel{acro:PL}{{2.1.3}{4}{Internal Loads and Occupancy Dynamics}{section*.6}{}}
+\acronymused{PL}
+\AC@undonewlabel{acro:BL}
+\newlabel{acro:BL}{{2.1.3}{4}{Internal Loads and Occupancy Dynamics}{section*.7}{}}
+\acronymused{BL}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.4}Structural and Technical Influences}{5}{subsection.2.1.4}\protected@file@percent }
+\newlabel{subsec:structural-technical-influences}{{2.1.4}{5}{Structural and Technical Influences}{subsection.2.1.4}{}}
+\acronymused{HVAC}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.5}Temporal Autocorrelation and Persistence}{5}{subsection.2.1.5}\protected@file@percent }
+\newlabel{subsec:temporal-autocorrelation-persistence}{{2.1.5}{5}{Temporal Autocorrelation and Persistence}{subsection.2.1.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.6}Periodic Variations and Seasonality}{5}{subsection.2.1.6}\protected@file@percent }
+\newlabel{subsec:periodic-variations-seasonality}{{2.1.6}{5}{Periodic Variations and Seasonality}{subsection.2.1.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.7}Statistical Distribution and Stochastic Noise}{6}{subsection.2.1.7}\protected@file@percent }
+\newlabel{subsec:statistical-distribution-stochastic-noise}{{2.1.7}{6}{Statistical Distribution and Stochastic Noise}{subsection.2.1.7}{}}
 \@writefile{toc}{\contentsline {chapter}{\numberline {3}User Stories and Requirements}{7}{chapter.3}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
@@ -62,105 +72,104 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.0.4}Drilldowns \& Investigation}{8}{subsection.3.0.4}\protected@file@percent }
 \@writefile{toc}{\contentsline {subsection}{\numberline {3.0.5}Documentation \& Evidence}{8}{subsection.3.0.5}\protected@file@percent }
 \@writefile{toc}{\contentsline {chapter}{Bibliography}{8}{subsection.3.0.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{Bibliography}{9}{chapter*.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Bibliography}{9}{chapter*.8}\protected@file@percent }
 \ttl@finishall
-\abx@aux@read@bbl@mdfivesum{B81C9777400CD7DAF5E4CF3DF8601D87}
-\abx@aux@read@bblrerun
-\abx@aux@defaultrefcontext{0}{GIGO}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LUNAR}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{SQL01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{DBLP:persons/Codd74}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{Warren1982AnEEProlog}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{NLICOVERAGES}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{Hochreiter:91}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{SemanticLayerPatent}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{androutsopoulos1995naturallanguageinterfacesdatabases}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LSTM}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{AGI02}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ATTENTION}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{cho2014gru}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{sutskever2014sequencesequencelearningneural}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ATHENA}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TRANSFORMER}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{SQLNET}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{seq2sqlwikisql}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{QUERYACCURACY}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{GPT1}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{SPIDER}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{bogin2019representingschemastructuregraph}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{BERT}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{BERTABILITIES}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{WikiSQLSolved}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{GPT-2}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{GPT-3}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{kaplan2020scalinglawsneurallanguage}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{T5}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ATHENA++}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{RATSQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{MEDICALDATASET}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TABERT}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{NATSQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{DEEPDIVENL2SQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{PICARD}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{T5SPIDER}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LoRA}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LLMSFT}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{selfinstruct}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{AGI01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{SURVEYDLNL2SQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{RESDSQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{BIRD}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{Paaß2023TokenizationAndEmbeddings}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{PracticalLoRA}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{alpaca}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LLaMA}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LoRALearnsLessAndForgetsLess}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{EPSemanticLayer}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{DAILSQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{MAMBA}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{Convergence}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{QWEN2.5CODER}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{IBMSemanticLayer}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TRANSFORMERSAREBETTER}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{Injection}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{SPIDER2}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{NL2SQLSurvey_Li_2024}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{NL2SQLSurvey_Li_2024_Repo}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{CODES}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{OpenAITOS}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{KGNL2SQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{WizardLM}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{gliner}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{PIRATES}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{deepseekr1}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES_REALESTATECORE}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES_COVERAGE}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{XiYan-SQL}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES03}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES02}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES04}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{DecoderOnly}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{EncoderOnly}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{EncoderDecoder}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{IBMNLP}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{INFLUXDB01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{MONGODB01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE03}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE02}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE05}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE04}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ELI01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ELI02}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{pkeilbach}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{DBE01}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{LLAMA3.3}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{nolimalongcontextevaluationliteral}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{largelanguagediffusionmodels}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{ONTOLOGIES}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{tinyzero}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{spaCY101}{ynt/global//global/global/global}
-\abx@aux@defaultrefcontext{0}{AMBIGUITY}{ynt/global//global/global/global}
+\abx@aux@read@bbl@mdfivesum{B02BD340440F9B409F07394C448B2E66}
+\abx@aux@defaultrefcontext{0}{GIGO}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LUNAR}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{SQL01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{DBLP:persons/Codd74}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{Warren1982AnEEProlog}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{NLICOVERAGES}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{Hochreiter:91}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{SemanticLayerPatent}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{androutsopoulos1995naturallanguageinterfacesdatabases}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LSTM}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{AGI02}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ATTENTION}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{cho2014gru}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{sutskever2014sequencesequencelearningneural}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ATHENA}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TRANSFORMER}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{SQLNET}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{seq2sqlwikisql}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{QUERYACCURACY}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{GPT1}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{SPIDER}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{bogin2019representingschemastructuregraph}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{BERT}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{BERTABILITIES}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{WikiSQLSolved}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{GPT-2}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{GPT-3}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{kaplan2020scalinglawsneurallanguage}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{T5}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ATHENA++}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{RATSQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{MEDICALDATASET}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TABERT}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{NATSQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{DEEPDIVENL2SQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{PICARD}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{T5SPIDER}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LoRA}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LLMSFT}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{selfinstruct}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{AGI01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{SURVEYDLNL2SQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{RESDSQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{BIRD}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{Paaß2023TokenizationAndEmbeddings}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{PracticalLoRA}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{alpaca}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LLaMA}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LoRALearnsLessAndForgetsLess}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{EPSemanticLayer}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{DAILSQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{MAMBA}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{Convergence}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{QWEN2.5CODER}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{IBMSemanticLayer}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TRANSFORMERSAREBETTER}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{Injection}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{SPIDER2}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{NL2SQLSurvey_Li_2024}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{NL2SQLSurvey_Li_2024_Repo}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{CODES}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{OpenAITOS}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{KGNL2SQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{WizardLM}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{gliner}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{PIRATES}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{deepseekr1}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES_REALESTATECORE}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES_COVERAGE}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{XiYan-SQL}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{POSTGRES01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{POSTGRES03}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{POSTGRES02}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{POSTGRES04}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{DecoderOnly}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{EncoderOnly}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{EncoderDecoder}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{IBMNLP}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{INFLUXDB01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{MONGODB01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TIMESCALE01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TIMESCALE03}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TIMESCALE02}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TIMESCALE05}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{TIMESCALE04}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ELI01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ELI02}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{pkeilbach}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{DBE01}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{LLAMA3.3}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{nolimalongcontextevaluationliteral}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{largelanguagediffusionmodels}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{ONTOLOGIES}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{tinyzero}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{spaCY101}{ynt/global//global/global}
+\abx@aux@defaultrefcontext{0}{AMBIGUITY}{ynt/global//global/global}
 \gdef \@abspage@last{23}

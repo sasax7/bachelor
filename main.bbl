@@ -1,5 +1,5 @@
 % $ biblatex auxiliary file $
-% $ biblatex bbl format version 3.3 $
+% $ biblatex bbl format version 3.2 $
 % Do not modify the above lines!
 %
 % This is an auxiliary file used by the 'biblatex' package.
@@ -18,8 +18,8 @@
 
 
 \refsection{0}
-  \datalist[entry]{ynt/global//global/global/global}
-    \entry{GIGO}{online}{}{}
+  \datalist[entry]{ynt/global//global/global}
+    \entry{GIGO}{online}{}
       \name{author}{1}{}{%
         {{hash=e5b6c5a2d460fa98a6f709c2b84be250}{%
            family={Times},
@@ -29,12 +29,10 @@
       }
       \strng{namehash}{e5b6c5a2d460fa98a6f709c2b84be250}
       \strng{fullhash}{e5b6c5a2d460fa98a6f709c2b84be250}
-      \strng{fullhashraw}{e5b6c5a2d460fa98a6f709c2b84be250}
       \strng{bibnamehash}{e5b6c5a2d460fa98a6f709c2b84be250}
       \strng{authorbibnamehash}{e5b6c5a2d460fa98a6f709c2b84be250}
       \strng{authornamehash}{e5b6c5a2d460fa98a6f709c2b84be250}
       \strng{authorfullhash}{e5b6c5a2d460fa98a6f709c2b84be250}
-      \strng{authorfullhashraw}{e5b6c5a2d460fa98a6f709c2b84be250}
       \field{labelalpha}{Tim57}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -54,7 +52,7 @@
       \verb https://www.newspapers.com/article/the-times/50687334/
       \endverb
     \endentry
-    \entry{LUNAR}{article}{}{}
+    \entry{LUNAR}{article}{}
       \name{author}{3}{}{%
         {{hash=3f87bca58355044d1a517d432000a41b}{%
            family={Woods},
@@ -74,12 +72,10 @@
       }
       \strng{namehash}{25b53a2176b5c48468004b774a40e4b1}
       \strng{fullhash}{25b53a2176b5c48468004b774a40e4b1}
-      \strng{fullhashraw}{25b53a2176b5c48468004b774a40e4b1}
       \strng{bibnamehash}{25b53a2176b5c48468004b774a40e4b1}
       \strng{authorbibnamehash}{25b53a2176b5c48468004b774a40e4b1}
       \strng{authornamehash}{25b53a2176b5c48468004b774a40e4b1}
       \strng{authorfullhash}{25b53a2176b5c48468004b774a40e4b1}
-      \strng{authorfullhashraw}{25b53a2176b5c48468004b774a40e4b1}
       \field{labelalpha}{WKW72}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -90,7 +86,7 @@
       \field{year}{1972}
       \true{nocite}
     \endentry
-    \entry{SQL01}{inproceedings}{}{}
+    \entry{SQL01}{inproceedings}{}
       \name{author}{2}{}{%
         {{hash=0d8010431671d34bdbf3a655683bb50c}{%
            family={Chamberlin},
@@ -111,12 +107,10 @@
       }
       \strng{namehash}{6886fd79ea2c659a3bd3296ceb18b81a}
       \strng{fullhash}{6886fd79ea2c659a3bd3296ceb18b81a}
-      \strng{fullhashraw}{6886fd79ea2c659a3bd3296ceb18b81a}
       \strng{bibnamehash}{6886fd79ea2c659a3bd3296ceb18b81a}
       \strng{authorbibnamehash}{6886fd79ea2c659a3bd3296ceb18b81a}
       \strng{authornamehash}{6886fd79ea2c659a3bd3296ceb18b81a}
       \strng{authorfullhash}{6886fd79ea2c659a3bd3296ceb18b81a}
-      \strng{authorfullhashraw}{6886fd79ea2c659a3bd3296ceb18b81a}
       \field{labelalpha}{CB74}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -142,7 +136,7 @@
       \endverb
       \keyw{Query Languages,Information Retrieval,Data Manipulation Languages,Data Base Management Systems}
     \endentry
-    \entry{DBLP:persons/Codd74}{inproceedings}{}{}
+    \entry{DBLP:persons/Codd74}{inproceedings}{}
       \name{author}{1}{}{%
         {{hash=575e6ec8dab1a34c19f7021664baaccc}{%
            family={Codd},
@@ -167,16 +161,13 @@
       }
       \strng{namehash}{575e6ec8dab1a34c19f7021664baaccc}
       \strng{fullhash}{575e6ec8dab1a34c19f7021664baaccc}
-      \strng{fullhashraw}{575e6ec8dab1a34c19f7021664baaccc}
       \strng{bibnamehash}{575e6ec8dab1a34c19f7021664baaccc}
       \strng{authorbibnamehash}{575e6ec8dab1a34c19f7021664baaccc}
       \strng{authornamehash}{575e6ec8dab1a34c19f7021664baaccc}
       \strng{authorfullhash}{575e6ec8dab1a34c19f7021664baaccc}
-      \strng{authorfullhashraw}{575e6ec8dab1a34c19f7021664baaccc}
       \strng{editorbibnamehash}{3f6ac403d911d5ca527612105d8d92b2}
       \strng{editornamehash}{3f6ac403d911d5ca527612105d8d92b2}
       \strng{editorfullhash}{3f6ac403d911d5ca527612105d8d92b2}
-      \strng{editorfullhashraw}{3f6ac403d911d5ca527612105d8d92b2}
       \field{labelalpha}{Cod74}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -190,7 +181,7 @@
       \field{pages}{179\bibrangedash 200}
       \range{pages}{22}
     \endentry
-    \entry{Warren1982AnEEProlog}{article}{}{}
+    \entry{Warren1982AnEEProlog}{article}{}
       \name{author}{2}{}{%
         {{hash=4f07f9a39330b5efe42e9fa02f38f2a5}{%
            family={Warren},
@@ -205,12 +196,10 @@
       }
       \strng{namehash}{a4fabb38512ec017fcdcd639c7ba8b30}
       \strng{fullhash}{a4fabb38512ec017fcdcd639c7ba8b30}
-      \strng{fullhashraw}{a4fabb38512ec017fcdcd639c7ba8b30}
       \strng{bibnamehash}{a4fabb38512ec017fcdcd639c7ba8b30}
       \strng{authorbibnamehash}{a4fabb38512ec017fcdcd639c7ba8b30}
       \strng{authornamehash}{a4fabb38512ec017fcdcd639c7ba8b30}
       \strng{authorfullhash}{a4fabb38512ec017fcdcd639c7ba8b30}
-      \strng{authorfullhashraw}{a4fabb38512ec017fcdcd639c7ba8b30}
       \field{labelalpha}{WP82}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -230,7 +219,7 @@
       \verb https://aclanthology.org/J82-3002/
       \endverb
     \endentry
-    \entry{NLICOVERAGES}{inproceedings}{}{}
+    \entry{NLICOVERAGES}{inproceedings}{}
       \name{author}{1}{}{%
         {{hash=f5c94ac5a3f0a6dbf593566669d44f19}{%
            family={Tennant},
@@ -246,12 +235,10 @@
       }
       \strng{namehash}{f5c94ac5a3f0a6dbf593566669d44f19}
       \strng{fullhash}{f5c94ac5a3f0a6dbf593566669d44f19}
-      \strng{fullhashraw}{f5c94ac5a3f0a6dbf593566669d44f19}
       \strng{bibnamehash}{f5c94ac5a3f0a6dbf593566669d44f19}
       \strng{authorbibnamehash}{f5c94ac5a3f0a6dbf593566669d44f19}
       \strng{authornamehash}{f5c94ac5a3f0a6dbf593566669d44f19}
       \strng{authorfullhash}{f5c94ac5a3f0a6dbf593566669d44f19}
-      \strng{authorfullhashraw}{f5c94ac5a3f0a6dbf593566669d44f19}
       \field{labelalpha}{Ten84}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -276,7 +263,7 @@
       \verb https://doi.org/10.1145/1499310.1499391
       \endverb
     \endentry
-    \entry{Hochreiter:91}{misc}{}{}
+    \entry{Hochreiter:91}{misc}{}
       \name{author}{1}{}{%
         {{hash=41b31e29fb2bdbf9f5c9c1b0d5b3e815}{%
            family={Hochreiter},
@@ -286,12 +273,10 @@
       }
       \strng{namehash}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
       \strng{fullhash}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
-      \strng{fullhashraw}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
       \strng{bibnamehash}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
       \strng{authorbibnamehash}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
       \strng{authornamehash}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
       \strng{authorfullhash}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
-      \strng{authorfullhashraw}{41b31e29fb2bdbf9f5c9c1b0d5b3e815}
       \field{labelalpha}{Hoc91}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -302,7 +287,7 @@
       \true{nocite}
       \keyw{juergen}
     \endentry
-    \entry{SemanticLayerPatent}{online}{}{}
+    \entry{SemanticLayerPatent}{online}{}
       \name{author}{1}{}{%
         {{hash=28ae3d22ffdcce69f853c2d1e93393c3}{%
            family={Jean-Michel\bibnamedelima Cambot},
@@ -312,12 +297,10 @@
       }
       \strng{namehash}{28ae3d22ffdcce69f853c2d1e93393c3}
       \strng{fullhash}{28ae3d22ffdcce69f853c2d1e93393c3}
-      \strng{fullhashraw}{28ae3d22ffdcce69f853c2d1e93393c3}
       \strng{bibnamehash}{28ae3d22ffdcce69f853c2d1e93393c3}
       \strng{authorbibnamehash}{28ae3d22ffdcce69f853c2d1e93393c3}
       \strng{authornamehash}{28ae3d22ffdcce69f853c2d1e93393c3}
       \strng{authorfullhash}{28ae3d22ffdcce69f853c2d1e93393c3}
-      \strng{authorfullhashraw}{28ae3d22ffdcce69f853c2d1e93393c3}
       \field{labelalpha}{Jea92}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -338,7 +321,7 @@
       \verb https://patents.google.com/patent/US5555403
       \endverb
     \endentry
-    \entry{androutsopoulos1995naturallanguageinterfacesdatabases}{article}{}{}
+    \entry{androutsopoulos1995naturallanguageinterfacesdatabases}{article}{}
       \name{author}{3}{}{%
         {{hash=993c6665eabc439d4f27b92a38ab1e13}{%
            family={Androutsopoulos},
@@ -358,12 +341,10 @@
       }
       \strng{namehash}{2e4c39ff1c532be5ce91c3278567bfdf}
       \strng{fullhash}{2e4c39ff1c532be5ce91c3278567bfdf}
-      \strng{fullhashraw}{2e4c39ff1c532be5ce91c3278567bfdf}
       \strng{bibnamehash}{2e4c39ff1c532be5ce91c3278567bfdf}
       \strng{authorbibnamehash}{2e4c39ff1c532be5ce91c3278567bfdf}
       \strng{authornamehash}{2e4c39ff1c532be5ce91c3278567bfdf}
       \strng{authorfullhash}{2e4c39ff1c532be5ce91c3278567bfdf}
-      \strng{authorfullhashraw}{2e4c39ff1c532be5ce91c3278567bfdf}
       \field{labelalpha}{ART95}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -392,7 +373,7 @@
       \verb https://arxiv.org/abs/cmp-lg/9503016
       \endverb
     \endentry
-    \entry{LSTM}{article}{}{}
+    \entry{LSTM}{article}{}
       \name{author}{2}{}{%
         {{hash=41b31e29fb2bdbf9f5c9c1b0d5b3e815}{%
            family={Hochreiter},
@@ -407,12 +388,10 @@
       }
       \strng{namehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
       \strng{fullhash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
-      \strng{fullhashraw}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
       \strng{bibnamehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
       \strng{authorbibnamehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
       \strng{authornamehash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
       \strng{authorfullhash}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
-      \strng{authorfullhashraw}{4c2e1e2e1ac91e1df9d4f7b85ebe39b4}
       \field{labelalpha}{HS97}
       \field{sortinit}{1}
       \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
@@ -430,7 +409,7 @@
       \verb 10.1162/neco.1997.9.8.1735
       \endverb
     \endentry
-    \entry{AGI02}{book}{}{}
+    \entry{AGI02}{book}{}
       \name{author}{2}{}{%
         {{hash=331deb2d3d50e345f0f45753e8910c60}{%
            family={Goerzel},
@@ -455,16 +434,13 @@
       }
       \strng{namehash}{087e4b7953f95d2978a7c4903fd4f018}
       \strng{fullhash}{087e4b7953f95d2978a7c4903fd4f018}
-      \strng{fullhashraw}{087e4b7953f95d2978a7c4903fd4f018}
       \strng{bibnamehash}{087e4b7953f95d2978a7c4903fd4f018}
       \strng{authorbibnamehash}{087e4b7953f95d2978a7c4903fd4f018}
       \strng{authornamehash}{087e4b7953f95d2978a7c4903fd4f018}
       \strng{authorfullhash}{087e4b7953f95d2978a7c4903fd4f018}
-      \strng{authorfullhashraw}{087e4b7953f95d2978a7c4903fd4f018}
       \strng{editorbibnamehash}{6fdaea3d35ab627259ad9ceddc5ef569}
       \strng{editornamehash}{6fdaea3d35ab627259ad9ceddc5ef569}
       \strng{editorfullhash}{6fdaea3d35ab627259ad9ceddc5ef569}
-      \strng{editorfullhashraw}{6fdaea3d35ab627259ad9ceddc5ef569}
       \field{labelalpha}{GP07}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -487,7 +463,7 @@
       \verb https://link.springer.com/book/10.1007/978-3-540-68677-4
       \endverb
     \endentry
-    \entry{ATTENTION}{article}{}{}
+    \entry{ATTENTION}{article}{}
       \name{author}{3}{}{%
         {{hash=6d80adec79a13a33e73215c5f46f1605}{%
            family={Bahdanau},
@@ -507,12 +483,10 @@
       }
       \strng{namehash}{ccf5ebef61998aaab5ec6eace8f4564d}
       \strng{fullhash}{ccf5ebef61998aaab5ec6eace8f4564d}
-      \strng{fullhashraw}{ccf5ebef61998aaab5ec6eace8f4564d}
       \strng{bibnamehash}{ccf5ebef61998aaab5ec6eace8f4564d}
       \strng{authorbibnamehash}{ccf5ebef61998aaab5ec6eace8f4564d}
       \strng{authornamehash}{ccf5ebef61998aaab5ec6eace8f4564d}
       \strng{authorfullhash}{ccf5ebef61998aaab5ec6eace8f4564d}
-      \strng{authorfullhashraw}{ccf5ebef61998aaab5ec6eace8f4564d}
       \field{labelalpha}{BCB14}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -535,7 +509,7 @@
       \verb https://arxiv.org/abs/1409.0473
       \endverb
     \endentry
-    \entry{cho2014gru}{inproceedings}{}{}
+    \entry{cho2014gru}{inproceedings}{}
       \name{author}{7}{}{%
         {{hash=3da7501a79d9346572c7fd6e41b615df}{%
            family={Cho},
@@ -600,16 +574,13 @@
       }
       \strng{namehash}{9b1920db887fe0d658725c1e606b61f4}
       \strng{fullhash}{4add5b8d13cfc79333badfc18d267954}
-      \strng{fullhashraw}{4add5b8d13cfc79333badfc18d267954}
       \strng{bibnamehash}{9b1920db887fe0d658725c1e606b61f4}
       \strng{authorbibnamehash}{9b1920db887fe0d658725c1e606b61f4}
       \strng{authornamehash}{9b1920db887fe0d658725c1e606b61f4}
       \strng{authorfullhash}{4add5b8d13cfc79333badfc18d267954}
-      \strng{authorfullhashraw}{4add5b8d13cfc79333badfc18d267954}
       \strng{editorbibnamehash}{e2187b98613360816f323b4969a45b54}
       \strng{editornamehash}{e2187b98613360816f323b4969a45b54}
       \strng{editorfullhash}{e2187b98613360816f323b4969a45b54}
-      \strng{editorfullhashraw}{e2187b98613360816f323b4969a45b54}
       \field{labelalpha}{Cho+14}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -637,7 +608,7 @@
       \verb https://arxiv.org/abs/1406.1078
       \endverb
     \endentry
-    \entry{sutskever2014sequencesequencelearningneural}{inproceedings}{}{}
+    \entry{sutskever2014sequencesequencelearningneural}{inproceedings}{}
       \name{author}{3}{}{%
         {{hash=8d569d1d5b8b5a7836017a98b430f959}{%
            family={Sutskever},
@@ -663,12 +634,10 @@
       }
       \strng{namehash}{d60494862bf48faf76d925f3780a6aee}
       \strng{fullhash}{d60494862bf48faf76d925f3780a6aee}
-      \strng{fullhashraw}{d60494862bf48faf76d925f3780a6aee}
       \strng{bibnamehash}{d60494862bf48faf76d925f3780a6aee}
       \strng{authorbibnamehash}{d60494862bf48faf76d925f3780a6aee}
       \strng{authornamehash}{d60494862bf48faf76d925f3780a6aee}
       \strng{authorfullhash}{d60494862bf48faf76d925f3780a6aee}
-      \strng{authorfullhashraw}{d60494862bf48faf76d925f3780a6aee}
       \field{labelalpha}{SVL14}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -694,7 +663,7 @@
       \verb https://arxiv.org/abs/1409.3215
       \endverb
     \endentry
-    \entry{ATHENA}{article}{}{}
+    \entry{ATHENA}{article}{}
       \name{author}{6}{}{%
         {{hash=aa4c810638779bcdaf224c4e117fc751}{%
            family={Saha},
@@ -732,12 +701,10 @@
       }
       \strng{namehash}{f95d90a75f9939297d90e406b0fe58df}
       \strng{fullhash}{0ee538981eaf166653a3f582182ea1ed}
-      \strng{fullhashraw}{0ee538981eaf166653a3f582182ea1ed}
       \strng{bibnamehash}{f95d90a75f9939297d90e406b0fe58df}
       \strng{authorbibnamehash}{f95d90a75f9939297d90e406b0fe58df}
       \strng{authornamehash}{f95d90a75f9939297d90e406b0fe58df}
       \strng{authorfullhash}{0ee538981eaf166653a3f582182ea1ed}
-      \strng{authorfullhashraw}{0ee538981eaf166653a3f582182ea1ed}
       \field{labelalpha}{Sah+16}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -764,7 +731,7 @@
       \verb https://doi.org/10.14778/2994509.2994536
       \endverb
     \endentry
-    \entry{TRANSFORMER}{article}{}{}
+    \entry{TRANSFORMER}{article}{}
       \name{author}{8}{}{%
         {{hash=7f28e84700536646dd6620a0db07ad09}{%
            family={Vaswani},
@@ -815,12 +782,10 @@
       }
       \strng{namehash}{ee273ab30cfb889666f8c4d806eb9ce7}
       \strng{fullhash}{f82970bbd2bdd7a002d2af62b743d5cc}
-      \strng{fullhashraw}{f82970bbd2bdd7a002d2af62b743d5cc}
       \strng{bibnamehash}{ee273ab30cfb889666f8c4d806eb9ce7}
       \strng{authorbibnamehash}{ee273ab30cfb889666f8c4d806eb9ce7}
       \strng{authornamehash}{ee273ab30cfb889666f8c4d806eb9ce7}
       \strng{authorfullhash}{f82970bbd2bdd7a002d2af62b743d5cc}
-      \strng{authorfullhashraw}{f82970bbd2bdd7a002d2af62b743d5cc}
       \field{labelalpha}{Vas+17}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -845,7 +810,7 @@
       \verb http://arxiv.org/abs/1706.03762
       \endverb
     \endentry
-    \entry{SQLNET}{article}{}{}
+    \entry{SQLNET}{article}{}
       \name{author}{3}{}{%
         {{hash=3aa866676575595f7817661219226271}{%
            family={Xu},
@@ -865,12 +830,10 @@
       }
       \strng{namehash}{d74bba42ed012920e75d20d01a788ba2}
       \strng{fullhash}{d74bba42ed012920e75d20d01a788ba2}
-      \strng{fullhashraw}{d74bba42ed012920e75d20d01a788ba2}
       \strng{bibnamehash}{d74bba42ed012920e75d20d01a788ba2}
       \strng{authorbibnamehash}{d74bba42ed012920e75d20d01a788ba2}
       \strng{authornamehash}{d74bba42ed012920e75d20d01a788ba2}
       \strng{authorfullhash}{d74bba42ed012920e75d20d01a788ba2}
-      \strng{authorfullhashraw}{d74bba42ed012920e75d20d01a788ba2}
       \field{labelalpha}{XLS17}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -890,7 +853,7 @@
       \verb https://arxiv.org/abs/1711.04436
       \endverb
     \endentry
-    \entry{seq2sqlwikisql}{misc}{}{}
+    \entry{seq2sqlwikisql}{misc}{}
       \name{author}{3}{}{%
         {{hash=b9e3c1ea1561174dcce1d2598b711a6d}{%
            family={Zhong},
@@ -910,12 +873,10 @@
       }
       \strng{namehash}{d880fbd54e9e3f810d48dfa7cbe6c396}
       \strng{fullhash}{d880fbd54e9e3f810d48dfa7cbe6c396}
-      \strng{fullhashraw}{d880fbd54e9e3f810d48dfa7cbe6c396}
       \strng{bibnamehash}{d880fbd54e9e3f810d48dfa7cbe6c396}
       \strng{authorbibnamehash}{d880fbd54e9e3f810d48dfa7cbe6c396}
       \strng{authornamehash}{d880fbd54e9e3f810d48dfa7cbe6c396}
       \strng{authorfullhash}{d880fbd54e9e3f810d48dfa7cbe6c396}
-      \strng{authorfullhashraw}{d880fbd54e9e3f810d48dfa7cbe6c396}
       \field{labelalpha}{ZXS17}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -938,7 +899,7 @@
       \verb https://arxiv.org/abs/1709.00103
       \endverb
     \endentry
-    \entry{QUERYACCURACY}{inproceedings}{}{}
+    \entry{QUERYACCURACY}{inproceedings}{}
       \name{author}{6}{}{%
         {{hash=45e7ee9006338f36a0f54e376e63620c}{%
            family={Cai},
@@ -979,12 +940,10 @@
       }
       \strng{namehash}{dc3fbc00e3e46290eb0d57d31097e802}
       \strng{fullhash}{9f81bceada8708b54d4ad8558003179e}
-      \strng{fullhashraw}{9f81bceada8708b54d4ad8558003179e}
       \strng{bibnamehash}{dc3fbc00e3e46290eb0d57d31097e802}
       \strng{authorbibnamehash}{dc3fbc00e3e46290eb0d57d31097e802}
       \strng{authornamehash}{dc3fbc00e3e46290eb0d57d31097e802}
       \strng{authorfullhash}{9f81bceada8708b54d4ad8558003179e}
-      \strng{authorfullhashraw}{9f81bceada8708b54d4ad8558003179e}
       \field{labelalpha}{Cai+18}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1006,7 +965,7 @@
       \verb https://arxiv.org/abs/1711.06061
       \endverb
     \endentry
-    \entry{GPT1}{article}{}{}
+    \entry{GPT1}{article}{}
       \name{author}{4}{}{%
         {{hash=a812c46caad94fc8701be37871f303ba}{%
            family={Radford},
@@ -1031,12 +990,10 @@
       }
       \strng{namehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{fullhash}{fbc85d06f02fc1534a6ba28d0d6e5c89}
-      \strng{fullhashraw}{fbc85d06f02fc1534a6ba28d0d6e5c89}
       \strng{bibnamehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{authorbibnamehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{authornamehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{authorfullhash}{fbc85d06f02fc1534a6ba28d0d6e5c89}
-      \strng{authorfullhashraw}{fbc85d06f02fc1534a6ba28d0d6e5c89}
       \field{extraname}{1}
       \field{labelalpha}{Rad+18}
       \field{sortinit}{2}
@@ -1053,7 +1010,7 @@
       \verb https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf
       \endverb
     \endentry
-    \entry{SPIDER}{inproceedings}{}{}
+    \entry{SPIDER}{inproceedings}{}
       \name{author}{12}{}{%
         {{hash=fe5435f0fc61cb65658815c3b6163c49}{%
            family={Yu},
@@ -1146,16 +1103,13 @@
       }
       \strng{namehash}{e29a2331dcb29ec368396a689685f751}
       \strng{fullhash}{05244446e29efb97aaff70154bae996e}
-      \strng{fullhashraw}{05244446e29efb97aaff70154bae996e}
       \strng{bibnamehash}{e29a2331dcb29ec368396a689685f751}
       \strng{authorbibnamehash}{e29a2331dcb29ec368396a689685f751}
       \strng{authornamehash}{e29a2331dcb29ec368396a689685f751}
       \strng{authorfullhash}{05244446e29efb97aaff70154bae996e}
-      \strng{authorfullhashraw}{05244446e29efb97aaff70154bae996e}
       \strng{editorbibnamehash}{c27fe85ef91a622b9d234b9819edde46}
       \strng{editornamehash}{c27fe85ef91a622b9d234b9819edde46}
       \strng{editorfullhash}{b2e5384e3dd737e1c34ce701e2f925d2}
-      \strng{editorfullhashraw}{b2e5384e3dd737e1c34ce701e2f925d2}
       \field{labelalpha}{Yu+18}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1179,7 +1133,7 @@
       \verb https://aclanthology.org/D18-1425/
       \endverb
     \endentry
-    \entry{bogin2019representingschemastructuregraph}{misc}{}{}
+    \entry{bogin2019representingschemastructuregraph}{misc}{}
       \name{author}{3}{}{%
         {{hash=6f46899228a16bc50874fe039c9747d8}{%
            family={Bogin},
@@ -1199,12 +1153,10 @@
       }
       \strng{namehash}{bd1142c819d78db1cb86e993e9afb983}
       \strng{fullhash}{bd1142c819d78db1cb86e993e9afb983}
-      \strng{fullhashraw}{bd1142c819d78db1cb86e993e9afb983}
       \strng{bibnamehash}{bd1142c819d78db1cb86e993e9afb983}
       \strng{authorbibnamehash}{bd1142c819d78db1cb86e993e9afb983}
       \strng{authornamehash}{bd1142c819d78db1cb86e993e9afb983}
       \strng{authorfullhash}{bd1142c819d78db1cb86e993e9afb983}
-      \strng{authorfullhashraw}{bd1142c819d78db1cb86e993e9afb983}
       \field{labelalpha}{BGB19}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1227,7 +1179,7 @@
       \verb https://arxiv.org/abs/1905.06241
       \endverb
     \endentry
-    \entry{BERT}{inproceedings}{}{}
+    \entry{BERT}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=13202969e372bc82318f9629cbdd199b}{%
            family={Devlin},
@@ -1272,16 +1224,13 @@
       }
       \strng{namehash}{ad8e2e2a80d28ade21e86852b804fc9b}
       \strng{fullhash}{e8bccd48302a14eeba57d9dce2f49ef4}
-      \strng{fullhashraw}{e8bccd48302a14eeba57d9dce2f49ef4}
       \strng{bibnamehash}{ad8e2e2a80d28ade21e86852b804fc9b}
       \strng{authorbibnamehash}{ad8e2e2a80d28ade21e86852b804fc9b}
       \strng{authornamehash}{ad8e2e2a80d28ade21e86852b804fc9b}
       \strng{authorfullhash}{e8bccd48302a14eeba57d9dce2f49ef4}
-      \strng{authorfullhashraw}{e8bccd48302a14eeba57d9dce2f49ef4}
       \strng{editorbibnamehash}{3ba8abc3fd60f22784bd617fd230d1c6}
       \strng{editornamehash}{3ba8abc3fd60f22784bd617fd230d1c6}
       \strng{editorfullhash}{3ba8abc3fd60f22784bd617fd230d1c6}
-      \strng{editorfullhashraw}{3ba8abc3fd60f22784bd617fd230d1c6}
       \field{labelalpha}{Dev+19}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1305,7 +1254,7 @@
       \verb https://arxiv.org/abs/1810.04805
       \endverb
     \endentry
-    \entry{BERTABILITIES}{article}{}{}
+    \entry{BERTABILITIES}{article}{}
       \name{author}{1}{}{%
         {{hash=33b00f3e2f4f1bb310f1cf8d4a4c500a}{%
            family={Goldberg},
@@ -1315,12 +1264,10 @@
       }
       \strng{namehash}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
       \strng{fullhash}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
-      \strng{fullhashraw}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
       \strng{bibnamehash}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
       \strng{authorbibnamehash}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
       \strng{authornamehash}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
       \strng{authorfullhash}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
-      \strng{authorfullhashraw}{33b00f3e2f4f1bb310f1cf8d4a4c500a}
       \field{labelalpha}{Gol19}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1342,7 +1289,7 @@
       \verb http://arxiv.org/abs/1901.05287
       \endverb
     \endentry
-    \entry{WikiSQLSolved}{article}{}{}
+    \entry{WikiSQLSolved}{article}{}
       \name{author}{4}{}{%
         {{hash=0ed7d7c352daa4be473dfb4f526c7714}{%
            family={Hwang},
@@ -1367,12 +1314,10 @@
       }
       \strng{namehash}{73e9cac85a0d7bfa14e0110cfb392122}
       \strng{fullhash}{ddfe7f9da06466f7d310e86d72fd5268}
-      \strng{fullhashraw}{ddfe7f9da06466f7d310e86d72fd5268}
       \strng{bibnamehash}{73e9cac85a0d7bfa14e0110cfb392122}
       \strng{authorbibnamehash}{73e9cac85a0d7bfa14e0110cfb392122}
       \strng{authornamehash}{73e9cac85a0d7bfa14e0110cfb392122}
       \strng{authorfullhash}{ddfe7f9da06466f7d310e86d72fd5268}
-      \strng{authorfullhashraw}{ddfe7f9da06466f7d310e86d72fd5268}
       \field{labelalpha}{Hwa+19}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1394,7 +1339,7 @@
       \verb http://arxiv.org/abs/1902.01069
       \endverb
     \endentry
-    \entry{GPT-2}{article}{}{}
+    \entry{GPT-2}{article}{}
       \name{author}{6}{}{%
         {{hash=a812c46caad94fc8701be37871f303ba}{%
            family={Radford},
@@ -1429,12 +1374,10 @@
       }
       \strng{namehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{fullhash}{f577afbbbc5ae55cee9f0d9f79adcb02}
-      \strng{fullhashraw}{f577afbbbc5ae55cee9f0d9f79adcb02}
       \strng{bibnamehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{authorbibnamehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{authornamehash}{ca3baa5a22057195db1c71be39b4c922}
       \strng{authorfullhash}{f577afbbbc5ae55cee9f0d9f79adcb02}
-      \strng{authorfullhashraw}{f577afbbbc5ae55cee9f0d9f79adcb02}
       \field{extraname}{2}
       \field{labelalpha}{Rad+19}
       \field{sortinit}{2}
@@ -1451,7 +1394,7 @@
       \verb https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
       \endverb
     \endentry
-    \entry{GPT-3}{inproceedings}{}{}
+    \entry{GPT-3}{inproceedings}{}
       \name{author}{31}{}{%
         {{hash=7c16e8d36475e58d4f2d161e6ecb7704}{%
            family={Brown},
@@ -1617,12 +1560,10 @@
       }
       \strng{namehash}{0884233a667161739ddd01569813457f}
       \strng{fullhash}{b108601e4cbc36ef53b96ac01974e069}
-      \strng{fullhashraw}{b108601e4cbc36ef53b96ac01974e069}
       \strng{bibnamehash}{0884233a667161739ddd01569813457f}
       \strng{authorbibnamehash}{0884233a667161739ddd01569813457f}
       \strng{authornamehash}{0884233a667161739ddd01569813457f}
       \strng{authorfullhash}{b108601e4cbc36ef53b96ac01974e069}
-      \strng{authorfullhashraw}{b108601e4cbc36ef53b96ac01974e069}
       \field{labelalpha}{Bro+20}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1647,7 +1588,7 @@
       \verb https://arxiv.org/abs/2005.14165
       \endverb
     \endentry
-    \entry{kaplan2020scalinglawsneurallanguage}{article}{}{}
+    \entry{kaplan2020scalinglawsneurallanguage}{article}{}
       \name{author}{10}{}{%
         {{hash=9e85370e215d552f72c95a2b63a37802}{%
            family={Kaplan},
@@ -1702,12 +1643,10 @@
       }
       \strng{namehash}{b2dab6d559c573eed2d134686678fe84}
       \strng{fullhash}{e6d1bc69376f936360a0a70ddcc99051}
-      \strng{fullhashraw}{e6d1bc69376f936360a0a70ddcc99051}
       \strng{bibnamehash}{b2dab6d559c573eed2d134686678fe84}
       \strng{authorbibnamehash}{b2dab6d559c573eed2d134686678fe84}
       \strng{authornamehash}{b2dab6d559c573eed2d134686678fe84}
       \strng{authorfullhash}{e6d1bc69376f936360a0a70ddcc99051}
-      \strng{authorfullhashraw}{e6d1bc69376f936360a0a70ddcc99051}
       \field{labelalpha}{Kap+20}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1729,7 +1668,7 @@
       \verb https://arxiv.org/abs/2001.08361
       \endverb
     \endentry
-    \entry{T5}{article}{}{}
+    \entry{T5}{article}{}
       \name{author}{9}{}{%
         {{hash=81a5a94e2388c149a73a86381db45e07}{%
            family={Raffel},
@@ -1782,12 +1721,10 @@
       }
       \strng{namehash}{93aba8e9bb746e2d8ac216494b952014}
       \strng{fullhash}{21f7721b75bba06d59f9d5ce222a34a5}
-      \strng{fullhashraw}{21f7721b75bba06d59f9d5ce222a34a5}
       \strng{bibnamehash}{93aba8e9bb746e2d8ac216494b952014}
       \strng{authorbibnamehash}{93aba8e9bb746e2d8ac216494b952014}
       \strng{authornamehash}{93aba8e9bb746e2d8ac216494b952014}
       \strng{authorfullhash}{21f7721b75bba06d59f9d5ce222a34a5}
-      \strng{authorfullhashraw}{21f7721b75bba06d59f9d5ce222a34a5}
       \field{labelalpha}{Raf+20}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1814,7 +1751,7 @@
       \endverb
       \keyw{transfer learning,natural language processing,multi-task learning,attention based models,deep learning}
     \endentry
-    \entry{ATHENA++}{article}{}{}
+    \entry{ATHENA++}{article}{}
       \name{author}{10}{}{%
         {{hash=2d62d4e09c0163ca1217fadecdee4b8d}{%
            family={Sen},
@@ -1872,12 +1809,10 @@
       }
       \strng{namehash}{56c43b861fe5fea5c871f8d40ebc2559}
       \strng{fullhash}{595a2c42f1c9f195e29476685c696f82}
-      \strng{fullhashraw}{595a2c42f1c9f195e29476685c696f82}
       \strng{bibnamehash}{56c43b861fe5fea5c871f8d40ebc2559}
       \strng{authorbibnamehash}{56c43b861fe5fea5c871f8d40ebc2559}
       \strng{authornamehash}{56c43b861fe5fea5c871f8d40ebc2559}
       \strng{authorfullhash}{595a2c42f1c9f195e29476685c696f82}
-      \strng{authorfullhashraw}{595a2c42f1c9f195e29476685c696f82}
       \field{labelalpha}{Sen+20}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -1904,7 +1839,7 @@
       \verb https://www.vldb.org/pvldb/vol13/p2747-sen.pdf
       \endverb
     \endentry
-    \entry{RATSQL}{inproceedings}{}{}
+    \entry{RATSQL}{inproceedings}{}
       \name{author}{5}{}{%
         {{hash=35b7ef3646fef661cf0e3e1e5965038d}{%
            family={Wang},
@@ -1937,12 +1872,10 @@
       }
       \strng{namehash}{e8551e29e04ae5b63231052d79600892}
       \strng{fullhash}{c763529bf4e2991dbb93ecfb67cf6db4}
-      \strng{fullhashraw}{c763529bf4e2991dbb93ecfb67cf6db4}
       \strng{bibnamehash}{e8551e29e04ae5b63231052d79600892}
       \strng{authorbibnamehash}{e8551e29e04ae5b63231052d79600892}
       \strng{authornamehash}{e8551e29e04ae5b63231052d79600892}
       \strng{authorfullhash}{c763529bf4e2991dbb93ecfb67cf6db4}
-      \strng{authorfullhashraw}{c763529bf4e2991dbb93ecfb67cf6db4}
       \field{extraname}{1}
       \field{labelalpha}{Wan+20}
       \field{sortinit}{2}
@@ -1963,7 +1896,7 @@
       \verb https://arxiv.org/abs/1911.04942
       \endverb
     \endentry
-    \entry{MEDICALDATASET}{inproceedings}{}{}
+    \entry{MEDICALDATASET}{inproceedings}{}
       \name{author}{3}{}{%
         {{hash=2053a78b8c7e674d28eabbe236f2f077}{%
            family={Wang},
@@ -1983,12 +1916,10 @@
       }
       \strng{namehash}{67ec4c336a65f40d142b89136e1e0dac}
       \strng{fullhash}{67ec4c336a65f40d142b89136e1e0dac}
-      \strng{fullhashraw}{67ec4c336a65f40d142b89136e1e0dac}
       \strng{bibnamehash}{67ec4c336a65f40d142b89136e1e0dac}
       \strng{authorbibnamehash}{67ec4c336a65f40d142b89136e1e0dac}
       \strng{authornamehash}{67ec4c336a65f40d142b89136e1e0dac}
       \strng{authorfullhash}{67ec4c336a65f40d142b89136e1e0dac}
-      \strng{authorfullhashraw}{67ec4c336a65f40d142b89136e1e0dac}
       \field{labelalpha}{WSR20}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2001,7 +1932,7 @@
       \field{pages}{350\bibrangedash 361}
       \range{pages}{12}
     \endentry
-    \entry{TABERT}{inproceedings}{}{}
+    \entry{TABERT}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=2996beb75be77b26db18b01e40ad65fc}{%
            family={Yin},
@@ -2054,16 +1985,13 @@
       }
       \strng{namehash}{b9a68bbee7bdd7e4be8fa992ef5dae2b}
       \strng{fullhash}{74363182eb2d2bc0690dbed4df863f7f}
-      \strng{fullhashraw}{74363182eb2d2bc0690dbed4df863f7f}
       \strng{bibnamehash}{b9a68bbee7bdd7e4be8fa992ef5dae2b}
       \strng{authorbibnamehash}{b9a68bbee7bdd7e4be8fa992ef5dae2b}
       \strng{authornamehash}{b9a68bbee7bdd7e4be8fa992ef5dae2b}
       \strng{authorfullhash}{74363182eb2d2bc0690dbed4df863f7f}
-      \strng{authorfullhashraw}{74363182eb2d2bc0690dbed4df863f7f}
       \strng{editorbibnamehash}{b54aeb64c9e09184a85a84910f037e3c}
       \strng{editornamehash}{b54aeb64c9e09184a85a84910f037e3c}
       \strng{editorfullhash}{8963a8861ceffaa780e4ca5c344a8653}
-      \strng{editorfullhashraw}{8963a8861ceffaa780e4ca5c344a8653}
       \field{labelalpha}{Yin+20}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2087,7 +2015,7 @@
       \verb https://aclanthology.org/2020.acl-main.745/
       \endverb
     \endentry
-    \entry{NATSQL}{inproceedings}{}{}
+    \entry{NATSQL}{inproceedings}{}
       \name{author}{7}{}{%
         {{hash=377f621e97bf7b7f26d87c619f2ee4c5}{%
            family={Gan},
@@ -2133,12 +2061,10 @@
       }
       \strng{namehash}{34b26588b44881c6a32ab7ca33036471}
       \strng{fullhash}{f438bcb51a28ddee60230b1b5b4a74d2}
-      \strng{fullhashraw}{f438bcb51a28ddee60230b1b5b4a74d2}
       \strng{bibnamehash}{34b26588b44881c6a32ab7ca33036471}
       \strng{authorbibnamehash}{34b26588b44881c6a32ab7ca33036471}
       \strng{authornamehash}{34b26588b44881c6a32ab7ca33036471}
       \strng{authorfullhash}{f438bcb51a28ddee60230b1b5b4a74d2}
-      \strng{authorfullhashraw}{f438bcb51a28ddee60230b1b5b4a74d2}
       \field{labelalpha}{Gan+21}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2161,7 +2087,7 @@
       \verb https://aclanthology.org/2021.findings-emnlp.174
       \endverb
     \endentry
-    \entry{DEEPDIVENL2SQL}{inproceedings}{}{}
+    \entry{DEEPDIVENL2SQL}{inproceedings}{}
       \name{author}{2}{}{%
         {{hash=976f06fc81bafbbb43b758f8681d93d3}{%
            family={Katsogiannis-Meimarakis},
@@ -2182,12 +2108,10 @@
       }
       \strng{namehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{fullhash}{b500e7ea31f96b75cdd608703471561f}
-      \strng{fullhashraw}{b500e7ea31f96b75cdd608703471561f}
       \strng{bibnamehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{authorbibnamehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{authornamehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{authorfullhash}{b500e7ea31f96b75cdd608703471561f}
-      \strng{authorfullhashraw}{b500e7ea31f96b75cdd608703471561f}
       \field{extraname}{1}
       \field{labelalpha}{KK21}
       \field{sortinit}{2}
@@ -2214,7 +2138,7 @@
       \endverb
       \keyw{text-to-SQL,deep learning}
     \endentry
-    \entry{PICARD}{inproceedings}{}{}
+    \entry{PICARD}{inproceedings}{}
       \name{author}{3}{}{%
         {{hash=a7287448d72296cdcfa2e4aad318c1f2}{%
            family={Scholak},
@@ -2237,12 +2161,10 @@
       }
       \strng{namehash}{d14b74cc8f757de1bd8d4a708761bc6e}
       \strng{fullhash}{d14b74cc8f757de1bd8d4a708761bc6e}
-      \strng{fullhashraw}{d14b74cc8f757de1bd8d4a708761bc6e}
       \strng{bibnamehash}{d14b74cc8f757de1bd8d4a708761bc6e}
       \strng{authorbibnamehash}{d14b74cc8f757de1bd8d4a708761bc6e}
       \strng{authornamehash}{d14b74cc8f757de1bd8d4a708761bc6e}
       \strng{authorfullhash}{d14b74cc8f757de1bd8d4a708761bc6e}
-      \strng{authorfullhashraw}{d14b74cc8f757de1bd8d4a708761bc6e}
       \field{labelalpha}{SSB21}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2262,7 +2184,7 @@
       \verb https://aclanthology.org/2021.emnlp-main.779
       \endverb
     \endentry
-    \entry{T5SPIDER}{inproceedings}{}{}
+    \entry{T5SPIDER}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=ceeaea67125df5871dea8bc3aa7f4c6e}{%
            family={Shaw},
@@ -2315,16 +2237,13 @@
       }
       \strng{namehash}{bfa33ce4e2e28c4c28af24093744527e}
       \strng{fullhash}{4a64b45b59618967f734be2d29e472ca}
-      \strng{fullhashraw}{4a64b45b59618967f734be2d29e472ca}
       \strng{bibnamehash}{bfa33ce4e2e28c4c28af24093744527e}
       \strng{authorbibnamehash}{bfa33ce4e2e28c4c28af24093744527e}
       \strng{authornamehash}{bfa33ce4e2e28c4c28af24093744527e}
       \strng{authorfullhash}{4a64b45b59618967f734be2d29e472ca}
-      \strng{authorfullhashraw}{4a64b45b59618967f734be2d29e472ca}
       \strng{editorbibnamehash}{4058c5286e5d51b02c73d306e7a9473d}
       \strng{editornamehash}{4058c5286e5d51b02c73d306e7a9473d}
       \strng{editorfullhash}{7c3dda83a9d34ca480a8d30a423f8916}
-      \strng{editorfullhashraw}{7c3dda83a9d34ca480a8d30a423f8916}
       \field{labelalpha}{Sha+21}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2348,7 +2267,7 @@
       \verb https://aclanthology.org/2021.acl-long.75/
       \endverb
     \endentry
-    \entry{LoRA}{inproceedings}{}{}
+    \entry{LoRA}{inproceedings}{}
       \name{author}{8}{}{%
         {{hash=e6a95d07b8ae7f14e4eb777c6980a059}{%
            family={Hu},
@@ -2393,12 +2312,10 @@
       }
       \strng{namehash}{d775178c34083951ab1e07df578582c3}
       \strng{fullhash}{3989604e47bb3572580824c2f2ac8547}
-      \strng{fullhashraw}{3989604e47bb3572580824c2f2ac8547}
       \strng{bibnamehash}{d775178c34083951ab1e07df578582c3}
       \strng{authorbibnamehash}{d775178c34083951ab1e07df578582c3}
       \strng{authornamehash}{d775178c34083951ab1e07df578582c3}
       \strng{authorfullhash}{3989604e47bb3572580824c2f2ac8547}
-      \strng{authorfullhashraw}{3989604e47bb3572580824c2f2ac8547}
       \field{labelalpha}{Hu+22}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2415,7 +2332,7 @@
       \verb https://arxiv.org/abs/2106.09685
       \endverb
     \endentry
-    \entry{LLMSFT}{inproceedings}{}{}
+    \entry{LLMSFT}{inproceedings}{}
       \name{author}{20}{}{%
         {{hash=6e3708cf33f22d79419d7e79124060a8}{%
            family={Ouyang},
@@ -2542,16 +2459,13 @@
       }
       \strng{namehash}{13d52a5bcb04f48fa855da0c9fb052de}
       \strng{fullhash}{983d5b455a45a1d549eea6ee7ffc45be}
-      \strng{fullhashraw}{983d5b455a45a1d549eea6ee7ffc45be}
       \strng{bibnamehash}{13d52a5bcb04f48fa855da0c9fb052de}
       \strng{authorbibnamehash}{13d52a5bcb04f48fa855da0c9fb052de}
       \strng{authornamehash}{13d52a5bcb04f48fa855da0c9fb052de}
       \strng{authorfullhash}{983d5b455a45a1d549eea6ee7ffc45be}
-      \strng{authorfullhashraw}{983d5b455a45a1d549eea6ee7ffc45be}
       \strng{editorbibnamehash}{5f13cb60169e80547487fb5417c61e28}
       \strng{editornamehash}{5f13cb60169e80547487fb5417c61e28}
       \strng{editorfullhash}{73964e66d4a99f78fd21aab1277bc084}
-      \strng{editorfullhashraw}{73964e66d4a99f78fd21aab1277bc084}
       \field{labelalpha}{Ouy+22}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2568,7 +2482,7 @@
       \verb https://arxiv.org/abs/2203.02155
       \endverb
     \endentry
-    \entry{selfinstruct}{misc}{}{}
+    \entry{selfinstruct}{misc}{}
       \name{author}{7}{}{%
         {{hash=2679ca309489b1dec6dad69e85c8967a}{%
            family={Wang},
@@ -2608,12 +2522,10 @@
       }
       \strng{namehash}{944c9151925f0c3ea9d94458f39d5993}
       \strng{fullhash}{2f0e98a4b0f8180fb5f7c004c20d2611}
-      \strng{fullhashraw}{2f0e98a4b0f8180fb5f7c004c20d2611}
       \strng{bibnamehash}{944c9151925f0c3ea9d94458f39d5993}
       \strng{authorbibnamehash}{944c9151925f0c3ea9d94458f39d5993}
       \strng{authornamehash}{944c9151925f0c3ea9d94458f39d5993}
       \strng{authorfullhash}{2f0e98a4b0f8180fb5f7c004c20d2611}
-      \strng{authorfullhashraw}{2f0e98a4b0f8180fb5f7c004c20d2611}
       \field{extraname}{2}
       \field{labelalpha}{Wan+22}
       \field{sortinit}{2}
@@ -2631,7 +2543,7 @@
       \verb https://arxiv.org/abs/2212.10560
       \endverb
     \endentry
-    \entry{AGI01}{online}{}{}
+    \entry{AGI01}{online}{}
       \name{author}{1}{}{%
         {{hash=488de3642e020e4b8a5d583ea93f34e7}{%
            family={Altman},
@@ -2641,12 +2553,10 @@
       }
       \strng{namehash}{488de3642e020e4b8a5d583ea93f34e7}
       \strng{fullhash}{488de3642e020e4b8a5d583ea93f34e7}
-      \strng{fullhashraw}{488de3642e020e4b8a5d583ea93f34e7}
       \strng{bibnamehash}{488de3642e020e4b8a5d583ea93f34e7}
       \strng{authorbibnamehash}{488de3642e020e4b8a5d583ea93f34e7}
       \strng{authornamehash}{488de3642e020e4b8a5d583ea93f34e7}
       \strng{authorfullhash}{488de3642e020e4b8a5d583ea93f34e7}
-      \strng{authorfullhashraw}{488de3642e020e4b8a5d583ea93f34e7}
       \field{labelalpha}{Alt23}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2666,7 +2576,7 @@
       \verb https://openai.com/index/planning-for-agi-and-beyond/
       \endverb
     \endentry
-    \entry{SURVEYDLNL2SQL}{article}{}{}
+    \entry{SURVEYDLNL2SQL}{article}{}
       \name{author}{2}{}{%
         {{hash=976f06fc81bafbbb43b758f8681d93d3}{%
            family={Katsogiannis-Meimarakis},
@@ -2687,12 +2597,10 @@
       }
       \strng{namehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{fullhash}{b500e7ea31f96b75cdd608703471561f}
-      \strng{fullhashraw}{b500e7ea31f96b75cdd608703471561f}
       \strng{bibnamehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{authorbibnamehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{authornamehash}{b500e7ea31f96b75cdd608703471561f}
       \strng{authorfullhash}{b500e7ea31f96b75cdd608703471561f}
-      \strng{authorfullhashraw}{b500e7ea31f96b75cdd608703471561f}
       \field{extraname}{2}
       \field{labelalpha}{KK23}
       \field{sortinit}{2}
@@ -2721,7 +2629,7 @@
       \endverb
       \keyw{Natural language interface for databases,Natural language processing,Deep learning,Text-to-SQL}
     \endentry
-    \entry{RESDSQL}{inproceedings}{}{}
+    \entry{RESDSQL}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=b0ad53e7d9ef6fc3c55dd0a77169a799}{%
            family={Li},
@@ -2749,12 +2657,10 @@
       }
       \strng{namehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{fullhash}{43c589029f9cf95b43bb7d7772135fa2}
-      \strng{fullhashraw}{43c589029f9cf95b43bb7d7772135fa2}
       \strng{bibnamehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{authorbibnamehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{authornamehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{authorfullhash}{43c589029f9cf95b43bb7d7772135fa2}
-      \strng{authorfullhashraw}{43c589029f9cf95b43bb7d7772135fa2}
       \field{extraname}{1}
       \field{labelalpha}{Li+23}
       \field{sortinit}{2}
@@ -2779,7 +2685,7 @@
       \verb https://doi.org/10.1609/aaai.v37i11.26535
       \endverb
     \endentry
-    \entry{BIRD}{inproceedings}{}{}
+    \entry{BIRD}{inproceedings}{}
       \name{author}{17}{}{%
         {{hash=20e2f54cf4cbc45d48bb0ed78215a321}{%
            family={Li},
@@ -2875,12 +2781,10 @@
       }
       \strng{namehash}{587ac08d43c01dc0d25d53388ca9d0b3}
       \strng{fullhash}{797d60f61c1f37aae42eb700f97fd7fa}
-      \strng{fullhashraw}{797d60f61c1f37aae42eb700f97fd7fa}
       \strng{bibnamehash}{587ac08d43c01dc0d25d53388ca9d0b3}
       \strng{authorbibnamehash}{587ac08d43c01dc0d25d53388ca9d0b3}
       \strng{authornamehash}{587ac08d43c01dc0d25d53388ca9d0b3}
       \strng{authorfullhash}{797d60f61c1f37aae42eb700f97fd7fa}
-      \strng{authorfullhashraw}{797d60f61c1f37aae42eb700f97fd7fa}
       \field{extraname}{2}
       \field{labelalpha}{Li+23}
       \field{sortinit}{2}
@@ -2901,7 +2805,7 @@
       \verb https://arxiv.org/abs/2305.03111
       \endverb
     \endentry
-    \entry{Paaß2023TokenizationAndEmbeddings}{inbook}{}{}
+    \entry{Paaß2023TokenizationAndEmbeddings}{inbook}{}
       \name{author}{2}{}{%
         {{hash=594ee6ccf1573188ce34588b530d199a}{%
            family={Paa{ß}},
@@ -2922,12 +2826,10 @@
       }
       \strng{namehash}{335e7f1cb13278a4b2cb738c3397b46f}
       \strng{fullhash}{335e7f1cb13278a4b2cb738c3397b46f}
-      \strng{fullhashraw}{335e7f1cb13278a4b2cb738c3397b46f}
       \strng{bibnamehash}{335e7f1cb13278a4b2cb738c3397b46f}
       \strng{authorbibnamehash}{335e7f1cb13278a4b2cb738c3397b46f}
       \strng{authornamehash}{335e7f1cb13278a4b2cb738c3397b46f}
       \strng{authorfullhash}{335e7f1cb13278a4b2cb738c3397b46f}
-      \strng{authorfullhashraw}{335e7f1cb13278a4b2cb738c3397b46f}
       \field{labelalpha}{PG23}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2951,7 +2853,7 @@
       \verb https://doi.org/10.1007/978-3-031-23190-2_2
       \endverb
     \endentry
-    \entry{PracticalLoRA}{online}{}{}
+    \entry{PracticalLoRA}{online}{}
       \name{author}{1}{}{%
         {{hash=bb679961e3f3f4bba79fc1cf3aa7df1c}{%
            family={Raschka},
@@ -2961,12 +2863,10 @@
       }
       \strng{namehash}{bb679961e3f3f4bba79fc1cf3aa7df1c}
       \strng{fullhash}{bb679961e3f3f4bba79fc1cf3aa7df1c}
-      \strng{fullhashraw}{bb679961e3f3f4bba79fc1cf3aa7df1c}
       \strng{bibnamehash}{bb679961e3f3f4bba79fc1cf3aa7df1c}
       \strng{authorbibnamehash}{bb679961e3f3f4bba79fc1cf3aa7df1c}
       \strng{authornamehash}{bb679961e3f3f4bba79fc1cf3aa7df1c}
       \strng{authorfullhash}{bb679961e3f3f4bba79fc1cf3aa7df1c}
-      \strng{authorfullhashraw}{bb679961e3f3f4bba79fc1cf3aa7df1c}
       \field{labelalpha}{Ras23}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -2986,7 +2886,7 @@
       \verb https://magazine.sebastianraschka.com/p/practical-tips-for-finetuning-llms
       \endverb
     \endentry
-    \entry{alpaca}{misc}{}{}
+    \entry{alpaca}{misc}{}
       \name{author}{8}{}{%
         {{hash=9590cdbe06768705c6571bce7802fcc2}{%
            family={Taori},
@@ -3034,12 +2934,10 @@
       }
       \strng{namehash}{03cff53c4a6cf9c263ac2ed551473d54}
       \strng{fullhash}{cbacc72f58e8e10dc9bede77778fbe3b}
-      \strng{fullhashraw}{cbacc72f58e8e10dc9bede77778fbe3b}
       \strng{bibnamehash}{03cff53c4a6cf9c263ac2ed551473d54}
       \strng{authorbibnamehash}{03cff53c4a6cf9c263ac2ed551473d54}
       \strng{authornamehash}{03cff53c4a6cf9c263ac2ed551473d54}
       \strng{authorfullhash}{cbacc72f58e8e10dc9bede77778fbe3b}
-      \strng{authorfullhashraw}{cbacc72f58e8e10dc9bede77778fbe3b}
       \field{labelalpha}{Tao+23}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3051,7 +2949,7 @@
       \field{year}{2023}
       \true{nocite}
     \endentry
-    \entry{LLaMA}{misc}{}{}
+    \entry{LLaMA}{misc}{}
       \name{author}{14}{}{%
         {{hash=a2a13fcd633ec70c55a7f3f4812afdcf}{%
            family={Touvron},
@@ -3126,12 +3024,10 @@
       }
       \strng{namehash}{c237483431fea681283a37adbb23a59f}
       \strng{fullhash}{39aeaa201007bcb705db32778f923cb2}
-      \strng{fullhashraw}{39aeaa201007bcb705db32778f923cb2}
       \strng{bibnamehash}{c237483431fea681283a37adbb23a59f}
       \strng{authorbibnamehash}{c237483431fea681283a37adbb23a59f}
       \strng{authornamehash}{c237483431fea681283a37adbb23a59f}
       \strng{authorfullhash}{39aeaa201007bcb705db32778f923cb2}
-      \strng{authorfullhashraw}{39aeaa201007bcb705db32778f923cb2}
       \field{labelalpha}{Tou+23}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3152,7 +3048,7 @@
       \verb https://arxiv.org/abs/2302.13971
       \endverb
     \endentry
-    \entry{LoRALearnsLessAndForgetsLess}{article}{}{}
+    \entry{LoRALearnsLessAndForgetsLess}{article}{}
       \name{author}{12}{}{%
         {{hash=369d8f0bd9b7e8f1dcf66208d52eb2ed}{%
            family={Biderman},
@@ -3217,12 +3113,10 @@
       }
       \strng{namehash}{9ea954177ac52e53bed0b276e6ffb8a9}
       \strng{fullhash}{f3833b277edbaf403ef761f335064529}
-      \strng{fullhashraw}{f3833b277edbaf403ef761f335064529}
       \strng{bibnamehash}{9ea954177ac52e53bed0b276e6ffb8a9}
       \strng{authorbibnamehash}{9ea954177ac52e53bed0b276e6ffb8a9}
       \strng{authornamehash}{9ea954177ac52e53bed0b276e6ffb8a9}
       \strng{authorfullhash}{f3833b277edbaf403ef761f335064529}
-      \strng{authorfullhashraw}{f3833b277edbaf403ef761f335064529}
       \field{labelalpha}{Bid+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3241,7 +3135,7 @@
       \verb https://arxiv.org/abs/2405.09673
       \endverb
     \endentry
-    \entry{EPSemanticLayer}{online}{}{}
+    \entry{EPSemanticLayer}{online}{}
       \name{author}{1}{}{%
         {{hash=9293c54ed07d313ac1c507b5adf1a451}{%
            family={Enterprise\bibnamedelima Knowledge},
@@ -3251,12 +3145,10 @@
       }
       \strng{namehash}{9293c54ed07d313ac1c507b5adf1a451}
       \strng{fullhash}{9293c54ed07d313ac1c507b5adf1a451}
-      \strng{fullhashraw}{9293c54ed07d313ac1c507b5adf1a451}
       \strng{bibnamehash}{9293c54ed07d313ac1c507b5adf1a451}
       \strng{authorbibnamehash}{9293c54ed07d313ac1c507b5adf1a451}
       \strng{authornamehash}{9293c54ed07d313ac1c507b5adf1a451}
       \strng{authorfullhash}{9293c54ed07d313ac1c507b5adf1a451}
-      \strng{authorfullhashraw}{9293c54ed07d313ac1c507b5adf1a451}
       \field{labelalpha}{Ent24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3276,7 +3168,7 @@
       \verb https://enterprise-knowledge.com/what-is-a-semantic-layer-components-and-enterprise-applications/
       \endverb
     \endentry
-    \entry{DAILSQL}{article}{}{}
+    \entry{DAILSQL}{article}{}
       \name{author}{7}{}{%
         {{hash=785ba81a023a3d15906d9dcbfc78b739}{%
            family={Gao},
@@ -3319,12 +3211,10 @@
       }
       \strng{namehash}{5d239cda0be9ea4fea9c2b73075d033d}
       \strng{fullhash}{5516b6d665593e188f170ec65eca49f0}
-      \strng{fullhashraw}{5516b6d665593e188f170ec65eca49f0}
       \strng{bibnamehash}{5d239cda0be9ea4fea9c2b73075d033d}
       \strng{authorbibnamehash}{5d239cda0be9ea4fea9c2b73075d033d}
       \strng{authornamehash}{5d239cda0be9ea4fea9c2b73075d033d}
       \strng{authorfullhash}{5516b6d665593e188f170ec65eca49f0}
-      \strng{authorfullhashraw}{5516b6d665593e188f170ec65eca49f0}
       \field{extraname}{1}
       \field{labelalpha}{Gao+24}
       \field{sortinit}{2}
@@ -3352,7 +3242,7 @@
       \verb https://arxiv.org/abs/2308.15363
       \endverb
     \endentry
-    \entry{MAMBA}{inproceedings}{}{}
+    \entry{MAMBA}{inproceedings}{}
       \name{author}{2}{}{%
         {{hash=aa9ec56190423bb01ead50d96b94ba93}{%
            family={Gu},
@@ -3367,12 +3257,10 @@
       }
       \strng{namehash}{babde771e7de935487275312d2f755a5}
       \strng{fullhash}{babde771e7de935487275312d2f755a5}
-      \strng{fullhashraw}{babde771e7de935487275312d2f755a5}
       \strng{bibnamehash}{babde771e7de935487275312d2f755a5}
       \strng{authorbibnamehash}{babde771e7de935487275312d2f755a5}
       \strng{authornamehash}{babde771e7de935487275312d2f755a5}
       \strng{authorfullhash}{babde771e7de935487275312d2f755a5}
-      \strng{authorfullhashraw}{babde771e7de935487275312d2f755a5}
       \field{labelalpha}{GD24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3389,7 +3277,7 @@
       \verb https://openreview.net/forum?id=tEYskw1VY2
       \endverb
     \endentry
-    \entry{Convergence}{inproceedings}{}{}
+    \entry{Convergence}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=ced92cad45ea391d36f3f77da971067b}{%
            family={Huh},
@@ -3414,12 +3302,10 @@
       }
       \strng{namehash}{acb5d912bb2a97f8919561f9b7fba88c}
       \strng{fullhash}{57036b4c0451ce02ce1616c2272c1ee4}
-      \strng{fullhashraw}{57036b4c0451ce02ce1616c2272c1ee4}
       \strng{bibnamehash}{acb5d912bb2a97f8919561f9b7fba88c}
       \strng{authorbibnamehash}{acb5d912bb2a97f8919561f9b7fba88c}
       \strng{authornamehash}{acb5d912bb2a97f8919561f9b7fba88c}
       \strng{authorfullhash}{57036b4c0451ce02ce1616c2272c1ee4}
-      \strng{authorfullhashraw}{57036b4c0451ce02ce1616c2272c1ee4}
       \field{labelalpha}{Huh+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3436,7 +3322,7 @@
       \verb https://arxiv.org/pdf/2405.07987
       \endverb
     \endentry
-    \entry{QWEN2.5CODER}{article}{}{}
+    \entry{QWEN2.5CODER}{article}{}
       \true{moreauthor}
       \true{morelabelname}
       \name{author}{10}{}{%
@@ -3493,12 +3379,10 @@
       }
       \strng{namehash}{f4c01a0e86edae8b8ac4d757a0661b7f}
       \strng{fullhash}{d48c22d4de994b0b7357416754df45e6}
-      \strng{fullhashraw}{d48c22d4de994b0b7357416754df45e6}
       \strng{bibnamehash}{f4c01a0e86edae8b8ac4d757a0661b7f}
       \strng{authorbibnamehash}{f4c01a0e86edae8b8ac4d757a0661b7f}
       \strng{authornamehash}{f4c01a0e86edae8b8ac4d757a0661b7f}
       \strng{authorfullhash}{d48c22d4de994b0b7357416754df45e6}
-      \strng{authorfullhashraw}{d48c22d4de994b0b7357416754df45e6}
       \field{labelalpha}{Hui+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3509,7 +3393,7 @@
       \field{year}{2024}
       \true{nocite}
     \endentry
-    \entry{IBMSemanticLayer}{online}{}{}
+    \entry{IBMSemanticLayer}{online}{}
       \name{author}{1}{}{%
         {{hash=fe2cb8eb4364363caeb06fcbe1ef5ef1}{%
            family={IBM},
@@ -3519,12 +3403,10 @@
       }
       \strng{namehash}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
       \strng{fullhash}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
-      \strng{fullhashraw}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
       \strng{bibnamehash}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
       \strng{authorbibnamehash}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
       \strng{authornamehash}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
       \strng{authorfullhash}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
-      \strng{authorfullhashraw}{fe2cb8eb4364363caeb06fcbe1ef5ef1}
       \field{extraname}{1}
       \field{labelalpha}{IBM24}
       \field{sortinit}{2}
@@ -3545,7 +3427,7 @@
       \verb https://www.ibm.com/think/topics/semantic-layer
       \endverb
     \endentry
-    \entry{TRANSFORMERSAREBETTER}{inproceedings}{}{}
+    \entry{TRANSFORMERSAREBETTER}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=4df2f4506e680393b19a4c3d783b235c}{%
            family={Jelassi},
@@ -3576,12 +3458,10 @@
       }
       \strng{namehash}{4a7e552c953f861ba4f7a644e756d37c}
       \strng{fullhash}{6303e1ccbae43ead615cd3db825f569d}
-      \strng{fullhashraw}{6303e1ccbae43ead615cd3db825f569d}
       \strng{bibnamehash}{4a7e552c953f861ba4f7a644e756d37c}
       \strng{authorbibnamehash}{4a7e552c953f861ba4f7a644e756d37c}
       \strng{authornamehash}{4a7e552c953f861ba4f7a644e756d37c}
       \strng{authorfullhash}{6303e1ccbae43ead615cd3db825f569d}
-      \strng{authorfullhashraw}{6303e1ccbae43ead615cd3db825f569d}
       \field{labelalpha}{Jel+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3600,7 +3480,7 @@
       \verb https://arxiv.org/abs/2402.01032
       \endverb
     \endentry
-    \entry{Injection}{inproceedings}{}{}
+    \entry{Injection}{inproceedings}{}
       \name{author}{6}{}{%
         {{hash=e38246ad6517023dbcfc785883406d94}{%
            family={Kang},
@@ -3641,12 +3521,10 @@
       }
       \strng{namehash}{659889b02bc012e9135e83b3fc975503}
       \strng{fullhash}{c88b04380a06be7b8f9441147d27f425}
-      \strng{fullhashraw}{c88b04380a06be7b8f9441147d27f425}
       \strng{bibnamehash}{659889b02bc012e9135e83b3fc975503}
       \strng{authorbibnamehash}{659889b02bc012e9135e83b3fc975503}
       \strng{authornamehash}{659889b02bc012e9135e83b3fc975503}
       \strng{authorfullhash}{c88b04380a06be7b8f9441147d27f425}
-      \strng{authorfullhashraw}{c88b04380a06be7b8f9441147d27f425}
       \field{labelalpha}{Kan+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3671,7 +3549,7 @@
       \endverb
       \keyw{Training;Threat modeling;Privacy;Computational modeling;Biological system modeling;Hate speech;Computer security}
     \endentry
-    \entry{SPIDER2}{misc}{}{}
+    \entry{SPIDER2}{misc}{}
       \name{author}{16}{}{%
         {{hash=b6b0bc2a1ccf23c6ea905e6bda2cc400}{%
            family={Lei},
@@ -3756,12 +3634,10 @@
       }
       \strng{namehash}{5badb68d7847345df99601a376048a5f}
       \strng{fullhash}{02907825ff5ddc4cebe0863c01fe4e3b}
-      \strng{fullhashraw}{02907825ff5ddc4cebe0863c01fe4e3b}
       \strng{bibnamehash}{5badb68d7847345df99601a376048a5f}
       \strng{authorbibnamehash}{5badb68d7847345df99601a376048a5f}
       \strng{authornamehash}{5badb68d7847345df99601a376048a5f}
       \strng{authorfullhash}{02907825ff5ddc4cebe0863c01fe4e3b}
-      \strng{authorfullhashraw}{02907825ff5ddc4cebe0863c01fe4e3b}
       \field{labelalpha}{Lei+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -3782,7 +3658,7 @@
       \verb https://arxiv.org/abs/2411.07763
       \endverb
     \endentry
-    \entry{NL2SQLSurvey_Li_2024}{article}{}{}
+    \entry{NL2SQLSurvey_Li_2024}{article}{}
       \name{author}{5}{}{%
         {{hash=84f716033eb74ed651070bfa5d477905}{%
            family={Li},
@@ -3815,12 +3691,10 @@
       }
       \strng{namehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{fullhash}{7f64e9e33a4b09abf53c09fa1c33204a}
-      \strng{fullhashraw}{7f64e9e33a4b09abf53c09fa1c33204a}
       \strng{bibnamehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{authorbibnamehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{authornamehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{authorfullhash}{7f64e9e33a4b09abf53c09fa1c33204a}
-      \strng{authorfullhashraw}{7f64e9e33a4b09abf53c09fa1c33204a}
       \field{extraname}{3}
       \field{labelalpha}{Li+24}
       \field{sortinit}{2}
@@ -3848,7 +3722,7 @@
       \verb http://dx.doi.org/10.14778/3681954.3682003
       \endverb
     \endentry
-    \entry{NL2SQLSurvey_Li_2024_Repo}{misc}{}{}
+    \entry{NL2SQLSurvey_Li_2024_Repo}{misc}{}
       \name{author}{5}{}{%
         {{hash=84f716033eb74ed651070bfa5d477905}{%
            family={Li},
@@ -3878,12 +3752,10 @@
       }
       \strng{namehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{fullhash}{7f64e9e33a4b09abf53c09fa1c33204a}
-      \strng{fullhashraw}{7f64e9e33a4b09abf53c09fa1c33204a}
       \strng{bibnamehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{authorbibnamehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{authornamehash}{c952da66af203eb2bf67fcf38b1b3d8d}
       \strng{authorfullhash}{7f64e9e33a4b09abf53c09fa1c33204a}
-      \strng{authorfullhashraw}{7f64e9e33a4b09abf53c09fa1c33204a}
       \field{extraname}{4}
       \field{labelalpha}{Li+24}
       \field{sortinit}{2}
@@ -3905,7 +3777,7 @@
       \verb https://github.com/HKUSTDial/NL2SQL360?tab=readme-ov-file
       \endverb
     \endentry
-    \entry{CODES}{article}{}{}
+    \entry{CODES}{article}{}
       \name{author}{10}{}{%
         {{hash=b0ad53e7d9ef6fc3c55dd0a77169a799}{%
            family={Li},
@@ -3966,12 +3838,10 @@
       }
       \strng{namehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{fullhash}{3d7433522e6660c7245f01cde16c0c07}
-      \strng{fullhashraw}{3d7433522e6660c7245f01cde16c0c07}
       \strng{bibnamehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{authorbibnamehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{authornamehash}{ecff8dee2d36347ba606af28063d45ef}
       \strng{authorfullhash}{3d7433522e6660c7245f01cde16c0c07}
-      \strng{authorfullhashraw}{3d7433522e6660c7245f01cde16c0c07}
       \field{extraname}{5}
       \field{labelalpha}{Li+24}
       \field{sortinit}{2}
@@ -3998,7 +3868,7 @@
       \endverb
       \keyw{language model,natural language interface for databases,text-to-SQL}
     \endentry
-    \entry{OpenAITOS}{online}{}{}
+    \entry{OpenAITOS}{online}{}
       \name{author}{1}{}{%
         {{hash=0523b13262b12c215d8009938f5c14f1}{%
            family={OpenAI},
@@ -4006,12 +3876,10 @@
       }
       \strng{namehash}{0523b13262b12c215d8009938f5c14f1}
       \strng{fullhash}{0523b13262b12c215d8009938f5c14f1}
-      \strng{fullhashraw}{0523b13262b12c215d8009938f5c14f1}
       \strng{bibnamehash}{0523b13262b12c215d8009938f5c14f1}
       \strng{authorbibnamehash}{0523b13262b12c215d8009938f5c14f1}
       \strng{authornamehash}{0523b13262b12c215d8009938f5c14f1}
       \strng{authorfullhash}{0523b13262b12c215d8009938f5c14f1}
-      \strng{authorfullhashraw}{0523b13262b12c215d8009938f5c14f1}
       \field{labelalpha}{Ope24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -4032,7 +3900,7 @@
       \verb https://openai.com/policies/row-terms-of-use/
       \endverb
     \endentry
-    \entry{KGNL2SQL}{inproceedings}{}{}
+    \entry{KGNL2SQL}{inproceedings}{}
       \name{author}{3}{}{%
         {{hash=9d2c4c78dacb7d5c0f840ed22b1fd0c8}{%
            family={Sequeda},
@@ -4058,12 +3926,10 @@
       }
       \strng{namehash}{ae4912f2a7b16fcc8a3575fd09d2352d}
       \strng{fullhash}{ae4912f2a7b16fcc8a3575fd09d2352d}
-      \strng{fullhashraw}{ae4912f2a7b16fcc8a3575fd09d2352d}
       \strng{bibnamehash}{ae4912f2a7b16fcc8a3575fd09d2352d}
       \strng{authorbibnamehash}{ae4912f2a7b16fcc8a3575fd09d2352d}
       \strng{authornamehash}{ae4912f2a7b16fcc8a3575fd09d2352d}
       \strng{authorfullhash}{ae4912f2a7b16fcc8a3575fd09d2352d}
-      \strng{authorfullhashraw}{ae4912f2a7b16fcc8a3575fd09d2352d}
       \field{labelalpha}{SAJ24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -4086,7 +3952,7 @@
       \verb https://doi.org/10.1145/3661304.3661901
       \endverb
     \endentry
-    \entry{WizardLM}{inproceedings}{}{}
+    \entry{WizardLM}{inproceedings}{}
       \name{author}{9}{}{%
         {{hash=f3bb8eb87183b807e5d23ef23b85cd92}{%
            family={Xu},
@@ -4136,12 +4002,10 @@
       }
       \strng{namehash}{76e3243a189655418d6d9c7a68b9ed5c}
       \strng{fullhash}{a4d3ca168c3c12a2870825a45b3a6ea0}
-      \strng{fullhashraw}{a4d3ca168c3c12a2870825a45b3a6ea0}
       \strng{bibnamehash}{76e3243a189655418d6d9c7a68b9ed5c}
       \strng{authorbibnamehash}{76e3243a189655418d6d9c7a68b9ed5c}
       \strng{authornamehash}{76e3243a189655418d6d9c7a68b9ed5c}
       \strng{authorfullhash}{a4d3ca168c3c12a2870825a45b3a6ea0}
-      \strng{authorfullhashraw}{a4d3ca168c3c12a2870825a45b3a6ea0}
       \field{labelalpha}{Xu+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -4158,7 +4022,7 @@
       \verb https://openreview.net/forum?id=CfXh93NDgH
       \endverb
     \endentry
-    \entry{gliner}{inproceedings}{}{}
+    \entry{gliner}{inproceedings}{}
       \name{author}{4}{}{%
         {{hash=30ebfe7d608eb1775e29cfa502c4f2ff}{%
            family={Zaratiana},
@@ -4206,16 +4070,13 @@
       }
       \strng{namehash}{ff7ea9cadadc99c68493258969242007}
       \strng{fullhash}{434db1f5777ad6ca9fe0f204f60fafd7}
-      \strng{fullhashraw}{434db1f5777ad6ca9fe0f204f60fafd7}
       \strng{bibnamehash}{ff7ea9cadadc99c68493258969242007}
       \strng{authorbibnamehash}{ff7ea9cadadc99c68493258969242007}
       \strng{authornamehash}{ff7ea9cadadc99c68493258969242007}
       \strng{authorfullhash}{434db1f5777ad6ca9fe0f204f60fafd7}
-      \strng{authorfullhashraw}{434db1f5777ad6ca9fe0f204f60fafd7}
       \strng{editorbibnamehash}{b8c93c9a5e0a71674ffa1867bb416f3a}
       \strng{editornamehash}{b8c93c9a5e0a71674ffa1867bb416f3a}
       \strng{editorfullhash}{b8c93c9a5e0a71674ffa1867bb416f3a}
-      \strng{editorfullhashraw}{b8c93c9a5e0a71674ffa1867bb416f3a}
       \field{labelalpha}{Zar+24}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -4239,7 +4100,7 @@
       \verb https://aclanthology.org/2024.naacl-long.300
       \endverb
     \endentry
-    \entry{PIRATES}{online}{}{}
+    \entry{PIRATES}{online}{}
       \name{author}{1}{}{%
         {{hash=a2faf9e4ca3b4b7ef791e38d49a7216b}{%
            family={Belanger},
@@ -4249,12 +4110,10 @@
       }
       \strng{namehash}{a2faf9e4ca3b4b7ef791e38d49a7216b}
       \strng{fullhash}{a2faf9e4ca3b4b7ef791e38d49a7216b}
-      \strng{fullhashraw}{a2faf9e4ca3b4b7ef791e38d49a7216b}
       \strng{bibnamehash}{a2faf9e4ca3b4b7ef791e38d49a7216b}
       \strng{authorbibnamehash}{a2faf9e4ca3b4b7ef791e38d49a7216b}
       \strng{authornamehash}{a2faf9e4ca3b4b7ef791e38d49a7216b}
       \strng{authorfullhash}{a2faf9e4ca3b4b7ef791e38d49a7216b}
-      \strng{authorfullhashraw}{a2faf9e4ca3b4b7ef791e38d49a7216b}
       \field{labelalpha}{Bel25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -4274,7 +4133,7 @@
       \verb https://arstechnica.com/tech-policy/2025/02/meta-torrented-over-81-7tb-of-pirated-books-to-train-ai-authors-say/
       \endverb
     \endentry
-    \entry{deepseekr1}{misc}{}{}
+    \entry{deepseekr1}{misc}{}
       \name{author}{1}{}{%
         {{hash=d597faee5c847cfbb2346d3b8725ba38}{%
            family={DeepSeek-AI},
@@ -4282,12 +4141,10 @@
       }
       \strng{namehash}{d597faee5c847cfbb2346d3b8725ba38}
       \strng{fullhash}{d597faee5c847cfbb2346d3b8725ba38}
-      \strng{fullhashraw}{d597faee5c847cfbb2346d3b8725ba38}
       \strng{bibnamehash}{d597faee5c847cfbb2346d3b8725ba38}
       \strng{authorbibnamehash}{d597faee5c847cfbb2346d3b8725ba38}
       \strng{authornamehash}{d597faee5c847cfbb2346d3b8725ba38}
       \strng{authorfullhash}{d597faee5c847cfbb2346d3b8725ba38}
-      \strng{authorfullhashraw}{d597faee5c847cfbb2346d3b8725ba38}
       \field{labelalpha}{Dee25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -4308,7 +4165,7 @@
       \verb https://arxiv.org/abs/2501.12948
       \endverb
     \endentry
-    \entry{ELI_ONTOLOGIES_REALESTATECORE}{online}{}{}
+    \entry{ELI_ONTOLOGIES_REALESTATECORE}{online}{}
       \name{author}{1}{}{%
         {{hash=3483486a89ae3def9655e1bde980efa6}{%
            family={Eliona\bibnamedelimb by\bibnamedelimb IoTEC\bibnamedelima AG},
@@ -4318,12 +4175,10 @@
       }
       \strng{namehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{fullhash}{3483486a89ae3def9655e1bde980efa6}
-      \strng{fullhashraw}{3483486a89ae3def9655e1bde980efa6}
       \strng{bibnamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authorbibnamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authornamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authorfullhash}{3483486a89ae3def9655e1bde980efa6}
-      \strng{authorfullhashraw}{3483486a89ae3def9655e1bde980efa6}
       \field{extraname}{1}
       \field{labelalpha}{Eli25}
       \field{sortinit}{2}
@@ -4345,7 +4200,7 @@
       \verb https://doc.eliona.io/collection/academy/einfuhrung-in-ontologien/einfuhrung-in-die-realestatecore-ontologie
       \endverb
     \endentry
-    \entry{ELI_ONTOLOGIES}{online}{}{}
+    \entry{ELI_ONTOLOGIES}{online}{}
       \name{author}{1}{}{%
         {{hash=3483486a89ae3def9655e1bde980efa6}{%
            family={Eliona\bibnamedelimb by\bibnamedelimb IoTEC\bibnamedelima AG},
@@ -4355,12 +4210,10 @@
       }
       \strng{namehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{fullhash}{3483486a89ae3def9655e1bde980efa6}
-      \strng{fullhashraw}{3483486a89ae3def9655e1bde980efa6}
       \strng{bibnamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authorbibnamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authornamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authorfullhash}{3483486a89ae3def9655e1bde980efa6}
-      \strng{authorfullhashraw}{3483486a89ae3def9655e1bde980efa6}
       \field{extraname}{2}
       \field{labelalpha}{Eli25}
       \field{sortinit}{2}
@@ -4382,7 +4235,7 @@
       \verb https://doc.eliona.io/collection/academy/einfuhrung-in-ontologien
       \endverb
     \endentry
-    \entry{ELI_ONTOLOGIES_COVERAGE}{online}{}{}
+    \entry{ELI_ONTOLOGIES_COVERAGE}{online}{}
       \name{author}{1}{}{%
         {{hash=3483486a89ae3def9655e1bde980efa6}{%
            family={Eliona\bibnamedelimb by\bibnamedelimb IoTEC\bibnamedelima AG},
@@ -4392,12 +4245,10 @@
       }
       \strng{namehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{fullhash}{3483486a89ae3def9655e1bde980efa6}
-      \strng{fullhashraw}{3483486a89ae3def9655e1bde980efa6}
       \strng{bibnamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authorbibnamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authornamehash}{3483486a89ae3def9655e1bde980efa6}
       \strng{authorfullhash}{3483486a89ae3def9655e1bde980efa6}
-      \strng{authorfullhashraw}{3483486a89ae3def9655e1bde980efa6}
       \field{extraname}{3}
       \field{labelalpha}{Eli25}
       \field{sortinit}{2}
@@ -4419,7 +4270,7 @@
       \verb https://doc.eliona.io/collection/academy/einfuhrung-in-ontologien/wie-deckt-eliona-ontologien-ab
       \endverb
     \endentry
-    \entry{XiYan-SQL}{unpublished}{}{}
+    \entry{XiYan-SQL}{unpublished}{}
       \name{author}{13}{}{%
         {{hash=131c187a55ee6c5704214aa0a23b5ce7}{%
            family={Gao},
@@ -4489,12 +4340,10 @@
       }
       \strng{namehash}{72d63274c587f48dd895c412bc1c955c}
       \strng{fullhash}{a1074557569f491fd9f5470472a9f80b}
-      \strng{fullhashraw}{a1074557569f491fd9f5470472a9f80b}
       \strng{bibnamehash}{72d63274c587f48dd895c412bc1c955c}
       \strng{authorbibnamehash}{72d63274c587f48dd895c412bc1c955c}
       \strng{authornamehash}{72d63274c587f48dd895c412bc1c955c}
       \strng{authorfullhash}{a1074557569f491fd9f5470472a9f80b}
-      \strng{authorfullhashraw}{a1074557569f491fd9f5470472a9f80b}
       \field{extraname}{2}
       \field{labelalpha}{Gao+25}
       \field{sortinit}{2}
@@ -4521,7 +4370,7 @@
       \verb https://arxiv.org/abs/2411.08599
       \endverb
     \endentry
-    \entry{POSTGRES01}{online}{}{}
+    \entry{POSTGRES01}{online}{}
       \name{author}{1}{}{%
         {{hash=d781737818ef106c8cbc5c8de5c56546}{%
            family={Group},
@@ -4531,12 +4380,10 @@
       }
       \strng{namehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{fullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{fullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \strng{bibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorbibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authornamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorfullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{authorfullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \field{extraname}{1}
       \field{labelalpha}{PG25}
       \field{sortinit}{2}
@@ -4558,7 +4405,7 @@
       \verb https://www.postgresql.org/about/
       \endverb
     \endentry
-    \entry{POSTGRES03}{online}{}{}
+    \entry{POSTGRES03}{online}{}
       \name{author}{1}{}{%
         {{hash=d781737818ef106c8cbc5c8de5c56546}{%
            family={Group},
@@ -4568,12 +4415,10 @@
       }
       \strng{namehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{fullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{fullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \strng{bibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorbibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authornamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorfullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{authorfullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \field{extraname}{2}
       \field{labelalpha}{PG25b}
       \field{sortinit}{2}
@@ -4595,7 +4440,7 @@
       \verb https://www.postgresql.org/docs/9.5/functions-json.html
       \endverb
     \endentry
-    \entry{POSTGRES02}{online}{}{}
+    \entry{POSTGRES02}{online}{}
       \name{author}{1}{}{%
         {{hash=d781737818ef106c8cbc5c8de5c56546}{%
            family={Group},
@@ -4605,12 +4450,10 @@
       }
       \strng{namehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{fullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{fullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \strng{bibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorbibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authornamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorfullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{authorfullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \field{extraname}{3}
       \field{labelalpha}{PG25a}
       \field{sortinit}{2}
@@ -4632,7 +4475,7 @@
       \verb https://www.postgresql.org/docs/current/datatype-json.html
       \endverb
     \endentry
-    \entry{POSTGRES04}{online}{}{}
+    \entry{POSTGRES04}{online}{}
       \name{author}{1}{}{%
         {{hash=d781737818ef106c8cbc5c8de5c56546}{%
            family={Group},
@@ -4642,12 +4485,10 @@
       }
       \strng{namehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{fullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{fullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \strng{bibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorbibnamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authornamehash}{d781737818ef106c8cbc5c8de5c56546}
       \strng{authorfullhash}{d781737818ef106c8cbc5c8de5c56546}
-      \strng{authorfullhashraw}{d781737818ef106c8cbc5c8de5c56546}
       \field{extraname}{4}
       \field{labelalpha}{PG25c}
       \field{sortinit}{2}
@@ -4669,7 +4510,7 @@
       \verb https://www.postgresql.org/docs/current/ltree.html
       \endverb
     \endentry
-    \entry{DecoderOnly}{online}{}{}
+    \entry{DecoderOnly}{online}{}
       \name{author}{1}{}{%
         {{hash=a1b20abfe1139656a959e84ef8ebbb02}{%
            family={Huggingface},
@@ -4677,12 +4518,10 @@
       }
       \strng{namehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{fullhash}{a1b20abfe1139656a959e84ef8ebbb02}
-      \strng{fullhashraw}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{bibnamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authorbibnamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authornamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authorfullhash}{a1b20abfe1139656a959e84ef8ebbb02}
-      \strng{authorfullhashraw}{a1b20abfe1139656a959e84ef8ebbb02}
       \field{extraname}{1}
       \field{labelalpha}{Hug25}
       \field{sortinit}{2}
@@ -4704,7 +4543,7 @@
       \verb https://huggingface.co/learn/nlp-course/en/chapter1/6
       \endverb
     \endentry
-    \entry{EncoderOnly}{online}{}{}
+    \entry{EncoderOnly}{online}{}
       \name{author}{1}{}{%
         {{hash=a1b20abfe1139656a959e84ef8ebbb02}{%
            family={Huggingface},
@@ -4712,12 +4551,10 @@
       }
       \strng{namehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{fullhash}{a1b20abfe1139656a959e84ef8ebbb02}
-      \strng{fullhashraw}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{bibnamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authorbibnamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authornamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authorfullhash}{a1b20abfe1139656a959e84ef8ebbb02}
-      \strng{authorfullhashraw}{a1b20abfe1139656a959e84ef8ebbb02}
       \field{extraname}{2}
       \field{labelalpha}{Hug25}
       \field{sortinit}{2}
@@ -4739,7 +4576,7 @@
       \verb https://huggingface.co/learn/nlp-course/en/chapter1/5
       \endverb
     \endentry
-    \entry{EncoderDecoder}{online}{}{}
+    \entry{EncoderDecoder}{online}{}
       \name{author}{1}{}{%
         {{hash=a1b20abfe1139656a959e84ef8ebbb02}{%
            family={Huggingface},
@@ -4747,12 +4584,10 @@
       }
       \strng{namehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{fullhash}{a1b20abfe1139656a959e84ef8ebbb02}
-      \strng{fullhashraw}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{bibnamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authorbibnamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authornamehash}{a1b20abfe1139656a959e84ef8ebbb02}
       \strng{authorfullhash}{a1b20abfe1139656a959e84ef8ebbb02}
-      \strng{authorfullhashraw}{a1b20abfe1139656a959e84ef8ebbb02}
       \field{extraname}{3}
       \field{labelalpha}{Hug25}
       \field{sortinit}{2}
@@ -4774,7 +4609,7 @@
       \verb https://huggingface.co/learn/nlp-course/en/chapter1/7
       \endverb
     \endentry
-    \entry{IBMNLP}{online}{}{}
+    \entry{IBMNLP}{online}{}
       \name{author}{1}{}{%
         {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
            family={IBM},
@@ -4782,12 +4617,10 @@
       }
       \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
       \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
-      \strng{fullhashraw}{cbf44511d041dc6d1dd73cc0c033122c}
       \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
       \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
       \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
       \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
-      \strng{authorfullhashraw}{cbf44511d041dc6d1dd73cc0c033122c}
       \field{extraname}{2}
       \field{labelalpha}{IBM25}
       \field{sortinit}{2}
@@ -4808,7 +4641,7 @@
       \verb https://www.ibm.com/think/topics/natural-language-processing
       \endverb
     \endentry
-    \entry{INFLUXDB01}{online}{}{}
+    \entry{INFLUXDB01}{online}{}
       \name{author}{1}{}{%
         {{hash=63c6f4ffda571d8e9b711edcce4302ed}{%
            family={Inc.},
@@ -4818,12 +4651,10 @@
       }
       \strng{namehash}{63c6f4ffda571d8e9b711edcce4302ed}
       \strng{fullhash}{63c6f4ffda571d8e9b711edcce4302ed}
-      \strng{fullhashraw}{63c6f4ffda571d8e9b711edcce4302ed}
       \strng{bibnamehash}{63c6f4ffda571d8e9b711edcce4302ed}
       \strng{authorbibnamehash}{63c6f4ffda571d8e9b711edcce4302ed}
       \strng{authornamehash}{63c6f4ffda571d8e9b711edcce4302ed}
       \strng{authorfullhash}{63c6f4ffda571d8e9b711edcce4302ed}
-      \strng{authorfullhashraw}{63c6f4ffda571d8e9b711edcce4302ed}
       \field{extraname}{1}
       \field{labelalpha}{IDB25}
       \field{sortinit}{2}
@@ -4845,7 +4676,7 @@
       \verb https://docs.influxdata.com/
       \endverb
     \endentry
-    \entry{MONGODB01}{online}{}{}
+    \entry{MONGODB01}{online}{}
       \name{author}{1}{}{%
         {{hash=c1620b3fc177ad1c188bfc196ffcbb26}{%
            family={Inc.},
@@ -4855,12 +4686,10 @@
       }
       \strng{namehash}{c1620b3fc177ad1c188bfc196ffcbb26}
       \strng{fullhash}{c1620b3fc177ad1c188bfc196ffcbb26}
-      \strng{fullhashraw}{c1620b3fc177ad1c188bfc196ffcbb26}
       \strng{bibnamehash}{c1620b3fc177ad1c188bfc196ffcbb26}
       \strng{authorbibnamehash}{c1620b3fc177ad1c188bfc196ffcbb26}
       \strng{authornamehash}{c1620b3fc177ad1c188bfc196ffcbb26}
       \strng{authorfullhash}{c1620b3fc177ad1c188bfc196ffcbb26}
-      \strng{authorfullhashraw}{c1620b3fc177ad1c188bfc196ffcbb26}
       \field{extraname}{2}
       \field{labelalpha}{MDB25}
       \field{sortinit}{2}
@@ -4882,7 +4711,7 @@
       \verb https://www.mongodb.com/docs/manual/core/timeseries-collections/
       \endverb
     \endentry
-    \entry{TIMESCALE01}{online}{}{}
+    \entry{TIMESCALE01}{online}{}
       \name{author}{1}{}{%
         {{hash=04040e25c5b843fb928d7d86371a847c}{%
            family={Inc.},
@@ -4892,12 +4721,10 @@
       }
       \strng{namehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{fullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{fullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \strng{bibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorbibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authornamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorfullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{authorfullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \field{extraname}{3}
       \field{labelalpha}{Inc25}
       \field{sortinit}{2}
@@ -4919,7 +4746,7 @@
       \verb https://docs.timescale.com/
       \endverb
     \endentry
-    \entry{TIMESCALE03}{online}{}{}
+    \entry{TIMESCALE03}{online}{}
       \name{author}{1}{}{%
         {{hash=04040e25c5b843fb928d7d86371a847c}{%
            family={Inc.},
@@ -4929,12 +4756,10 @@
       }
       \strng{namehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{fullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{fullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \strng{bibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorbibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authornamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorfullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{authorfullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \field{extraname}{4}
       \field{labelalpha}{Inc25}
       \field{sortinit}{2}
@@ -4956,7 +4781,7 @@
       \verb https://docs.timescale.com/use-timescale/latest/compression/about-compression/
       \endverb
     \endentry
-    \entry{TIMESCALE02}{online}{}{}
+    \entry{TIMESCALE02}{online}{}
       \name{author}{1}{}{%
         {{hash=04040e25c5b843fb928d7d86371a847c}{%
            family={Inc.},
@@ -4966,12 +4791,10 @@
       }
       \strng{namehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{fullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{fullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \strng{bibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorbibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authornamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorfullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{authorfullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \field{extraname}{5}
       \field{labelalpha}{Inc25}
       \field{sortinit}{2}
@@ -4993,7 +4816,7 @@
       \verb https://docs.timescale.com/use-timescale/latest/hypertables/about-hypertables/
       \endverb
     \endentry
-    \entry{TIMESCALE05}{online}{}{}
+    \entry{TIMESCALE05}{online}{}
       \name{author}{1}{}{%
         {{hash=04040e25c5b843fb928d7d86371a847c}{%
            family={Inc.},
@@ -5003,12 +4826,10 @@
       }
       \strng{namehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{fullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{fullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \strng{bibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorbibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authornamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorfullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{authorfullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \field{extraname}{6}
       \field{labelalpha}{Inc25}
       \field{sortinit}{2}
@@ -5030,7 +4851,7 @@
       \verb https://docs.timescale.com/use-timescale/latest/continuous-aggregates/
       \endverb
     \endentry
-    \entry{TIMESCALE04}{online}{}{}
+    \entry{TIMESCALE04}{online}{}
       \name{author}{1}{}{%
         {{hash=04040e25c5b843fb928d7d86371a847c}{%
            family={Inc.},
@@ -5040,12 +4861,10 @@
       }
       \strng{namehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{fullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{fullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \strng{bibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorbibnamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authornamehash}{04040e25c5b843fb928d7d86371a847c}
       \strng{authorfullhash}{04040e25c5b843fb928d7d86371a847c}
-      \strng{authorfullhashraw}{04040e25c5b843fb928d7d86371a847c}
       \field{extraname}{7}
       \field{labelalpha}{Inc25}
       \field{sortinit}{2}
@@ -5067,7 +4886,7 @@
       \verb https://docs.timescale.com/use-timescale/latest/time-buckets/
       \endverb
     \endentry
-    \entry{ELI01}{online}{}{}
+    \entry{ELI01}{online}{}
       \name{author}{1}{}{%
         {{hash=d4c57ef873e4e44aa32ccef884c074d9}{%
            family={IoTEC\bibnamedelima AG},
@@ -5079,12 +4898,10 @@
       }
       \strng{namehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{fullhash}{d4c57ef873e4e44aa32ccef884c074d9}
-      \strng{fullhashraw}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{bibnamehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{authorbibnamehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{authornamehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{authorfullhash}{d4c57ef873e4e44aa32ccef884c074d9}
-      \strng{authorfullhashraw}{d4c57ef873e4e44aa32ccef884c074d9}
       \field{extraname}{1}
       \field{labelalpha}{Eli25}
       \field{sortinit}{2}
@@ -5107,7 +4924,7 @@
       \verb https://doc.eliona.io/collection
       \endverb
     \endentry
-    \entry{ELI02}{online}{}{}
+    \entry{ELI02}{online}{}
       \name{author}{1}{}{%
         {{hash=d4c57ef873e4e44aa32ccef884c074d9}{%
            family={IoTEC\bibnamedelima AG},
@@ -5119,12 +4936,10 @@
       }
       \strng{namehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{fullhash}{d4c57ef873e4e44aa32ccef884c074d9}
-      \strng{fullhashraw}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{bibnamehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{authorbibnamehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{authornamehash}{d4c57ef873e4e44aa32ccef884c074d9}
       \strng{authorfullhash}{d4c57ef873e4e44aa32ccef884c074d9}
-      \strng{authorfullhashraw}{d4c57ef873e4e44aa32ccef884c074d9}
       \field{extraname}{2}
       \field{labelalpha}{IoT25}
       \field{sortinit}{2}
@@ -5146,7 +4961,7 @@
       \verb https://doc.eliona.io/collection/vorwort/faq#id-8.-warum-wir-auf-postgresql-statt-auf-nosql-oder-timeseries-datenbanken-setzen
       \endverb
     \endentry
-    \entry{pkeilbach}{online}{}{}
+    \entry{pkeilbach}{online}{}
       \name{author}{1}{}{%
         {{hash=037c870cbb9f5f22d96cc24b0e2e20ad}{%
            family={Keilbach},
@@ -5156,12 +4971,10 @@
       }
       \strng{namehash}{037c870cbb9f5f22d96cc24b0e2e20ad}
       \strng{fullhash}{037c870cbb9f5f22d96cc24b0e2e20ad}
-      \strng{fullhashraw}{037c870cbb9f5f22d96cc24b0e2e20ad}
       \strng{bibnamehash}{037c870cbb9f5f22d96cc24b0e2e20ad}
       \strng{authorbibnamehash}{037c870cbb9f5f22d96cc24b0e2e20ad}
       \strng{authornamehash}{037c870cbb9f5f22d96cc24b0e2e20ad}
       \strng{authorfullhash}{037c870cbb9f5f22d96cc24b0e2e20ad}
-      \strng{authorfullhashraw}{037c870cbb9f5f22d96cc24b0e2e20ad}
       \field{labelalpha}{Kei25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5181,7 +4994,7 @@
       \verb https://pkeilbach.github.io/htwg-practical-nlp/lectures/attention_models/
       \endverb
     \endentry
-    \entry{DBE01}{online}{}{}
+    \entry{DBE01}{online}{}
       \name{author}{1}{}{%
         {{hash=effc9de1f1c4dde1499f080c8c202f06}{%
            family={Ltd.},
@@ -5191,12 +5004,10 @@
       }
       \strng{namehash}{effc9de1f1c4dde1499f080c8c202f06}
       \strng{fullhash}{effc9de1f1c4dde1499f080c8c202f06}
-      \strng{fullhashraw}{effc9de1f1c4dde1499f080c8c202f06}
       \strng{bibnamehash}{effc9de1f1c4dde1499f080c8c202f06}
       \strng{authorbibnamehash}{effc9de1f1c4dde1499f080c8c202f06}
       \strng{authornamehash}{effc9de1f1c4dde1499f080c8c202f06}
       \strng{authorfullhash}{effc9de1f1c4dde1499f080c8c202f06}
-      \strng{authorfullhashraw}{effc9de1f1c4dde1499f080c8c202f06}
       \field{labelalpha}{Ltd25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5216,7 +5027,7 @@
       \verb https://db-engines.com/en/ranking_trend
       \endverb
     \endentry
-    \entry{LLAMA3.3}{online}{}{}
+    \entry{LLAMA3.3}{online}{}
       \name{author}{1}{}{%
         {{hash=8be4bc579e714ed92aa654e9ef52d376}{%
            family={Meta\bibnamedelima Platforms},
@@ -5226,12 +5037,10 @@
       }
       \strng{namehash}{8be4bc579e714ed92aa654e9ef52d376}
       \strng{fullhash}{8be4bc579e714ed92aa654e9ef52d376}
-      \strng{fullhashraw}{8be4bc579e714ed92aa654e9ef52d376}
       \strng{bibnamehash}{8be4bc579e714ed92aa654e9ef52d376}
       \strng{authorbibnamehash}{8be4bc579e714ed92aa654e9ef52d376}
       \strng{authornamehash}{8be4bc579e714ed92aa654e9ef52d376}
       \strng{authorfullhash}{8be4bc579e714ed92aa654e9ef52d376}
-      \strng{authorfullhashraw}{8be4bc579e714ed92aa654e9ef52d376}
       \field{labelalpha}{Met25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5251,7 +5060,7 @@
       \verb https://github.com/meta-llama/llama-models/blob/main/models/llama3_3/MODEL_CARD.md
       \endverb
     \endentry
-    \entry{nolimalongcontextevaluationliteral}{misc}{}{}
+    \entry{nolimalongcontextevaluationliteral}{misc}{}
       \name{author}{7}{}{%
         {{hash=2ca667eddd602d928f0f72e4057fdb61}{%
            family={Modarressi},
@@ -5291,12 +5100,10 @@
       }
       \strng{namehash}{e5c4762bd19712f0e67f5df70ba14a6a}
       \strng{fullhash}{b537d79c964bb917558318f5d325b161}
-      \strng{fullhashraw}{b537d79c964bb917558318f5d325b161}
       \strng{bibnamehash}{e5c4762bd19712f0e67f5df70ba14a6a}
       \strng{authorbibnamehash}{e5c4762bd19712f0e67f5df70ba14a6a}
       \strng{authornamehash}{e5c4762bd19712f0e67f5df70ba14a6a}
       \strng{authorfullhash}{b537d79c964bb917558318f5d325b161}
-      \strng{authorfullhashraw}{b537d79c964bb917558318f5d325b161}
       \field{labelalpha}{Mod+25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5317,7 +5124,7 @@
       \verb https://arxiv.org/abs/2502.05167
       \endverb
     \endentry
-    \entry{largelanguagediffusionmodels}{misc}{}{}
+    \entry{largelanguagediffusionmodels}{misc}{}
       \name{author}{10}{}{%
         {{hash=d9dab9ae50abe1d9f954c2bac87d803b}{%
            family={Nie},
@@ -5372,12 +5179,10 @@
       }
       \strng{namehash}{c642d61001a46d04e452c444e11a161a}
       \strng{fullhash}{bb07c8382eb4e7b2e19a7f75191aee2c}
-      \strng{fullhashraw}{bb07c8382eb4e7b2e19a7f75191aee2c}
       \strng{bibnamehash}{c642d61001a46d04e452c444e11a161a}
       \strng{authorbibnamehash}{c642d61001a46d04e452c444e11a161a}
       \strng{authornamehash}{c642d61001a46d04e452c444e11a161a}
       \strng{authorfullhash}{bb07c8382eb4e7b2e19a7f75191aee2c}
-      \strng{authorfullhashraw}{bb07c8382eb4e7b2e19a7f75191aee2c}
       \field{labelalpha}{Nie+25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5398,7 +5203,7 @@
       \verb https://arxiv.org/abs/2502.09992
       \endverb
     \endentry
-    \entry{ONTOLOGIES}{online}{}{}
+    \entry{ONTOLOGIES}{online}{}
       \name{author}{1}{}{%
         {{hash=8d5dee4fef65818f7c871af47be49d75}{%
            family={ontotext},
@@ -5406,12 +5211,10 @@
       }
       \strng{namehash}{8d5dee4fef65818f7c871af47be49d75}
       \strng{fullhash}{8d5dee4fef65818f7c871af47be49d75}
-      \strng{fullhashraw}{8d5dee4fef65818f7c871af47be49d75}
       \strng{bibnamehash}{8d5dee4fef65818f7c871af47be49d75}
       \strng{authorbibnamehash}{8d5dee4fef65818f7c871af47be49d75}
       \strng{authornamehash}{8d5dee4fef65818f7c871af47be49d75}
       \strng{authorfullhash}{8d5dee4fef65818f7c871af47be49d75}
-      \strng{authorfullhashraw}{8d5dee4fef65818f7c871af47be49d75}
       \field{labelalpha}{ont25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5431,7 +5234,7 @@
       \verb https://www.ontotext.com/knowledgehub/fundamentals/what-are-ontologies/
       \endverb
     \endentry
-    \entry{tinyzero}{misc}{}{}
+    \entry{tinyzero}{misc}{}
       \name{author}{6}{}{%
         {{hash=2239aebcda66b0b073fea5b8ac6c157c}{%
            family={Pan},
@@ -5466,12 +5269,10 @@
       }
       \strng{namehash}{a4d9c5a25d22938ccec3435e62457192}
       \strng{fullhash}{3a05de53dbb442fe036b56afb04ebb88}
-      \strng{fullhashraw}{3a05de53dbb442fe036b56afb04ebb88}
       \strng{bibnamehash}{a4d9c5a25d22938ccec3435e62457192}
       \strng{authorbibnamehash}{a4d9c5a25d22938ccec3435e62457192}
       \strng{authornamehash}{a4d9c5a25d22938ccec3435e62457192}
       \strng{authorfullhash}{3a05de53dbb442fe036b56afb04ebb88}
-      \strng{authorfullhashraw}{3a05de53dbb442fe036b56afb04ebb88}
       \field{labelalpha}{Pan+25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5483,7 +5284,7 @@
       \field{year}{2025}
       \true{nocite}
     \endentry
-    \entry{spaCY101}{online}{}{}
+    \entry{spaCY101}{online}{}
       \name{author}{1}{}{%
         {{hash=22fb6b7a2aebe8713d722793912f094d}{%
            family={spaCy},
@@ -5491,12 +5292,10 @@
       }
       \strng{namehash}{22fb6b7a2aebe8713d722793912f094d}
       \strng{fullhash}{22fb6b7a2aebe8713d722793912f094d}
-      \strng{fullhashraw}{22fb6b7a2aebe8713d722793912f094d}
       \strng{bibnamehash}{22fb6b7a2aebe8713d722793912f094d}
       \strng{authorbibnamehash}{22fb6b7a2aebe8713d722793912f094d}
       \strng{authornamehash}{22fb6b7a2aebe8713d722793912f094d}
       \strng{authorfullhash}{22fb6b7a2aebe8713d722793912f094d}
-      \strng{authorfullhashraw}{22fb6b7a2aebe8713d722793912f094d}
       \field{labelalpha}{spa25}
       \field{sortinit}{2}
       \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
@@ -5516,7 +5315,7 @@
       \verb https://spacy.io/usage/spacy-101
       \endverb
     \endentry
-    \entry{AMBIGUITY}{online}{}{}
+    \entry{AMBIGUITY}{online}{}
       \name{author}{1}{}{%
         {{hash=5e313a551f14d86a5958c804b661f644}{%
            family={Davis},
@@ -5526,12 +5325,10 @@
       }
       \strng{namehash}{5e313a551f14d86a5958c804b661f644}
       \strng{fullhash}{5e313a551f14d86a5958c804b661f644}
-      \strng{fullhashraw}{5e313a551f14d86a5958c804b661f644}
       \strng{bibnamehash}{5e313a551f14d86a5958c804b661f644}
       \strng{authorbibnamehash}{5e313a551f14d86a5958c804b661f644}
       \strng{authornamehash}{5e313a551f14d86a5958c804b661f644}
       \strng{authorfullhash}{5e313a551f14d86a5958c804b661f644}
-      \strng{authorfullhashraw}{5e313a551f14d86a5958c804b661f644}
       \field{labelalpha}{Dav}
       \field{sortinit}{9}
       \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}

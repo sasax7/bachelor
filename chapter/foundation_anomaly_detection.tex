@@ -1,150 +1,69 @@
-\chapter{Foundations of Anomaly Detection}
+\chapter{Fundamentals and Related Work}
+\label{chap:fundamentals}
 
-\label{sec:anomaly-detection}
+This chapter establishes the theoretical framework for the analysis, beginning with the technical characteristics of the data source and progressing toward methodological detection approaches.
+\section{Technical Foundations of Building Energy Data}
+\label{sec:building-energy-data}
+The identification of anomalies requires a prior definition of the causal mechanisms that drive energy consumption and the technical factors that influence these patterns.
 
-Anomalies are generally defined as data points or sequences that deviate
-from expected patterns in a dataset. In the context of time series,
-this deviation may correspond to a single value, a short subsequence,
-or a complex correlation across multiple variables. Such anomalies are
-often associated with critical events, e.g., faults in technical systems,
-unexpected sensor behavior, or inefficiencies in energy consumption
-\cite{schmidl2022anomaly}.
+\subsection{The Causal Chain of Energy Consumption}
+\label{subsec:causal-chain-energy-consumption}
+Energy consumption in a building is the result of a hierarchical sequence of demand and supply. Every active device—from large-scale industrial machinery to individual light bulbs—contributes to the total electrical load. The intensity of this load is determined by specific drivers that fluctuate over time.
 
-\subsection{Types of Anomalies}
-Different types of anomalies are distinguished in the literature
-\cite{boniol2023edbt}:
-\begin{itemize}
-    \item \textbf{Point anomalies}: individual data points that deviate
-    significantly from the expected value range.
-    \item \textbf{Subsequence anomalies}: contiguous subsequences that
-    differ in shape or pattern from the majority of the series.
-    \item \textbf{Single anomalies}: isolated deviations occurring only
-    once in the time series.
-    \item \textbf{Multiple anomalies}: recurring or overlapping deviations
-    that may represent systematic issues.
-\end{itemize}
+\subsection{Primary HVAC Loads and Environmental Drivers}
+\label{subsec:hvac-environmental-drivers}
+\ac{HVAC} systems represent the largest share of energy consumption in most commercial and residential buildings. The operational demand of these systems is governed by a combination of external and technical factors:
+\begin{description}
+    \item[Meteorological Conditions:] The cooling and heating load is directly proportional to the difference between the \ac{SP} and the outdoor temperature. Factors such as solar radiation and humidity further intensify the demand on compressors and fans.
+    \item[Control Optimization and Device Health:] The efficiency of the HVAC process depends on the quality of the control logic. Badly optimized setpoints or malfunctioning valves lead to excessive consumption. Furthermore, the degradation of physical components (e.g., clogged filters or leaking coolants) causes a gradual increase in the energy required to achieve the same thermal result.
+    \item[Operational Scheduling:] Most systems follow a predefined schedule. If the scheduling is not aligned with actual building usage—such as heating an empty hall during the night—it creates a significant, yet technically ``normal,'' energy load.
+\end{description}
 
-\subsection{Anomaly Score}
-The state-of-the-art in anomaly detection is to assign an
-\emph{anomaly score} $s_i \in [0,1]$ to each data point (or subsequence).
-This score reflects the degree of abnormality: the higher the score, the
-more unusual the observation is compared to normal patterns
-\cite{schmidl2022anomaly}. A threshold can then be applied to transform
-these scores into binary labels (normal vs. anomalous).
+\subsection{Internal Loads and Occupancy Dynamics}
+\label{subsec:internal-loads-occupancy}
+Beyond the central climate control, the internal energy profile is shaped by the presence and behavior of building users.
+\begin{description}
+    \item[Human-Driven Demand:] Occupants influence consumption through the direct use of lighting and appliances. Additionally, the presence of people increases the CO$_2$ concentration and ambient temperature, which triggers higher ventilation and cooling rates.
+    \item[IT Infrastructure and Data Centers:] In buildings with integrated server rooms or data centers, the energy demand is driven by computational load. A high number of server requests during specific events increases power consumption, whereas a system outage results in an immediate drop to near-zero consumption.
+    \item[Plug Loads and Equipment:] Every active computer, monitor, and peripheral device contributes to the \ac{PL} and, by extension, the \ac{BL}. The cumulative effect of these devices is often highly statistical, as individual usage patterns vary throughout the day.
+\end{description}
 
-\subsection{Learning Paradigms}
-Algorithms for anomaly detection can be categorized by their learning
-setup:
-\begin{itemize}
-    \item \textbf{Supervised}: require labeled examples of both normal
-    and anomalous behavior. They can achieve high accuracy but are
-    limited to known anomaly types.
-    \item \textbf{Semi-supervised}: trained only on normal data to model
-    the expected behavior. Any deviation from this learned model is
-    flagged as anomalous.
-    \item \textbf{Unsupervised}: operate without labeled data and assume
-    anomalies are rare patterns that differ statistically or structurally
-    from the majority.
-\end{itemize}
+\subsection{Structural and Technical Influences}
+\label{subsec:structural-technical-influences}
+The physical environment acts as a moderator for the energy demand generated by the devices mentioned above.
+\begin{description}
+    \item[Building Envelope Quality:] High-quality insulation reduces the amount of energy needed to compensate for external temperature fluctuations. In contrast, buildings with poor thermal properties require the \ac{HVAC} system to work at higher intensities.
+    \item[System Interdependencies:] A causal relationship exists between lighting and cooling; incandescent or high-intensity lights generate waste heat, which in turn increases the load on the cooling system.
+    \item[Supply Integrity:] The consistency of the electrical supply and the accuracy of the metering infrastructure determine whether the recorded data reflects actual physical consumption or technical noise.
+\end{description}
 
-\subsection{Detection Methods}
-From a methodological perspective, three broad families can be
-distinguished \cite{boniol2023edbt,schmidl2022anomaly}:
-\begin{itemize}
-    \item \textbf{Distance-based methods}: compare subsequences using
-    similarity or distance measures (e.g., Euclidean distance, Dynamic
-    Time Warping). Rare subsequences with large distances to others
-    are considered anomalous.
-    \item \textbf{Density-based methods}: evaluate the local density of
-    data points. Points in sparse regions (e.g., Local Outlier Factor)
-    are more likely to be anomalies.
-    \item \textbf{Prediction-based methods}: use statistical or machine
-    learning models to forecast the next values in the series. Large
-    deviations between predicted and observed values indicate
-    anomalies (e.g., ARIMA, LSTM-AD).
-\end{itemize}
+\subsection{Temporal Autocorrelation and Persistence}
+\label{subsec:temporal-autocorrelation-persistence}
+The physical continuity of building systems leads to a high degree of autocorrelation, where a measurement at a specific point in time is strongly dependent on its preceding values. This relationship is a direct consequence of the building's operational state and physical properties.
 
-\section{Particularities of Anomaly Detection in Building Energy Time Series}
-\label{sec:building-anomalies}
+	extbf{Thermal Momentum}: The high thermal mass of building structures prevents instantaneous temperature changes. Consequently, the energy required for climate control is physically linked to the previous state of the system.
 
-Anomaly detection in the domain of building energy management
-differs in several important ways from general anomaly detection
-tasks. Buildings generate large amounts of heterogeneous
-time series data through IoT sensors and technical systems.
-This data is characterized by seasonality, context-dependence,
-and the coexistence of known and unknown anomaly types.
+	extbf{Operational Inertia}: Technical systems, such as large ventilation fans or industrial boilers, require time to ramp up or shut down. This results in a continuous consumption curve rather than discrete, independent data points.
 
-\subsection{Learning Paradigms in Building Energy}
-In practice, anomaly detection in buildings is most often conducted
-in an \textit{unsupervised} manner, since labeled datasets containing
-all possible anomalies are rarely available. A semi-supervised
-setting can be realized if a ``healthy'' baseline period is known
-in which the building operated under normal conditions. Such
-a period allows the construction of a model of normal behavior,
-against which later deviations can be detected.
+	extbf{State Persistence of High-Load Devices}: Large energy consumers, such as industrial chillers or production machinery, typically operate in sustained cycles. Once a high-consumption device is activated, it remains in an ``on'' state for a significant duration to fulfill its operational purpose or to avoid the mechanical wear associated with frequent switching cycles. This creates plateaus of high energy demand in the time series.
 
-\subsection{Known vs. Unknown Anomalies}
-A particularity in building energy systems is that some anomalies
-are already well understood and can be classified by predefined
-rules. Examples include device-specific error codes, threshold
-violations, or maintenance conditions defined by the manufacturer.
-Rule-based detection ensures that such \textit{known anomalies}
-are reliably flagged. At the same time, many relevant deviations
-cannot be fully anticipated in advance---for example, gradual
-efficiency losses or novel error patterns. These \textit{unknown
-anomalies} require data-driven methods such as machine learning
-to be uncovered.
+\subsection{Periodic Variations and Seasonality}
+\label{subsec:periodic-variations-seasonality}
+Building energy data is characterized by seasonality, which refers to regular and predictable fluctuations that recur over fixed intervals. These cycles are a direct consequence of the operational and environmental drivers described in the causal chain.
 
-\subsection{Seasonality and Context}
-Energy consumption in buildings follows strong seasonal,
-daily, and weekly cycles. For instance, heating demand is
-higher in winter, while cooling demand peaks in summer.
-Similarly, consumption patterns differ between working
-hours and nights or weekends. Methods must therefore
-explicitly account for such recurring patterns, as ignoring
-them would lead to a high number of false positives.
+	extbf{Diurnal Cycles}: The 24-hour day--night rhythm reflects the primary cycle of solar radiation and standard occupancy hours.
 
-Furthermore, the interpretation of anomalies often depends
-on contextual information such as occupancy, weather data,
-or the operational mode of systems. A sudden increase in
-energy demand may be expected if outside temperatures drop,
-but unusual if it occurs under stable conditions.
+	extbf{Weekly Patterns}: Septenary cycles distinguish between standard working days and weekends, resulting in distinct load profiles.
 
-\subsection{Normal vs. Anomalous Spikes}
-Another challenge lies in the occurrence of energy spikes.
-Short-term consumption peaks are common in building
-operations, for example when multiple devices are switched
-on simultaneously or due to inrush currents of motors and
-compressors. Such spikes are part of the normal behavior
-and must not be flagged as anomalies. In contrast, anomalies
-may also manifest as spikes, e.g., through short cycling of
-HVAC systems or defective control behavior. Differentiating
-between \textit{normal peaks} and \textit{anomalous spikes} is
-therefore a central problem.
+	extbf{Annual Trends}: Seasonal changes shift the primary energy demand between heating and cooling over the course of a year.
+9
+\subsection{Statistical Distribution and Stochastic Noise}
+\label{subsec:statistical-distribution-stochastic-noise}
+Despite the presence of deterministic cycles, energy data remains partially stochastic due to the unpredictable nature of human--environment interactions.
 
-\subsection{Data Quality and Sensor Issues}
-IoT-based building monitoring relies on a variety of sensors
-that are prone to outages, calibration errors, or
-communication failures. It is thus crucial to distinguish between
-\textit{sensor anomalies} (measurement errors) and
-\textit{system anomalies} (actual faults or inefficiencies).
-High data quality and robust preprocessing are therefore
-prerequisites for meaningful anomaly detection.
+	extbf{Signal Variance}: Random fluctuations, often referred to as noise, originate from the simultaneous switching of minor electrical loads or minor sensor inaccuracies.
 
-\subsection{Multi-level and Aggregated Anomalies}
-Anomalies in building operation can occur on different levels:
-from individual devices, to rooms or floors, up to the entire
-building or even a campus. A local device malfunction may
-propagate and become visible in aggregated consumption
-profiles at higher levels. Effective detection systems must
-therefore support multi-level analysis and consider both local
-and global perspectives.
+	extbf{Non-Stationarity}: Building energy data is frequently non-stationary, meaning its statistical properties change over time. This shift is caused by long-term events such as equipment degradation or changes in building occupancy.
 
-\subsection{Interpretability and Trust}
-Finally, interpretability plays a key role in practical deployment.
-Facility managers and technicians require not only detection
-but also understandable explanations of anomalies. While
-rule-based methods are transparent and easy to explain,
-machine learning approaches often behave as black boxes.
-Hybrid approaches can mitigate this by combining the
-interpretability of rules with the flexibility of ML methods.
+	extbf{Imbalanced Distribution}: Anomalies represent a minimal fraction of the total dataset. This creates a statistical imbalance where the model must identify rare outliers against a vast majority of normal data points.
+
