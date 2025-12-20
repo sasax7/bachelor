@@ -1,0 +1,55 @@
+
+\chapter{State of the Art}
+\label{chap:state-of-the-art}
+
+\section{Methodological State of the Art}
+\label{sec:state-of-the-art-anomaly-detection}
+The identification of anomalous patterns in building energy data has evolved from static, rule-based systems to architectures capable of modeling complex multivariate interdependencies. Modern methods must distinguish between technical faults and contextual variations while operating on noisy, high-dimensional telemetry.
+
+\subsection{Classical and Statistical Outlier Detection}
+\label{subsec:classical-ml-anomaly}
+Initial methodologies for identifying deviations in building data relied on partitioning and projection techniques.
+
+\begin{description}
+	\item[Isolation Forest (iForest):] This algorithm isolates observations by recursively partitioning the feature space using random splits. Anomalies are identified by their shorter average path lengths in the resulting tree structure, reflecting the fact that rare and distinct points are easier to isolate than normal data.
+	\item[Principal Component Analysis (PCA):] This technique reduces the dimensionality of the data by projecting it onto a subspace of principal components. Observations that exhibit a high reconstruction error when projected back into the original space are flagged as anomalies. PCA is effective for global outliers but limited when relationships are strongly non-linear, as is often the case in real-world \ac{HVAC} and \ac{BMS} systems.
+\end{description}
+
+\subsection{Deep Learning and Transformer-Based Architectures}
+\label{subsec:specialized-dl-anomaly}
+To address the non-linear interdependencies in \ac{BMS} telemetry, specialized neural architectures have been developed.
+
+\begin{description}
+	\item[Forecasting Models (Autoformer, PatchTST):] These models leverage self-attention mechanisms to predict future values from historical context. Autoformer \cite{Wu2021Autoformer} combines series decomposition with an auto-correlation mechanism to capture long-term periodic structure in energy data. PatchTST \cite{Nie2023PatchTST} introduces channel independence, processing multivariate sensors as separate univariate streams so that noise or failure in one sensor does not contaminate the shared representation of the others.
+	\item[Reconstruction Models (OmniAnomaly):] Architectures such as OmniAnomaly \cite{Su2019OmniAnomaly} use stochastic latent spaces to model the normal distribution of a system. The model attempts to reconstruct the input from its latent representation; if the reconstruction fails and the resulting likelihood score is low, the corresponding observation or subsequence is classified as anomalous.
+\end{description}
+
+\subsection{Time Series Foundation Models (TSFMs)}
+\label{subsec:tsfms-chronos}
+The emergence of time series foundation models represents a shift toward zero-shot generalization, where models pre-trained on massive, heterogeneous datasets can be applied to new buildings without extensive site-specific training.
+
+Chronos-2 \cite{Ansari2025Chronos2} exemplifies this development. The model employs value quantization, converting continuous measurements into discrete tokens so that forecasting becomes a sequence classification task within a transformer architecture. By outputting full predictive distributions, Chronos-2 provides a natural probabilistic framework for anomaly detection.
+
+In this setting, probabilistic anomaly scoring replaces hand-tuned thresholds: a measurement is classified as anomalous if its likelihood under the predicted distribution falls below a defined threshold. This approach offers a robust alternative to manually tuned mixture density networks (MDNs) and reduces the burden of hyperparameter selection.
+
+Similarly, models like TimeGPT-1 \cite{Garza2024TimeGPT1} aim to provide general-purpose forecasting capabilities across application domains, further lowering the barrier to deploying advanced anomaly detection in building operations.
+
+\subsection{The Verification and Explainability Gap}
+\label{subsec:verification-explainability-gap}
+While TSFMs and deep learning architectures such as Chronos-2 and TimeGPT-1 offer strong predictive performance, they introduce challenges with respect to verification and explainability in energy efficiency projects.
+
+Under \ac{IPMVP} Option C, baselines used for savings verification must be transparent and plausibly explainable to auditors. Highly complex neural models behave as black boxes: they may provide accurate counterfactual estimates but often lack the interpretability required to justify decisions in regulated environments.
+
+To bridge this verification gap, current research explores the integration of explainable AI (XAI) techniques such as SHAP (Shapley Additive Explanations). SHAP decomposes model outputs into additive contributions of individual features, enabling practitioners to articulate why a given baseline or anomaly score was produced. Combining TSFMs with XAI promises a path toward models that are both accurate and auditable in the context of building energy management.
+
+\section{Definitions and Nomenclature}
+\label{sec:definitions-nomenclature}
+For clarity, the following technical terms are defined at their first use in this context:
+
+\begin{description}
+	\item[SHAP (Shapley Additive Explanations):] A game-theoretic approach used to explain the output of machine learning models by assigning each feature an importance value for a particular prediction.
+	\item[Quantization:] The process of mapping a large set of continuous input values to a smaller, discrete set of output levels, as used in models like Chronos-2 to convert measurements into tokens.
+	\item[Zero-Shot Learning:] A paradigm in which a model is expected to perform a task on previously unseen data or domains without task-specific training.
+	\item[iForest (Isolation Forest):] An unsupervised anomaly detection algorithm that isolates anomalies instead of profiling normal points, relying on the fact that anomalies require fewer random splits to be separated from the rest of the data.
+\end{description}
+

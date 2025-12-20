@@ -1,69 +1,258 @@
-\chapter{Fundamentals and Related Work}
+\chapter{Foundations}
 \label{chap:fundamentals}
-
-This chapter establishes the theoretical framework for the analysis, beginning with the technical characteristics of the data source and progressing toward methodological detection approaches.
-\section{Technical Foundations of Building Energy Data}
+This chapter establishes the theoretical and methodological foundations required for a comprehensive understanding of the subsequent research. The analysis begins with an examination of the technical characteristics and physical composition of building energy data to define the operational parameters. Subsequently, the fundamental concepts of anomalies are explored, encompassing the classification of specific types and their manifestation in temporal data. This positioning allows for the integration of the current use case into the broader field of \ac{TSAD}. Finally, Chapter~\ref{chap:state-of-the-art} traces the technical evolution of detection methodologies and provides a systematic review of the current \ac{SOTA}.
+\section{Characteristics of Building Energy Data}
 \label{sec:building-energy-data}
-The identification of anomalies requires a prior definition of the causal mechanisms that drive energy consumption and the technical factors that influence these patterns.
+To establish the context for effective anomaly detection, the physical properties and behavioral characteristics of building energy data must first be examined. This section provides an analytical study of the data's composition and the underlying factors that determine its structure.
+
+\subsection{Building Energy as Multivariate Time Series}
+\label{subsec:building-energy-multivariate-ts}
+Energy monitoring produces data in the form of a multivariate time series. To analyze these signals effectively, the mathematical structure of the data must first be defined.
+
+\begin{description}
+	\item[Time Series:] A time series is a sequence of data points recorded at successive, typically equal, time intervals. In building automation, these observations represent the continuous state of the system over time.
+
+	\item[Multivariate Nature:] Unlike univariate data, which only tracks energy consumption, a multivariate time series captures multiple time-dependent variables simultaneously. In this research, the data includes not only the main meter readings but also influencing factors such as outdoor temperature, humidity, occupancy counts, and control setpoints.
+
+	\item[Interdependence:] The variables in a multivariate building dataset are not independent. Changes in one variable (e.g., an increase in outdoor temperature) lead to changes in another (e.g., cooling power consumption). Effective anomaly detection must therefore account for these cross-variable dependencies rather than treating each series in isolation.
+\end{description}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=1.0\textwidth]{images/multivariate-timeseries.png}
+	\caption{Representative multivariate time series showing the main meter load together with occupancy (people count), outdoor temperature, solar radiation, humidity, and selected heating and cooling pumps over one week. The plot illustrates how multiple interdependent variables evolve jointly over time.}
+	\label{fig:multivariate-timeseries}
+\end{figure}
 
 \subsection{The Causal Chain of Energy Consumption}
 \label{subsec:causal-chain-energy-consumption}
-Energy consumption in a building is the result of a hierarchical sequence of demand and supply. Every active device—from large-scale industrial machinery to individual light bulbs—contributes to the total electrical load. The intensity of this load is determined by specific drivers that fluctuate over time.
+The energy profile of a building is governed by a causal chain that describes the sequential relationship between demand, control, and consumption. Within this framework, every active device—from large-scale industrial machinery to individual lighting units—contributes to the aggregate electrical load.
 
-\subsection{Primary HVAC Loads and Environmental Drivers}
+The overall system operates through interdependent technical layers:
+
+\begin{description}
+	\item[Demand Layer:] Environmental factors or occupancy patterns create a requirement for a specific service (e.g., thermal comfort, lighting, or ventilation).
+	\item[Control Layer:] Sensors and controllers interpret this demand and translate it into control signals that regulate the activity of technical systems.
+	\item[Supply Layer:] Mechanical and electrical components activate to fulfill the requirement, resulting in measurable energy use.
+\end{description}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{images/Energy-Causal-Chain.jpg}
+	\caption{Causal chain of building energy consumption from demand over control to supply layer.}
+	\label{fig:energy-causal-chain}
+\end{figure}
+
+Understanding the causal chain, as illustrated in Figure~\ref{fig:energy-causal-chain}, is a prerequisite for localizing anomalous behavior within building systems. A deviation observed in the building’s main meter often originates from a fault located in a preceding stage of the technical hierarchy, such as a sensor error or a logic failure in the control layer.
+
+For instance, a malfunctioning temperature sensor reporting an erroneous heat spike triggers a cascade of responses. The control layer interprets this false data as a thermal requirement and initiates a cooling command to counteract the perceived heat. This signal causes the supply layer to activate mechanical components, such as cooling pumps and compressors. These devices consume electrical energy to satisfy the requested cooling load. Consequently, the aggregate output layer, represented by the building's main energy meter, records a significant increase in consumption. In this scenario, the measured energy spike is not a result of an actual physical need but acts as a symptom of a failure located deeper in the technical hierarchy.
+\subsubsection{Environmental and Technical HVAC Drivers}
 \label{subsec:hvac-environmental-drivers}
-\ac{HVAC} systems represent the largest share of energy consumption in most commercial and residential buildings. The operational demand of these systems is governed by a combination of external and technical factors:
+\ac{HVAC} systems represent the largest share of energy consumption in most commercial and residential buildings. The operational demand of these systems follows a direct causal sequence from external conditions to mechanical execution:
 \begin{description}
-    \item[Meteorological Conditions:] The cooling and heating load is directly proportional to the difference between the \ac{SP} and the outdoor temperature. Factors such as solar radiation and humidity further intensify the demand on compressors and fans.
-    \item[Control Optimization and Device Health:] The efficiency of the HVAC process depends on the quality of the control logic. Badly optimized setpoints or malfunctioning valves lead to excessive consumption. Furthermore, the degradation of physical components (e.g., clogged filters or leaking coolants) causes a gradual increase in the energy required to achieve the same thermal result.
-    \item[Operational Scheduling:] Most systems follow a predefined schedule. If the scheduling is not aligned with actual building usage—such as heating an empty hall during the night—it creates a significant, yet technically ``normal,'' energy load.
+    \item[Meteorological Inputs:] The thermal load is directly proportional to the gradient between the setpoint  and the outdoor temperature. Solar radiation and humidity further increase the cooling demand on compressors. For instance, high solar gains on a glass facade necessitate intensive cooling even if the outdoor temperature remains moderate.
+    \item[System Logic and Operational Scheduling:] The efficiency of the energy transformation is determined by the control algorithms and predefined temporal patterns. Suboptimal setpoints, such as heating and cooling active simultaneously due to tight deadbands, result in excessive consumption. Scheduling determines the night setback periods; however, if a system heats an empty building at night because of a static schedule, a technically ``normal'' but inefficient energy load is generated.
+    \item[Physical System Integrity:] The degradation of mechanical components causes a gradual increase in the power required for the same thermal output. Malfunctioning valves or clogged filters increase the static pressure in ventilation ducts, forcing fans to operate at higher speeds. This degradation results in a drift where the energy baseline slowly rises over time.
 \end{description}
 
-\subsection{Internal Loads and Occupancy Dynamics}
+\subsubsection{Internal Loads and Occupancy Dynamics}
 \label{subsec:internal-loads-occupancy}
-Beyond the central climate control, the internal energy profile is shaped by the presence and behavior of building users.
+The internal energy profile is shaped by the presence and behavior of building users, introducing a stochastic element to the data.
 \begin{description}
-    \item[Human-Driven Demand:] Occupants influence consumption through the direct use of lighting and appliances. Additionally, the presence of people increases the CO$_2$ concentration and ambient temperature, which triggers higher ventilation and cooling rates.
-    \item[IT Infrastructure and Data Centers:] In buildings with integrated server rooms or data centers, the energy demand is driven by computational load. A high number of server requests during specific events increases power consumption, whereas a system outage results in an immediate drop to near-zero consumption.
-    \item[Plug Loads and Equipment:] Every active computer, monitor, and peripheral device contributes to the \ac{PL} and, by extension, the \ac{BL}. The cumulative effect of these devices is often highly statistical, as individual usage patterns vary throughout the day.
+    \item[Human-Driven Consumption and Thermal Gains:] Occupants influence the load directly via lighting and appliances. Additionally, human metabolism and the operation of hardware increase the CO$_2$ concentration and ambient temperature. This triggers higher ventilation rates and cooling demand.
+    \item[Behavioral Interventions:] Manual actions by users can decouple the energy load from the expected environmental drivers. For example, opening a window during the heating season causes an immediate drop in local temperature, triggering the \ac{HVAC} system to ramp up. Conversely, shutting blinds reduces solar radiation, which lowers the cooling load on sunny days.
+    \item[Integrated IT Infrastructure:] Buildings with server rooms exhibit a demand driven by computational load. High server activity increases power consumption and heat production, whereas a system outage results in an immediate drop to the base load (\ac{BL}).
 \end{description}
 
-\subsection{Structural and Technical Influences}
+\subsubsection{Structural and Technical Moderators}
 \label{subsec:structural-technical-influences}
-The physical environment acts as a moderator for the energy demand generated by the devices mentioned above.
+The physical environment acts as a moderator for the demand generated by the drivers mentioned above.
 \begin{description}
-    \item[Building Envelope Quality:] High-quality insulation reduces the amount of energy needed to compensate for external temperature fluctuations. In contrast, buildings with poor thermal properties require the \ac{HVAC} system to work at higher intensities.
-    \item[System Interdependencies:] A causal relationship exists between lighting and cooling; incandescent or high-intensity lights generate waste heat, which in turn increases the load on the cooling system.
-    \item[Supply Integrity:] The consistency of the electrical supply and the accuracy of the metering infrastructure determine whether the recorded data reflects actual physical consumption or technical noise.
+    \item[Building Envelope and Thermal Inertia:] High-quality insulation reduces the energy required to compensate for external fluctuations. The thermal mass of the building prevents instantaneous temperature changes, creating a delay between an external heat spike and the resulting increase in cooling energy.
+    \item[System Interdependencies:] Causal relationships exist between different building services. High-intensity lighting generates waste heat, which increases the load on the cooling system. Therefore, an anomaly in the lighting schedule often manifests as a secondary anomaly in the cooling consumption.
+	\item[Metering and Data Integrity:] The accuracy of the digital record depends on the stability of the measurement infrastructure. Technical noise, such as sensor drift or transmission errors, can create digital artifacts—errors that appear as anomalies in the data but have no physical cause. A common example is a communication rebound: if a meter goes offline and later reconnects, it may send all the ``missed'' energy data in a single massive spike. Data engineering must therefore distinguish between a physical surge in demand and these digital measurement errors to avoid false alarms.
 \end{description}
 
 \subsection{Temporal Autocorrelation and Persistence}
 \label{subsec:temporal-autocorrelation-persistence}
-The physical continuity of building systems leads to a high degree of autocorrelation, where a measurement at a specific point in time is strongly dependent on its preceding values. This relationship is a direct consequence of the building's operational state and physical properties.
+The physical continuity of building systems leads to a high degree of Autocorrelation, where a measurement at a specific point in time is strongly dependent on its preceding values. This relationship is a direct consequence of the building's operational state and physical properties.
 
-	extbf{Thermal Momentum}: The high thermal mass of building structures prevents instantaneous temperature changes. Consequently, the energy required for climate control is physically linked to the previous state of the system.
+\begin{description}
+	\item[Thermal Momentum:] The high thermal mass of building structures prevents instantaneous temperature changes. Consequently, the energy required for climate control is physically linked to the previous state of the system, creating a gradual rather than abrupt transition in demand.
 
-	extbf{Operational Inertia}: Technical systems, such as large ventilation fans or industrial boilers, require time to ramp up or shut down. This results in a continuous consumption curve rather than discrete, independent data points.
+	\item[Operational Inertia:] Technical systems, such as large ventilation fans or industrial boilers, require time to ramp up or shut down. This results in a continuous consumption curve where subsequent data points remain closely related.
 
-	extbf{State Persistence of High-Load Devices}: Large energy consumers, such as industrial chillers or production machinery, typically operate in sustained cycles. Once a high-consumption device is activated, it remains in an ``on'' state for a significant duration to fulfill its operational purpose or to avoid the mechanical wear associated with frequent switching cycles. This creates plateaus of high energy demand in the time series.
+	\item[State Persistence of High-Load Devices:] Large energy consumers, such as industrial chillers or production machinery, typically operate in sustained cycles. Once a device is activated, it remains in an ``on'' state for a significant duration to fulfill its operational purpose or to minimize mechanical wear from frequent switching. This creates sustained plateaus of energy demand in the time series.
+\end{description}
+
+This high degree of autocorrelation serves as both an advantage and a challenge for anomaly detection. Prediction-based models benefit from this structure because the high dependency on previous values makes the short-term behavior of the system highly predictable under normal conditions. However, this same persistence can hinder the detection of slowly developing faults or persistent higher energy consumption.
 
 \subsection{Periodic Variations and Seasonality}
 \label{subsec:periodic-variations-seasonality}
-Building energy data is characterized by seasonality, which refers to regular and predictable fluctuations that recur over fixed intervals. These cycles are a direct consequence of the operational and environmental drivers described in the causal chain.
+Building energy data is characterized by seasonality, which refers to regular and predictable fluctuations that recur over fixed intervals. These cycles are a direct consequence of the operational and environmental drivers described in the causal chain and are typically categorized into three temporal scales.
 
-	extbf{Diurnal Cycles}: The 24-hour day--night rhythm reflects the primary cycle of solar radiation and standard occupancy hours.
+\begin{description}
+	\item[Daily Trends:] The 24-hour day--night rhythm is the most dominant cycle, reflecting the primary patterns of solar radiation and standard occupancy. For instance, energy consumption typically ramps up at 07:00 as lighting and ventilation systems activate for arriving staff, and then tapers off in the evening during the night setback phase.
 
-	extbf{Weekly Patterns}: Septenary cycles distinguish between standard working days and weekends, resulting in distinct load profiles.
+	\item[Weekly Trends:] These cycles distinguish between standard working days and weekends, resulting in distinct load profiles. A typical office building exhibits high consumption from Monday to Friday, followed by a significant drop on Saturday and Sunday when only the base load---such as emergency lighting and server cooling---remains active.
 
-	extbf{Annual Trends}: Seasonal changes shift the primary energy demand between heating and cooling over the course of a year.
-9
+	\item[Seasonal Trends:] Annual weather changes shift the primary energy demand between heating and cooling over the course of a year. In a temperate climate, the ``heating season'' in winter creates a peak in gas or electrical heating demand, while the ``cooling season'' in summer causes high electricity consumption for air conditioning and chiller units.
+\end{description}
+
+The interaction of these trends creates a complex but repetitive fingerprint of a building's operation. Identifying an anomaly often requires recognizing when a measurement breaks one of these established patterns---for example, if a building shows weekday levels of energy consumption on a Sunday, it indicates a scheduling error in the control layer.
+
 \subsection{Statistical Distribution and Stochastic Noise}
 \label{subsec:statistical-distribution-stochastic-noise}
-Despite the presence of deterministic cycles, energy data remains partially stochastic due to the unpredictable nature of human--environment interactions.
+The statistical complexity of building energy data originates from the interaction of discrete system states, environmental extremes, and irregular human behavior. These factors create a distribution that deviates significantly from a standard normal model.
 
-	extbf{Signal Variance}: Random fluctuations, often referred to as noise, originate from the simultaneous switching of minor electrical loads or minor sensor inaccuracies.
+\begin{description}
+	\item[Non-Normal and Mixture Distributions:] Energy data rarely follows a Gaussian distribution. Instead, it often manifests as a mixture distribution due to the discrete operational states of technical systems and the superposition of heterogeneous operating regimes. Even when examining a single main meter, the empirical histogram of 15-minute energy consumption typically exhibits multiple local maxima and a long tail, rather than a single symmetric bell curve. When multiple subsystems interact, the aggregate data forms a multimodal profile with several hills, making traditional mean-based detection ineffective.
+\end{description}
 
-	extbf{Non-Stationarity}: Building energy data is frequently non-stationary, meaning its statistical properties change over time. This shift is caused by long-term events such as equipment degradation or changes in building occupancy.
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=0.9\textwidth]{images/mixture-destribution.png}
+	\caption{Empirical distribution of the building's main meter (15-minute kWh values, histogram) with an overlaid single normal distribution and a Gaussian mixture model with five components, illustrating the mismatch between a unimodal Gaussian model and the multimodal, heavy-tailed structure of real building energy data.}
+	\label{fig:mixture-distribution}
+\end{figure}
 
-	extbf{Imbalanced Distribution}: Anomalies represent a minimal fraction of the total dataset. This creates a statistical imbalance where the model must identify rare outliers against a vast majority of normal data points.
+Figure~\ref{fig:mixture-distribution} illustrates this effect on real data: the measured main-meter consumption concentrates in several dense regions at lower loads and exhibits a pronounced right tail. A single normal distribution smooths over these structures and underestimates tail probabilities, whereas the fitted Gaussian mixture adapts to the multiple modes and better traces the empirical density.
 
+\begin{description}
+	\item[Causal Ambiguity and Stochastic Coincidence:] The high number of interdependent factors in the causal chain makes it difficult to distinguish between true causality and mere correlation. Since multiple stochastic events---such as irregular occupancy, specific weather patterns, and manual device activation---occur simultaneously, a ``perfect storm'' of unlikely but legitimate events can arise. If several mildly improbable things happen at once, the resulting energy spike may be an unlucky coincidence rather than a technical anomaly.
+
+	\item[Sparse State Coverage of Weather and Operation:] A significant challenge is the incomplete coverage of the multivariate state space. Historical datasets often lack observations for extreme meteorological events, such as record-breaking low temperatures or unprecedented heatwaves. Similarly, specific operational corners---such as a full system restart or unique manual overrides---are seldom recorded. When these previously unvisited states are finally encountered, they exist outside the observed distribution and are frequently misidentified as anomalies, despite being physically valid.
+
+	\item[Non-Stationarity:] Building energy data is frequently non-stationary, meaning its statistical properties, such as mean and variance, evolve over time. Equipment degradation, seasonal transitions, or lasting shifts in occupancy levels push the baseline. Consequently, a model trained on static data may flag normal operational states as anomalous because the underlying distribution has shifted.
+\end{description}
+
+\subsection{Data Acquisition and Telemetry}
+\label{subsec:data-acquisition-telemetry}
+The transition from physical energy consumption to digital analysis is facilitated by a multi-staged data acquisition chain. The primary hardware interface is the smart meter, which performs high-frequency sampling of electrical quantities.
+
+\begin{description}
+	\item[Edge Processing and Aggregation:] Smart meters typically transmit raw pulses or digital readings to a local \ac{BMS} or an edge gateway. At this stage, the data is often aggregated into a continuous cumulative counter (recorded in kWh) that represents the energy consumed since commissioning.
+	\item[Reporting Intervals and Protocols:] The edge gateway derives interval consumption by differencing successive counter readings. While industrial scenarios may demand per-second granularity, standard building monitoring usually operates at 15-minute intervals. The resulting data is pushed to \ac{IoT} platforms via protocols such as \ac{MQTT}, \ac{BACnet}, or Modbus.
+\end{description}
+
+\subsection{Communication-Induced Data Artifacts}
+\label{subsec:communication-artifacts}
+The reliability of the data stream is constrained by the stability of the network infrastructure. Interruptions in the communication chain introduce non-physical artifacts that detection systems can misclassify as anomalies.
+
+\begin{description}
+	\item[Transmission Gaps and Latency:] Connectivity issues between the edge gateway and the \ac{IoT} platform create missing points and break the temporal continuity many algorithms rely on, thereby necessitating imputation during preprocessing.
+	\item[Accumulated Virtual Spikes:] When a connection resumes after downtime, the first transmitted value contains the entire accumulated delta from the offline period. The time series therefore exhibits a large virtual spike that reflects reporting latency rather than a physical surge in demand.
+\end{description}
+
+\subsection{Synthesis: The Complexity of Energy Data Engineering}
+\label{subsec:synthesis-energy-data-complexity}
+The preceding sections show that building energy data is a volatile, stochastic signal shaped by physical processes, human behavior, and technical transmission constraints. Extracting meaningful anomalies therefore requires deliberate engineering choices.
+
+\begin{description}
+	\item[Feature Selection and Influence:] Incorporating external covariates (e.g., weather or occupancy) can improve accuracy, yet irrelevant or noisy signals degrade performance. Engineering efforts must selectively integrate variables that increase anomaly separability.
+	\item[Intentional Detection Design:] Anomaly detection goals differ: operators must define target anomalies (e.g., faults, inefficiencies) versus ignorable deviations (e.g., communication artifacts, scheduled maintenance) to avoid alert fatigue.
+	\item[Prerequisites for Data Integrity:] Raw telemetry often contains sensor drift, clock issues, or transmission errors. Robust cleaning and preprocessing are therefore prerequisites; otherwise, models will trigger on technical artifacts rather than true inefficiencies.
+\end{description}
+
+\section{Principles of Time Series Anomaly Detection}
+\label{sec:fundamentals-anomaly-detection}
+Anomaly detection is the process of identifying patterns in data that deviate from established normal behavior. In building energy applications, this process must account for the temporal structure and environmental dependencies inherent in time series data.
+
+\subsection{Dimensionality and Modes of Normality}
+\label{subsec:dimensionality-normality-modes}
+The complexity of the detection task is governed by the dimensionality of the input data and the diversity of its operational states.
+
+\begin{description}
+	\item[Univariate vs. Multivariate Series:] Univariate analysis isolates a single variable (e.g., aggregate kWh), whereas real-world energy datasets are multivariate and capture interdependencies with exogenous drivers such as outdoor temperature, humidity, or occupancy.
+	\item[Single vs. Multiple Normalities:] Many building systems exhibit multiple normal operating modes. For example, \ac{HVAC} consumption profiles differ fundamentally between heating and cooling seasons. Detection systems must therefore adapt to shifting normality regimes to prevent seasonal false positives.
+\end{description}
+
+\subsection{Taxonomy of Anomalies}
+\label{subsec:taxonomy-anomalies}
+Anomalies can be classified by their structural relationship to the surrounding context, which informs the detection objective of this work.
+
+\subsubsection{Point-Based Anomalies}
+\label{subsubsec:point-based-anomalies}
+Point anomalies are individual observations that diverge from expected behavior.
+
+\begin{description}
+	\item[Global Point Anomalies:] Values that fall outside the entire historical range, often caused by sensor malfunctions or virtual spikes from communication rebounds.
+	\item[Contextual Anomalies:] Observations that are anomalous only within a specific context, such as time of day or weather state. In the literature, contextual anomalies are typically modeled as a subtype of point anomalies whose abnormality is defined relative to contextual attributes (e.g., timestamp or weather covariates). Because energy consumption is tightly coupled to external drivers, this thesis emphasizes contextual anomaly detection.
+\end{description}
+
+\subsubsection{Subsequence Anomalies}
+\label{subsubsec:subsequence-anomalies}
+A subsequence anomaly arises when a contiguous segment is abnormal even though individual points may appear nominal.
+
+\begin{description}
+	\item[Pattern and Frequency Deviations:] Examples include short-cycling \ac{HVAC} equipment where rapid on/off switching alters the signal rhythm.
+	\item[Cross-Scale Manifestation:] High-frequency deviations manifest as subsequence anomalies in second-level data but appear as contextual point anomalies in 15-minute aggregates because the oscillations inflate the interval total. This aggregation effect acts as a temporal filter: it simplifies detection at coarser resolutions but discards information about the detailed shape (e.g., discord- or shapelet-like structures) of the original signal.
+\end{description}
+
+\subsection{Anomaly Multiplicity and Similarity}
+\label{subsec:anomaly-multiplicity-similarity}
+Examining relationships among multiple anomalies yields insights for root-cause analysis.
+
+\begin{description}
+	\item[Multiple Similar Anomalies:] Recurring patterns often indicate systemic faults or suboptimal control strategies; grouping similar events enables quantification of cumulative impact.
+	\item[Multiple Different Anomalies:] Buildings can present concurrent issues (e.g., sensor drift plus mechanical failure). Detection pipelines must differentiate heterogeneous anomalies to produce actionable maintenance guidance.
+\end{description}
+
+\section{Methodological Approaches to Anomaly Detection}
+\label{sec:methodological-approaches}
+The detection of anomalies transforms raw time series into actionable intelligence by quantifying deviation and selecting algorithms that match the available supervision signal.
+
+\subsection{The Anomaly Score}
+\label{subsec:anomaly-score}
+Most detection pipelines emit an anomaly score $s_i \in [0,1]$ for each observation or subsequence.
+
+\begin{description}
+	\item[Anomaly Score $s_i$:] Represents a normalized value between $0$ and $1$ that quantifies how atypical a data point or subsequence is.
+	\item[Baseline:] Defines a reference model of expected consumption $\hat{y}_i$ used for counterfactual comparison under given contextual conditions.
+	\item[Residual $r_i$:] Measures the mathematical difference between the predicted value and the observed measurement, typically defined as $r_i = y_i - \hat{y}_i$, and serves as the basis for deriving the anomaly score.
+\end{description}
+
+Applying a threshold to the anomaly score converts the continuous values into binary alerts and enables automated maintenance workflows.
+
+\subsection{Learning Paradigms in Energy Data}
+\label{subsec:learning-paradigms}
+Algorithm choice depends on how much labeled data is available.
+
+\begin{description}
+	\item[Supervised Learning:] Requires labeled examples of both normal and faulty states. Such datasets are rare in facility operations because faults are diverse and seldom annotated.
+	\item[Semi-Supervised Learning:] Trains exclusively on expert-verified healthy histories to model building-specific normality.
+	\item[Unsupervised Learning:] Operates without labels by treating statistically rare events as anomalies.
+\end{description}
+
+Energy datasets typically support semi-supervised or unsupervised setups: explicit labels are scarce, yet historical baselines are often assumed healthy for model training.
+
+These semi-supervised and unsupervised strategies correspond to the normality-modeling paradigm discussed in recent benchmark studies \cite{Schmidl2022,Boniol2023NewTrends}, where models learn the distribution of healthy operation from (largely) unlabeled data and subsequently flag statistically unlikely deviations as anomalies.
+
+\subsection{Taxonomy of Detection Methods}
+\label{subsec:taxonomy-detection-methods}
+Detection techniques fall into three functional families.
+
+\begin{description}
+	\item[Distance-Based Methods:] Compare sequence similarity using measures such as Euclidean distance or dynamic time warping; large deviations imply anomalies.
+	\item[Density-Based Methods:] Estimate local density in feature space and flag points in sparse regions.
+	\item[Prediction-Based Methods:] Learn to forecast the expected signal and treat large residuals (prediction errors) as anomalies.
+\end{description}
+
+\begin{figure}[htbp]
+	\centering
+	\includegraphics[width=\textwidth]{images/Anomaly-Detection-Methods.jpg}
+	\caption{Overview of anomaly detection algorithms grouped by methodological field (classic machine learning, data mining, deep learning, signal analysis, stochastic learning, statistics, and outlier detection), adapted from Schmidl et al.~\cite{Schmidl2022}.}
+	\label{fig:anomaly-detection-methods}
+\end{figure}
+
+Figure~\ref{fig:anomaly-detection-methods} illustrates concrete algorithms organized by their field of expertise rather than by distance-, density-, or prediction-based logic.
+
+\subsection{Selection of Prediction-Based Methods}
+\label{subsec:selection-prediction-based}
+Prediction-driven approaches align best with building energy monitoring requirements.
+
+\begin{itemize}
+	\item Multivariate correlation: Forecasting models capture interactions between load, weather, occupancy, and controls.
+	\item Contextual accuracy: Comparing observed consumption against a context-aware baseline highlights contextual point anomalies.
+	\item ESG and baseline verification: The predictive baseline satisfies International Performance Measurement and Verification Protocol (IPMVP) needs by quantifying counterfactual consumption for savings verification.
+\end{itemize}

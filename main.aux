@@ -1,15 +1,15 @@
 \relax 
-\providecommand\babel@aux[2]{}
+\providecommand \babel@aux [2]{\global \let \babel@toc \@gobbletwo }
 \@nameuse{bbl@beforestart}
 \providecommand\hyper@newdestlabel[2]{}
 \providecommand\HyField@AuxAddToFields[1]{}
 \providecommand\HyField@AuxAddToCoFields[2]{}
-\abx@aux@refcontext{ynt/global//global/global}
+\abx@aux@refcontext{ynt/global//global/global/global}
 \AC@reset@newl@bel
 \pgfsyspdfmark {pgfid1}{4736286}{50644704}
 \providecommand \oddpage@label [2]{}
 \babel@aux{english}{}
-\@writefile{toc}{\contentsline {chapter}{List of Abbreviations}{iii}{chapter*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{List of Abbreviations}{iv}{chapter*.3}\protected@file@percent }
 \newacro{AI}[\AC@hyperlink{AI}{AI}]{Artificial Intelligence}
 \newacro{ML}[\AC@hyperlink{ML}{ML}]{Machine Learning}
 \newacro{IoT}[\AC@hyperlink{IoT}{IoT}]{Internet of Things}
@@ -24,152 +24,157 @@
 \newacro{BL}[\AC@hyperlink{BL}{BL}]{Base Load, the minimum level of demand on an electrical grid or system over time}
 \newacro{PL}[\AC@hyperlink{PL}{PL}]{Plug Load, the energy consumed by devices plugged into standard electrical outlets}
 \newacro{SP}[\AC@hyperlink{SP}{SP}]{Setpoint, the target value a controller maintains for a process variable (e.g., temperature)}
+\newacro{TSAD}[\AC@hyperlink{TSAD}{TSAD}]{Time Series Anomaly Detection}
+\newacro{SOTA}[\AC@hyperlink{SOTA}{SOTA}]{State of the Art}
 \@writefile{toc}{\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
 \newlabel{chap:INTRO}{{1}{1}{Introduction}{chapter.1}{}}
-\@writefile{toc}{\contentsline {chapter}{\numberline {2}Fundamentals and Related Work}{3}{chapter.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {2}Foundations}{3}{chapter.2}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\newlabel{chap:fundamentals}{{2}{3}{Fundamentals and Related Work}{chapter.2}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {2.1}Technical Foundations of Building Energy Data}{3}{section.2.1}\protected@file@percent }
-\newlabel{sec:building-energy-data}{{2.1}{3}{Technical Foundations of Building Energy Data}{section.2.1}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}The Causal Chain of Energy Consumption}{3}{subsection.2.1.1}\protected@file@percent }
-\newlabel{subsec:causal-chain-energy-consumption}{{2.1.1}{3}{The Causal Chain of Energy Consumption}{subsection.2.1.1}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Primary HVAC Loads and Environmental Drivers}{3}{subsection.2.1.2}\protected@file@percent }
-\newlabel{subsec:hvac-environmental-drivers}{{2.1.2}{3}{Primary HVAC Loads and Environmental Drivers}{subsection.2.1.2}{}}
+\newlabel{chap:fundamentals}{{2}{3}{Foundations}{chapter.2}{}}
+\AC@undonewlabel{acro:TSAD}
+\newlabel{acro:TSAD}{{2}{3}{Foundations}{section*.4}{}}
+\acronymused{TSAD}
+\AC@undonewlabel{acro:SOTA}
+\newlabel{acro:SOTA}{{2}{3}{Foundations}{section*.5}{}}
+\acronymused{SOTA}
+\@writefile{toc}{\contentsline {section}{\numberline {2.1}Characteristics of Building Energy Data}{3}{section.2.1}\protected@file@percent }
+\newlabel{sec:building-energy-data}{{2.1}{3}{Characteristics of Building Energy Data}{section.2.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}Building Energy as Multivariate Time Series}{3}{subsection.2.1.1}\protected@file@percent }
+\newlabel{subsec:building-energy-multivariate-ts}{{2.1.1}{3}{Building Energy as Multivariate Time Series}{subsection.2.1.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2.1}{\ignorespaces Representative multivariate time series showing the main meter load together with occupancy (people count), outdoor temperature, solar radiation, humidity, and selected heating and cooling pumps over one week. The plot illustrates how multiple interdependent variables evolve jointly over time.}}{4}{figure.caption.6}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{fig:multivariate-timeseries}{{2.1}{4}{Representative multivariate time series showing the main meter load together with occupancy (people count), outdoor temperature, solar radiation, humidity, and selected heating and cooling pumps over one week. The plot illustrates how multiple interdependent variables evolve jointly over time}{figure.caption.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}The Causal Chain of Energy Consumption}{4}{subsection.2.1.2}\protected@file@percent }
+\newlabel{subsec:causal-chain-energy-consumption}{{2.1.2}{4}{The Causal Chain of Energy Consumption}{subsection.2.1.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2.2}{\ignorespaces Causal chain of building energy consumption from demand over control to supply layer.}}{5}{figure.caption.7}\protected@file@percent }
+\newlabel{fig:energy-causal-chain}{{2.2}{5}{Causal chain of building energy consumption from demand over control to supply layer}{figure.caption.7}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Environmental and Technical HVAC Drivers}{6}{figure.caption.7}\protected@file@percent }
+\newlabel{subsec:hvac-environmental-drivers}{{2.1.2}{6}{Environmental and Technical HVAC Drivers}{figure.caption.7}{}}
 \AC@undonewlabel{acro:HVAC}
-\newlabel{acro:HVAC}{{2.1.2}{3}{Primary HVAC Loads and Environmental Drivers}{section*.4}{}}
+\newlabel{acro:HVAC}{{2.1.2}{6}{Environmental and Technical HVAC Drivers}{section*.8}{}}
 \acronymused{HVAC}
-\AC@undonewlabel{acro:SP}
-\newlabel{acro:SP}{{2.1.2}{4}{Primary HVAC Loads and Environmental Drivers}{section*.5}{}}
-\acronymused{SP}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.3}Internal Loads and Occupancy Dynamics}{4}{subsection.2.1.3}\protected@file@percent }
-\newlabel{subsec:internal-loads-occupancy}{{2.1.3}{4}{Internal Loads and Occupancy Dynamics}{subsection.2.1.3}{}}
-\AC@undonewlabel{acro:PL}
-\newlabel{acro:PL}{{2.1.3}{4}{Internal Loads and Occupancy Dynamics}{section*.6}{}}
-\acronymused{PL}
+\@writefile{toc}{\contentsline {subsubsection}{Internal Loads and Occupancy Dynamics}{6}{figure.caption.7}\protected@file@percent }
+\newlabel{subsec:internal-loads-occupancy}{{2.1.2}{6}{Internal Loads and Occupancy Dynamics}{figure.caption.7}{}}
+\acronymused{HVAC}
 \AC@undonewlabel{acro:BL}
-\newlabel{acro:BL}{{2.1.3}{4}{Internal Loads and Occupancy Dynamics}{section*.7}{}}
+\newlabel{acro:BL}{{2.1.2}{7}{Internal Loads and Occupancy Dynamics}{section*.9}{}}
 \acronymused{BL}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.4}Structural and Technical Influences}{5}{subsection.2.1.4}\protected@file@percent }
-\newlabel{subsec:structural-technical-influences}{{2.1.4}{5}{Structural and Technical Influences}{subsection.2.1.4}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Structural and Technical Moderators}{7}{figure.caption.7}\protected@file@percent }
+\newlabel{subsec:structural-technical-influences}{{2.1.2}{7}{Structural and Technical Moderators}{figure.caption.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.3}Temporal Autocorrelation and Persistence}{7}{subsection.2.1.3}\protected@file@percent }
+\newlabel{subsec:temporal-autocorrelation-persistence}{{2.1.3}{7}{Temporal Autocorrelation and Persistence}{subsection.2.1.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.4}Periodic Variations and Seasonality}{8}{subsection.2.1.4}\protected@file@percent }
+\newlabel{subsec:periodic-variations-seasonality}{{2.1.4}{8}{Periodic Variations and Seasonality}{subsection.2.1.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.5}Statistical Distribution and Stochastic Noise}{9}{subsection.2.1.5}\protected@file@percent }
+\newlabel{subsec:statistical-distribution-stochastic-noise}{{2.1.5}{9}{Statistical Distribution and Stochastic Noise}{subsection.2.1.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2.3}{\ignorespaces Empirical distribution of the building's main meter (15-minute kWh values, histogram) with an overlaid single normal distribution and a Gaussian mixture model with five components, illustrating the mismatch between a unimodal Gaussian model and the multimodal, heavy-tailed structure of real building energy data.}}{10}{figure.caption.10}\protected@file@percent }
+\newlabel{fig:mixture-distribution}{{2.3}{10}{Empirical distribution of the building's main meter (15-minute kWh values, histogram) with an overlaid single normal distribution and a Gaussian mixture model with five components, illustrating the mismatch between a unimodal Gaussian model and the multimodal, heavy-tailed structure of real building energy data}{figure.caption.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.6}Data Acquisition and Telemetry}{10}{subsection.2.1.6}\protected@file@percent }
+\newlabel{subsec:data-acquisition-telemetry}{{2.1.6}{10}{Data Acquisition and Telemetry}{subsection.2.1.6}{}}
+\AC@undonewlabel{acro:BMS}
+\newlabel{acro:BMS}{{2.1.6}{10}{Data Acquisition and Telemetry}{section*.11}{}}
+\acronymused{BMS}
+\AC@undonewlabel{acro:IoT}
+\newlabel{acro:IoT}{{2.1.6}{11}{Data Acquisition and Telemetry}{section*.12}{}}
+\acronymused{IoT}
+\AC@undonewlabel{acro:MQTT}
+\newlabel{acro:MQTT}{{2.1.6}{11}{Data Acquisition and Telemetry}{section*.13}{}}
+\acronymused{MQTT}
+\AC@undonewlabel{acro:BACnet}
+\newlabel{acro:BACnet}{{2.1.6}{11}{Data Acquisition and Telemetry}{section*.14}{}}
+\acronymused{BACnet}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.7}Communication-Induced Data Artifacts}{11}{subsection.2.1.7}\protected@file@percent }
+\newlabel{subsec:communication-artifacts}{{2.1.7}{11}{Communication-Induced Data Artifacts}{subsection.2.1.7}{}}
+\acronymused{IoT}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.8}Synthesis: The Complexity of Energy Data Engineering}{11}{subsection.2.1.8}\protected@file@percent }
+\newlabel{subsec:synthesis-energy-data-complexity}{{2.1.8}{11}{Synthesis: The Complexity of Energy Data Engineering}{subsection.2.1.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.2}Principles of Time Series Anomaly Detection}{12}{section.2.2}\protected@file@percent }
+\newlabel{sec:fundamentals-anomaly-detection}{{2.2}{12}{Principles of Time Series Anomaly Detection}{section.2.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.1}Dimensionality and Modes of Normality}{12}{subsection.2.2.1}\protected@file@percent }
+\newlabel{subsec:dimensionality-normality-modes}{{2.2.1}{12}{Dimensionality and Modes of Normality}{subsection.2.2.1}{}}
 \acronymused{HVAC}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.5}Temporal Autocorrelation and Persistence}{5}{subsection.2.1.5}\protected@file@percent }
-\newlabel{subsec:temporal-autocorrelation-persistence}{{2.1.5}{5}{Temporal Autocorrelation and Persistence}{subsection.2.1.5}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.6}Periodic Variations and Seasonality}{5}{subsection.2.1.6}\protected@file@percent }
-\newlabel{subsec:periodic-variations-seasonality}{{2.1.6}{5}{Periodic Variations and Seasonality}{subsection.2.1.6}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.7}Statistical Distribution and Stochastic Noise}{6}{subsection.2.1.7}\protected@file@percent }
-\newlabel{subsec:statistical-distribution-stochastic-noise}{{2.1.7}{6}{Statistical Distribution and Stochastic Noise}{subsection.2.1.7}{}}
-\@writefile{toc}{\contentsline {chapter}{\numberline {3}User Stories and Requirements}{7}{chapter.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}Taxonomy of Anomalies}{12}{subsection.2.2.2}\protected@file@percent }
+\newlabel{subsec:taxonomy-anomalies}{{2.2.2}{12}{Taxonomy of Anomalies}{subsection.2.2.2}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Point-Based Anomalies}{12}{subsection.2.2.2}\protected@file@percent }
+\newlabel{subsubsec:point-based-anomalies}{{2.2.2}{12}{Point-Based Anomalies}{subsection.2.2.2}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Subsequence Anomalies}{13}{subsection.2.2.2}\protected@file@percent }
+\newlabel{subsubsec:subsequence-anomalies}{{2.2.2}{13}{Subsequence Anomalies}{subsection.2.2.2}{}}
+\acronymused{HVAC}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.3}Anomaly Multiplicity and Similarity}{13}{subsection.2.2.3}\protected@file@percent }
+\newlabel{subsec:anomaly-multiplicity-similarity}{{2.2.3}{13}{Anomaly Multiplicity and Similarity}{subsection.2.2.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.3}Methodological Approaches to Anomaly Detection}{13}{section.2.3}\protected@file@percent }
+\newlabel{sec:methodological-approaches}{{2.3}{13}{Methodological Approaches to Anomaly Detection}{section.2.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.1}The Anomaly Score}{13}{subsection.2.3.1}\protected@file@percent }
+\newlabel{subsec:anomaly-score}{{2.3.1}{13}{The Anomaly Score}{subsection.2.3.1}{}}
+\abx@aux@cite{0}{Schmidl2022}
+\abx@aux@segm{0}{0}{Schmidl2022}
+\abx@aux@cite{0}{Boniol2023NewTrends}
+\abx@aux@segm{0}{0}{Boniol2023NewTrends}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.2}Learning Paradigms in Energy Data}{14}{subsection.2.3.2}\protected@file@percent }
+\newlabel{subsec:learning-paradigms}{{2.3.2}{14}{Learning Paradigms in Energy Data}{subsection.2.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.3}Taxonomy of Detection Methods}{14}{subsection.2.3.3}\protected@file@percent }
+\newlabel{subsec:taxonomy-detection-methods}{{2.3.3}{14}{Taxonomy of Detection Methods}{subsection.2.3.3}{}}
+\abx@aux@cite{0}{Schmidl2022}
+\abx@aux@segm{0}{0}{Schmidl2022}
+\@writefile{lof}{\contentsline {figure}{\numberline {2.4}{\ignorespaces Overview of anomaly detection algorithms grouped by methodological field (classic machine learning, data mining, deep learning, signal analysis, stochastic learning, statistics, and outlier detection), adapted from Schmidl et al.~\blx@tocontentsinit {0}\cite {Schmidl2022}.}}{15}{figure.caption.15}\protected@file@percent }
+\newlabel{fig:anomaly-detection-methods}{{2.4}{15}{Overview of anomaly detection algorithms grouped by methodological field (classic machine learning, data mining, deep learning, signal analysis, stochastic learning, statistics, and outlier detection), adapted from Schmidl et al.~\cite {Schmidl2022}}{figure.caption.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.3.4}Selection of Prediction-Based Methods}{15}{subsection.2.3.4}\protected@file@percent }
+\newlabel{subsec:selection-prediction-based}{{2.3.4}{15}{Selection of Prediction-Based Methods}{subsection.2.3.4}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {3}State of the Art}{16}{chapter.3}\protected@file@percent }
 \@writefile{lof}{\addvspace {10\p@ }}
 \@writefile{lot}{\addvspace {10\p@ }}
-\newlabel{sec:userstories}{{3}{7}{User Stories and Requirements}{chapter.3}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.0.1}Monitoring \& Overview}{7}{subsection.3.0.1}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.0.2}Baseline \& Drift}{7}{subsection.3.0.2}\protected@file@percent }
+\newlabel{chap:state-of-the-art}{{3}{16}{State of the Art}{chapter.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.1}Methodological State of the Art}{16}{section.3.1}\protected@file@percent }
+\newlabel{sec:state-of-the-art-anomaly-detection}{{3.1}{16}{Methodological State of the Art}{section.3.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.1}Classical and Statistical Outlier Detection}{16}{subsection.3.1.1}\protected@file@percent }
+\newlabel{subsec:classical-ml-anomaly}{{3.1.1}{16}{Classical and Statistical Outlier Detection}{subsection.3.1.1}{}}
+\acronymused{HVAC}
+\acronymused{BMS}
+\abx@aux@cite{0}{Wu2021Autoformer}
+\abx@aux@segm{0}{0}{Wu2021Autoformer}
+\abx@aux@cite{0}{Nie2023PatchTST}
+\abx@aux@segm{0}{0}{Nie2023PatchTST}
+\abx@aux@cite{0}{Su2019OmniAnomaly}
+\abx@aux@segm{0}{0}{Su2019OmniAnomaly}
+\abx@aux@cite{0}{Ansari2025Chronos2}
+\abx@aux@segm{0}{0}{Ansari2025Chronos2}
+\abx@aux@cite{0}{Garza2024TimeGPT1}
+\abx@aux@segm{0}{0}{Garza2024TimeGPT1}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.2}Deep Learning and Transformer-Based Architectures}{17}{subsection.3.1.2}\protected@file@percent }
+\newlabel{subsec:specialized-dl-anomaly}{{3.1.2}{17}{Deep Learning and Transformer-Based Architectures}{subsection.3.1.2}{}}
+\acronymused{BMS}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.3}Time Series Foundation Models (TSFMs)}{17}{subsection.3.1.3}\protected@file@percent }
+\newlabel{subsec:tsfms-chronos}{{3.1.3}{17}{Time Series Foundation Models (TSFMs)}{subsection.3.1.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.4}The Verification and Explainability Gap}{18}{subsection.3.1.4}\protected@file@percent }
+\newlabel{subsec:verification-explainability-gap}{{3.1.4}{18}{The Verification and Explainability Gap}{subsection.3.1.4}{}}
+\AC@undonewlabel{acro:IPMVP}
+\newlabel{acro:IPMVP}{{3.1.4}{18}{The Verification and Explainability Gap}{section*.16}{}}
+\acronymused{IPMVP}
+\@writefile{toc}{\contentsline {section}{\numberline {3.2}Definitions and Nomenclature}{18}{section.3.2}\protected@file@percent }
+\newlabel{sec:definitions-nomenclature}{{3.2}{18}{Definitions and Nomenclature}{section.3.2}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {4}User Stories and Requirements}{19}{chapter.4}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{sec:userstories}{{4}{19}{User Stories and Requirements}{chapter.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.0.1}Monitoring \& Overview}{19}{subsection.4.0.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.0.2}Baseline \& Drift}{19}{subsection.4.0.2}\protected@file@percent }
 \abx@aux@nociteall
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.0.3}Alerts \& Operations}{8}{subsection.3.0.3}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.0.4}Drilldowns \& Investigation}{8}{subsection.3.0.4}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {3.0.5}Documentation \& Evidence}{8}{subsection.3.0.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{Bibliography}{8}{subsection.3.0.5}\protected@file@percent }
-\@writefile{toc}{\contentsline {chapter}{Bibliography}{9}{chapter*.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.0.3}Alerts \& Operations}{20}{subsection.4.0.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.0.4}Drilldowns \& Investigation}{20}{subsection.4.0.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.0.5}Documentation \& Evidence}{20}{subsection.4.0.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Bibliography}{20}{subsection.4.0.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{Bibliography}{21}{chapter*.17}\protected@file@percent }
 \ttl@finishall
-\abx@aux@read@bbl@mdfivesum{B02BD340440F9B409F07394C448B2E66}
-\abx@aux@defaultrefcontext{0}{GIGO}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LUNAR}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{SQL01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{DBLP:persons/Codd74}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{Warren1982AnEEProlog}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{NLICOVERAGES}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{Hochreiter:91}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{SemanticLayerPatent}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{androutsopoulos1995naturallanguageinterfacesdatabases}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LSTM}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{AGI02}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ATTENTION}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{cho2014gru}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{sutskever2014sequencesequencelearningneural}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ATHENA}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TRANSFORMER}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{SQLNET}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{seq2sqlwikisql}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{QUERYACCURACY}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{GPT1}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{SPIDER}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{bogin2019representingschemastructuregraph}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{BERT}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{BERTABILITIES}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{WikiSQLSolved}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{GPT-2}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{GPT-3}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{kaplan2020scalinglawsneurallanguage}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{T5}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ATHENA++}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{RATSQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{MEDICALDATASET}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TABERT}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{NATSQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{DEEPDIVENL2SQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{PICARD}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{T5SPIDER}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LoRA}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LLMSFT}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{selfinstruct}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{AGI01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{SURVEYDLNL2SQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{RESDSQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{BIRD}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{Paaß2023TokenizationAndEmbeddings}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{PracticalLoRA}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{alpaca}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LLaMA}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LoRALearnsLessAndForgetsLess}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{EPSemanticLayer}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{DAILSQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{MAMBA}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{Convergence}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{QWEN2.5CODER}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{IBMSemanticLayer}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TRANSFORMERSAREBETTER}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{Injection}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{SPIDER2}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{NL2SQLSurvey_Li_2024}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{NL2SQLSurvey_Li_2024_Repo}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{CODES}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{OpenAITOS}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{KGNL2SQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{WizardLM}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{gliner}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{PIRATES}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{deepseekr1}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES_REALESTATECORE}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ELI_ONTOLOGIES_COVERAGE}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{XiYan-SQL}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES03}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES02}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{POSTGRES04}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{DecoderOnly}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{EncoderOnly}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{EncoderDecoder}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{IBMNLP}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{INFLUXDB01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{MONGODB01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE03}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE02}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE05}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{TIMESCALE04}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ELI01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ELI02}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{pkeilbach}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{DBE01}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{LLAMA3.3}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{nolimalongcontextevaluationliteral}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{largelanguagediffusionmodels}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{ONTOLOGIES}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{tinyzero}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{spaCY101}{ynt/global//global/global}
-\abx@aux@defaultrefcontext{0}{AMBIGUITY}{ynt/global//global/global}
-\gdef \@abspage@last{23}
+\abx@aux@read@bbl@mdfivesum{4D090818891C3D535ACE3047FB15C9F4}
+\abx@aux@defaultrefcontext{0}{Su2019OmniAnomaly}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Wu2021Autoformer}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Paparrizos2022TSBUAD}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Schmidl2022}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Boniol2023NewTrends}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Nie2023PatchTST}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Garza2024TimeGPT1}{ynt/global//global/global/global}
+\abx@aux@defaultrefcontext{0}{Ansari2025Chronos2}{ynt/global//global/global/global}
+\gdef \@abspage@last{26}

@@ -1,21 +1,43 @@
 \babel@toc {english}{}\relax 
-\contentsline {chapter}{List of Abbreviations}{iii}{chapter*.3}%
+\contentsline {chapter}{List of Abbreviations}{iv}{chapter*.3}%
 \contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
-\contentsline {chapter}{\numberline {2}Fundamentals and Related Work}{3}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Technical Foundations of Building Energy Data}{3}{section.2.1}%
-\contentsline {subsection}{\numberline {2.1.1}The Causal Chain of Energy Consumption}{3}{subsection.2.1.1}%
-\contentsline {subsection}{\numberline {2.1.2}Primary HVAC Loads and Environmental Drivers}{3}{subsection.2.1.2}%
-\contentsline {subsection}{\numberline {2.1.3}Internal Loads and Occupancy Dynamics}{4}{subsection.2.1.3}%
-\contentsline {subsection}{\numberline {2.1.4}Structural and Technical Influences}{5}{subsection.2.1.4}%
-\contentsline {subsection}{\numberline {2.1.5}Temporal Autocorrelation and Persistence}{5}{subsection.2.1.5}%
-\contentsline {subsection}{\numberline {2.1.6}Periodic Variations and Seasonality}{5}{subsection.2.1.6}%
-\contentsline {subsection}{\numberline {2.1.7}Statistical Distribution and Stochastic Noise}{6}{subsection.2.1.7}%
-\contentsline {chapter}{\numberline {3}User Stories and Requirements}{7}{chapter.3}%
-\contentsline {subsection}{\numberline {3.0.1}Monitoring \& Overview}{7}{subsection.3.0.1}%
-\contentsline {subsection}{\numberline {3.0.2}Baseline \& Drift}{7}{subsection.3.0.2}%
-\contentsline {subsection}{\numberline {3.0.3}Alerts \& Operations}{8}{subsection.3.0.3}%
-\contentsline {subsection}{\numberline {3.0.4}Drilldowns \& Investigation}{8}{subsection.3.0.4}%
-\contentsline {subsection}{\numberline {3.0.5}Documentation \& Evidence}{8}{subsection.3.0.5}%
-\contentsline {chapter}{Bibliography}{8}{subsection.3.0.5}%
-\contentsline {chapter}{Bibliography}{9}{chapter*.8}%
+\contentsline {chapter}{\numberline {2}Foundations}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Characteristics of Building Energy Data}{3}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Building Energy as Multivariate Time Series}{3}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}The Causal Chain of Energy Consumption}{4}{subsection.2.1.2}%
+\contentsline {subsubsection}{Environmental and Technical HVAC Drivers}{6}{figure.caption.7}%
+\contentsline {subsubsection}{Internal Loads and Occupancy Dynamics}{6}{figure.caption.7}%
+\contentsline {subsubsection}{Structural and Technical Moderators}{7}{figure.caption.7}%
+\contentsline {subsection}{\numberline {2.1.3}Temporal Autocorrelation and Persistence}{7}{subsection.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Periodic Variations and Seasonality}{8}{subsection.2.1.4}%
+\contentsline {subsection}{\numberline {2.1.5}Statistical Distribution and Stochastic Noise}{9}{subsection.2.1.5}%
+\contentsline {subsection}{\numberline {2.1.6}Data Acquisition and Telemetry}{10}{subsection.2.1.6}%
+\contentsline {subsection}{\numberline {2.1.7}Communication-Induced Data Artifacts}{11}{subsection.2.1.7}%
+\contentsline {subsection}{\numberline {2.1.8}Synthesis: The Complexity of Energy Data Engineering}{11}{subsection.2.1.8}%
+\contentsline {section}{\numberline {2.2}Principles of Time Series Anomaly Detection}{12}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Dimensionality and Modes of Normality}{12}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Taxonomy of Anomalies}{12}{subsection.2.2.2}%
+\contentsline {subsubsection}{Point-Based Anomalies}{12}{subsection.2.2.2}%
+\contentsline {subsubsection}{Subsequence Anomalies}{13}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Anomaly Multiplicity and Similarity}{13}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}Methodological Approaches to Anomaly Detection}{13}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}The Anomaly Score}{13}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Learning Paradigms in Energy Data}{14}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Taxonomy of Detection Methods}{14}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Selection of Prediction-Based Methods}{15}{subsection.2.3.4}%
+\contentsline {chapter}{\numberline {3}State of the Art}{16}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Methodological State of the Art}{16}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Classical and Statistical Outlier Detection}{16}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Deep Learning and Transformer-Based Architectures}{17}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Time Series Foundation Models (TSFMs)}{17}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}The Verification and Explainability Gap}{18}{subsection.3.1.4}%
+\contentsline {section}{\numberline {3.2}Definitions and Nomenclature}{18}{section.3.2}%
+\contentsline {chapter}{\numberline {4}User Stories and Requirements}{19}{chapter.4}%
+\contentsline {subsection}{\numberline {4.0.1}Monitoring \& Overview}{19}{subsection.4.0.1}%
+\contentsline {subsection}{\numberline {4.0.2}Baseline \& Drift}{19}{subsection.4.0.2}%
+\contentsline {subsection}{\numberline {4.0.3}Alerts \& Operations}{20}{subsection.4.0.3}%
+\contentsline {subsection}{\numberline {4.0.4}Drilldowns \& Investigation}{20}{subsection.4.0.4}%
+\contentsline {subsection}{\numberline {4.0.5}Documentation \& Evidence}{20}{subsection.4.0.5}%
+\contentsline {chapter}{Bibliography}{20}{subsection.4.0.5}%
+\contentsline {chapter}{Bibliography}{21}{chapter*.17}%
 \contentsfinish 
