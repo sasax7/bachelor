@@ -411,6 +411,39 @@
       \verb https://arxiv.org/abs/2510.15821
       \endverb
     \endentry
+    \entry{ElionaOntologies}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=28b9c73fb5ee4dc9e938193fa4d4e30e}{%
+           family={{Eliona IoT Platform}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{fullhash}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{fullhashraw}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{bibnamehash}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{authorbibnamehash}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{authornamehash}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{authorfullhash}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \strng{authorfullhashraw}{28b9c73fb5ee4dc9e938193fa4d4e30e}
+      \field{labelalpha}{Eli25}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Online documentation}
+      \field{title}{Introduction to Ontologies}
+      \field{urlday}{20}
+      \field{urlmonth}{12}
+      \field{urlyear}{2025}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://doc.eliona.io/collection/eliona-english/academy/introduction-to-ontologies
+      \endverb
+      \verb{url}
+      \verb https://doc.eliona.io/collection/eliona-english/academy/introduction-to-ontologies
+      \endverb
+    \endentry
   \enddatalist
 \endrefsection
 \endinput

@@ -126,33 +126,29 @@ Figure~\ref{fig:mixture-distribution} illustrates this effect on real data: the 
 	\item[Non-Stationarity:] Building energy data is frequently non-stationary, meaning its statistical properties, such as mean and variance, evolve over time. Equipment degradation, seasonal transitions, or lasting shifts in occupancy levels push the baseline. Consequently, a model trained on static data may flag normal operational states as anomalous because the underlying distribution has shifted.
 \end{description}
 
-\subsection{Data Acquisition and Telemetry}
+\subsection{Data Acquisition and Semantic Structure}
 \label{subsec:data-acquisition-telemetry}
-The transition from physical energy consumption to digital analysis is facilitated by a multi-staged data acquisition chain. The primary hardware interface is the smart meter, which performs high-frequency sampling of electrical quantities.
+The transition from physical energy consumption to digital analysis follows a multi-staged acquisition process that converts electrical quantities into a structured multivariate time series.
 
 \begin{description}
-	\item[Edge Processing and Aggregation:] Smart meters typically transmit raw pulses or digital readings to a local \ac{BMS} or an edge gateway. At this stage, the data is often aggregated into a continuous cumulative counter (recorded in kWh) that represents the energy consumed since commissioning.
-	\item[Reporting Intervals and Protocols:] The edge gateway derives interval consumption by differencing successive counter readings. While industrial scenarios may demand per-second granularity, standard building monitoring usually operates at 15-minute intervals. The resulting data is pushed to \ac{IoT} platforms via protocols such as \ac{MQTT}, \ac{BACnet}, or Modbus.
+	\item[Ontological Data Modeling:] To ensure the data is interpretable, the system applies a semantic schema or ontology~\cite{ElionaOntologies}. This framework does not merely label individual data points (e.g., ``Main Building Meter Consumption'') but also encodes the causal chain by defining the physical and logical relationships between meters and devices. By mapping how sub-meters and technical systems, such as \ac{HVAC} units, contribute to the aggregate load, the ontology provides the contextual intelligence necessary for detection models to localize faults within the technical hierarchy.
+	\item[Standardized Units:] During the transfer from the physical meter to the software, raw readings are converted into standardized units, such as kWh, to ensure consistency across different hardware types.
 \end{description}
 
-\subsection{Communication-Induced Data Artifacts}
+\subsection{Data Continuity and Transmission Artifacts}
 \label{subsec:communication-artifacts}
-The reliability of the data stream is constrained by the stability of the network infrastructure. Interruptions in the communication chain introduce non-physical artifacts that detection systems can misclassify as anomalies.
+The reliability of the data stream is subject to the stability of the network infrastructure. Interruptions in this chain introduce non-physical distortions that must be distinguished from actual building faults.
 
 \begin{description}
-	\item[Transmission Gaps and Latency:] Connectivity issues between the edge gateway and the \ac{IoT} platform create missing points and break the temporal continuity many algorithms rely on, thereby necessitating imputation during preprocessing.
-	\item[Accumulated Virtual Spikes:] When a connection resumes after downtime, the first transmitted value contains the entire accumulated delta from the offline period. The time series therefore exhibits a large virtual spike that reflects reporting latency rather than a physical surge in demand.
+	\item[Transmission Gaps:] Connectivity issues between the building and the software create missing data points. These gaps break the temporal continuity of the record and require correction during the data cleaning stage.
+	\item[Aggregation Spikes:] If a connection is restored after a period of downtime, the system may transmit the entire accumulated energy consumption from the offline period at once. Because the edge gateway recovers buffered data in this manner, the time series can exhibit a virtual spike. These peaks reflect a delay in data reporting rather than a physical surge in energy demand.
 \end{description}
 
-\subsection{Synthesis: The Complexity of Energy Data Engineering}
+\subsection{Summary of Data Characteristics}
 \label{subsec:synthesis-energy-data-complexity}
-The preceding sections show that building energy data is a volatile, stochastic signal shaped by physical processes, human behavior, and technical transmission constraints. Extracting meaningful anomalies therefore requires deliberate engineering choices.
+The examination of building energy data reveals a multi-layered structure defined by complex physical interdependencies and technical artifacts. These properties establish the operational environment for anomaly detection and determine the requirements for subsequent methodological selection. Because every electrical load is integrated into a causal chain driven by environmental and occupancy factors, effective detection cannot rely on univariate analysis. Instead, models must account for cross-correlations between the primary energy meter and exogenous drivers to resolve causal ambiguity. Furthermore, the presence of mixture distributions and heavy-tailed noise renders traditional mean-based or Gaussian detection methods ineffective. Algorithms must be capable of modeling multimodality and the extreme scarcity of anomalous observations within the multivariate state space.
 
-\begin{description}
-	\item[Feature Selection and Influence:] Incorporating external covariates (e.g., weather or occupancy) can improve accuracy, yet irrelevant or noisy signals degrade performance. Engineering efforts must selectively integrate variables that increase anomaly separability.
-	\item[Intentional Detection Design:] Anomaly detection goals differ: operators must define target anomalies (e.g., faults, inefficiencies) versus ignorable deviations (e.g., communication artifacts, scheduled maintenance) to avoid alert fatigue.
-	\item[Prerequisites for Data Integrity:] Raw telemetry often contains sensor drift, clock issues, or transmission errors. Robust cleaning and preprocessing are therefore prerequisites; otherwise, models will trigger on technical artifacts rather than true inefficiencies.
-\end{description}
+Temporal characteristics, such as high autocorrelation and recurring seasonal cycles, necessitate models that interpret normality as a time-dependent and context-specific state rather than a static numerical range. Finally, the existence of transmission gaps and virtual spikes requires a clear distinction between physical system malfunctions and digital artifacts. Consequently, data integrity is not an inherent property of the telemetry stream but a condition that must be established through robust preprocessing. These characteristics provide the necessary context for the formal principles and taxonomies of anomaly detection.
 
 \section{Principles of Time Series Anomaly Detection}
 \label{sec:fundamentals-anomaly-detection}

@@ -1,17 +1,17 @@
 # Fdb version 4
-["biber main"] 1766242040.95302 "main.bcf" "main.bbl" "main" 1766244345.76418 0
-  "bib/references.bib" 1766227337 3266 acc034515ee81ed09ab4fea3fd902356 ""
-  "main.bcf" 1766244345 109096 b7d702913d8f5ea764616f34051912cd "pdflatex"
+["biber main"] 1766261670.03914 "main.bcf" "main.bbl" "main" 1766261680.91634 0
+  "bib/references.bib" 1766261655 3590 3029b76944f302ca04e8ee38c45d9727 ""
+  "main.bcf" 1766261680 109167 9084932bdc32da338cce710e9e81b9eb "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1766244341.76666 "c:/Users/Samuel/Desktop/Eliona/bachelor/main.tex" "main.pdf" "main" 1766244345.76512 0
+["pdflatex"] 1766261676.66639 "c:/Users/Samuel/Desktop/Eliona/bachelor/main.tex" "main.pdf" "main" 1766261680.9173 0
   "acronyms.tex" 1766220769 1032 29340b8cef484f654e0707ecdb44f576 ""
   "c:/Users/Samuel/Desktop/Eliona/bachelor/main.tex" 1766242035 18639 47655356924d6f4807a99ca57c57ec56 ""
   "chapter/1introduction.tex" 1766147097 2706 e89f3ddcaf51bf052e9056900f0e0574 ""
   "chapter/abstract.tex" 1766147097 11616 886d8d77e2dc14a65ce7361e9497c7f6 ""
-  "chapter/foundation_anomaly_detection.tex" 1766244336 27828 35c760885461d0f99ec84ebab2468487 ""
+  "chapter/foundation_anomaly_detection.tex" 1766261659 28392 5ce86d481dc93dad5f0e2d9ab2f1ccdd ""
   "chapter/related_work.tex" 1766242063 6128 c6844e7a600fe34387f021c76d72b173 ""
   "chapter/user_stories.tex" 1766147097 2660 d73425dfdc685e68c1414b5b194edec1 ""
   "d:/texlive/2025/texmf-dist/fonts/enc/dvips/base/8r.enc" 1766151135 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
@@ -366,12 +366,12 @@
   "images/Energy-Causal-Chain.jpg" 1766225116 938830 be37cd8411941c4df7e649d40a5c8b26 ""
   "images/mixture-destribution.png" 1766244231 40428 7cf0bb980159de19beab7fc3ade64871 ""
   "images/multivariate-timeseries.png" 1766243728 268405 e24ec4498ef58293e514fe9c466cf844 ""
-  "main.aux" 1766244345 16485 b42ecd492e2c607ab2563a263c8796c0 "pdflatex"
-  "main.bbl" 1766242048 16922 04b23f8e5accf8364bafa7ca6780d663 "biber main"
-  "main.out" 1766244345 7936 da18aaeb9e6649b406826395dab3a834 "pdflatex"
-  "main.run.xml" 1766244345 2315 73c784ad63d15f651312d5102abfd330 "pdflatex"
+  "main.aux" 1766261680 16237 754bcde094d2b5ef685083f20ca29b43 "pdflatex"
+  "main.bbl" 1766261672 18352 70a99f0d642ff6bd7914d741ec0eb023 "biber main"
+  "main.out" 1766261680 7906 8136c923cdd270f0c1b27b0e21b34624 "pdflatex"
+  "main.run.xml" 1766261680 2315 73c784ad63d15f651312d5102abfd330 "pdflatex"
   "main.tex" 1766242035 18639 47655356924d6f4807a99ca57c57ec56 ""
-  "main.toc" 1766244345 3945 eb89f41f83aa6c30945d27122e460d88 "pdflatex"
+  "main.toc" 1766261680 3939 10968c0a375e09591dcd1dcf6575e0ee "pdflatex"
   "report_titel_page_primary.pdf" 1766147097 103796 9a396c8374d0bde574e93053d14d3dc1 ""
   "titlepage.tex" 1766147097 825 3f3e7f4fa4449fcdac0a0bdff912a04a ""
   (generated)
